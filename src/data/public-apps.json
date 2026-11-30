@@ -511,6 +511,11 @@
       "sha256": "30b1c2ffa6c0db535a2011a474875c89b37cc78f7482b73f3dbf00ddfac0a3e0"
     },
     {
+      "path": "/app-thumbnails/8c4e2507-1b33-4a43-9dc0-c10bcdff6703.png",
+      "size": 321746,
+      "sha256": "850d000fbd89d5167d718bf82a8db86296fcef761938b34ee282dc8230e20f35"
+    },
+    {
       "path": "/app-thumbnails/8ce3212a-1d5a-4987-8a51-bc6ecdb96324.png",
       "size": 91428,
       "sha256": "0aeb578bcf3e3c11e710803a7a60e04d69ccaa4a117e7c583d37a7af1b287a1f"
@@ -866,6 +871,11 @@
       "sha256": "d58a60ca8b7186ebc14f574d4a8dc90b4f373617dc14c6a8b9ed22dacd5bc54a"
     },
     {
+      "path": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.png",
+      "size": 524450,
+      "sha256": "b39a8dd41ea95bf7a3fbca5d0bc6eb0df1bab74f5e4254a4a1f3eb9d7d2c3a87"
+    },
+    {
       "path": "/app-thumbnails/fbdbaf4e-1c6d-4644-8de7-cde51f5e9c9d.png",
       "size": 90762,
       "sha256": "c24abecfc5adbb5406e1dd6fe9cb9808f4c58f7f5cf8e4827130035f30ff2005"
@@ -892,9 +902,90 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-11-24T06:33:36.529Z",
-  "appCount": 178,
+  "generatedAt": "2026-11-30T22:39:32.674Z",
+  "appCount": 180,
   "apps": [
+    {
+      "id": "8c4e2507-1b33-4a43-9dc0-c10bcdff6703",
+      "title": "팩트체크 수사대",
+      "summary": "초등 4~6학년 학생이 가상의 신문 기사와 자료를 읽고, 기사에 심어진 오류를 찾아 자료의 문장을 그대로 인용해 판정하는 미디어 리터러시 웹앱입니다.",
+      "url": "https://teaching-lab-factcheck.web.app/",
+      "githubUrl": "https://github.com/WBmaker2/fact-check-detective",
+      "tags": [
+        "국어",
+        "게임형",
+        "미디어리터러시",
+        "팩트체크",
+        "토론"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/8c4e2507-1b33-4a43-9dc0-c10bcdff6703.png",
+      "subject": "국어·정보",
+      "grade": "초등 4~6학년",
+      "memo": "초등 4~6학년 40분 수업에서 가상 사건 1개를 풀고, 교사가 사건을 검토·공개한 뒤 학생 결과와 오류 유형 약점을 확인하는 흐름으로 활용합니다.",
+      "subjects": [
+        "국어",
+        "정보"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "기사 읽기",
+        "의심 문장 표시",
+        "자료 대조",
+        "근거 인용",
+        "판정",
+        "보고서 확인"
+      ],
+      "createdAt": "2026-11-30T22:36:38.711Z",
+      "updatedAt": "2026-11-30T22:36:38.711Z"
+    },
+    {
+      "id": "f933a3e5-1496-4b43-903d-ed24c5091058",
+      "title": "티칭 랩",
+      "summary": "학생이 AI 친구 하니에게 개념을 설명하면 하니가 쪽지시험 3문항으로 이해도를 확인하는 초등 3~6학년 수업 앱입니다. 교사는 학급 코드와 2022 개정 성취기준으로 수업을 준비하고, 라이브 보드와 세션 리포트로 학생의 이해도를 살핍니다.",
+      "url": "https://teaching-lab-wbmaker2.web.app/",
+      "githubUrl": "https://github.com/WBmaker2/teaching-lab",
+      "tags": [
+        "인공지능",
+        "형성평가",
+        "퀴즈",
+        "수업",
+        "대화연습"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.png",
+      "subject": "국어·수학·사회·과학·영어",
+      "grade": "초등 3~6학년",
+      "memo": "40분 수업에서 5분 하니 소개·오개념 확인, 10분 교사 시범 설명, 15분 모둠별 설명과 하니 질문, 5분 쪽지시험, 5분 결과 확인으로 활용합니다. 교사는 2022 개정 성취기준으로 시나리오를 만들고 학급 코드를 발급하며, 라이브 보드·세션 리포트·증거 팩으로 학생 이해도 변화를 확인합니다.",
+      "subjects": [
+        "국어",
+        "수학",
+        "사회",
+        "과학",
+        "영어"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "오개념 확인",
+        "개념 설명",
+        "질문 응답",
+        "쪽지시험",
+        "결과 확인",
+        "재도전"
+      ],
+      "createdAt": "2026-11-30T12:28:40.472Z",
+      "updatedAt": "2026-11-30T12:28:40.472Z"
+    },
     {
       "id": "53bf6e90-72c2-4838-9fbb-8c98288b09cc",
       "title": "Edu-Shorts Studio",
@@ -7133,5 +7224,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 285
+  "catalogRevision": 287
 }
