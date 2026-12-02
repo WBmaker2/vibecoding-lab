@@ -791,6 +791,11 @@
       "sha256": "2a7ca71939f927558d33b5adbb1a9859a6701002935f1f77201c0eb4f00611c1"
     },
     {
+      "path": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
+      "size": 848080,
+      "sha256": "5f22d53b532ed7b93bc8fca38ae0f22574e1b58335b9f83ebfaf4d09c86952da"
+    },
+    {
       "path": "/app-thumbnails/d6bf6f64-7ce6-4dae-92c3-2cb6e4654cf2.png",
       "size": 246432,
       "sha256": "21eb302fa9fefc406f857fe73c5523d98b1aa5ffb405ece2bcd71baff407b5d7"
@@ -902,9 +907,49 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-11-30T22:39:32.674Z",
-  "appCount": 180,
+  "generatedAt": "2026-12-02T03:52:44.346Z",
+  "appCount": 181,
   "apps": [
+    {
+      "id": "d57fd02f-ba78-421c-8eb3-daad89bc4b01",
+      "title": "실험설계 스튜디오",
+      "summary": "초등 5~6학년 과학 수업에서 학생이 질문·가설·변인·절차·데이터·안전을 직접 설계하고, AI 멘토의 질문과 결정론적 시뮬레이션으로 분석·보고서까지 완성하는 웹앱입니다. 실제 실험은 교사가 검토·승인한 뒤에만 측정값을 입력합니다.",
+      "url": "https://experiment-design-studio.web.app",
+      "githubUrl": "https://github.com/WBmaker2/experiment-design-studio",
+      "tags": [
+        "과학",
+        "실험",
+        "변인통제",
+        "시뮬레이션",
+        "데이터",
+        "인공지능"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
+      "subject": "과학",
+      "grade": "초등 5~6학년",
+      "memo": "40분 과학 수업에서 6단계 설계 노트를 채우고, 검토·시뮬레이션·분석·보고서까지 진행합니다. 실제 실험은 교사가 승인한 뒤 측정값을 입력하고, 교사는 파일럿 지표와 CSV로 학급 현황을 확인합니다.",
+      "subjects": [
+        "과학"
+      ],
+      "gradeBands": [
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "질문 만들기",
+        "가설 세우기",
+        "변인 통제",
+        "절차 설계",
+        "데이터 계획",
+        "시뮬레이션 실행",
+        "분석·보고서",
+        "교사 승인"
+      ],
+      "createdAt": "2026-12-01T22:40:31.502Z",
+      "updatedAt": "2026-12-01T22:40:31.502Z"
+    },
     {
       "id": "8c4e2507-1b33-4a43-9dc0-c10bcdff6703",
       "title": "팩트체크 수사대",
@@ -7224,5 +7269,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 287
+  "catalogRevision": 288
 }
