@@ -801,6 +801,11 @@
       "sha256": "2a7ca71939f927558d33b5adbb1a9859a6701002935f1f77201c0eb4f00611c1"
     },
     {
+      "path": "/app-thumbnails/d51f1d3e-fb51-422d-9878-431f2398beb6.png",
+      "size": 196214,
+      "sha256": "cd6c444b8619ef58804387d1d0266aab31049584788d35007cade8e0e866c582"
+    },
+    {
       "path": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
       "size": 848080,
       "sha256": "5f22d53b532ed7b93bc8fca38ae0f22574e1b58335b9f83ebfaf4d09c86952da"
@@ -917,9 +922,49 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-06T03:36:03.413Z",
-  "appCount": 183,
+  "generatedAt": "2026-12-06T23:34:00.047Z",
+  "appCount": 184,
   "apps": [
+    {
+      "id": "d51f1d3e-fb51-422d-9878-431f2398beb6",
+      "title": "학교 업무 데스크",
+      "summary": "교사의 문서실·규정 레이더·마감 레이더를 한곳에 모아 공문서 초안, 규정 근거 확인, 공지 마감 관리를 돕는 학교 업무용 웹앱입니다.",
+      "url": "https://school-work-desk-app.web.app",
+      "githubUrl": "https://github.com/WBmaker2/school-work-desk",
+      "tags": [
+        "업무",
+        "도구",
+        "자료 탐색",
+        "인공지능",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d51f1d3e-fb51-422d-9878-431f2398beb6.png",
+      "subject": "교무·행정·정보",
+      "grade": "초·중·고등학교 교사",
+      "memo": "교사가 공문서 초안을 만들고 규정 근거를 확인한 뒤 HWPX로 내보내는 업무 흐름을 한 화면에서 다룹니다. 규정 레이더와 마감 레이더로 근거 확인과 공지 마감 관리까지 이어집니다.",
+      "subjects": [
+        "교무",
+        "행정",
+        "정보"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "문서 종류 선택",
+        "메모 입력",
+        "AI 초안 확인",
+        "규정 근거 확인",
+        "서식 점검",
+        "HWPX 내보내기"
+      ],
+      "createdAt": "2026-12-06T08:51:19.347Z",
+      "updatedAt": "2026-12-06T08:51:19.347Z"
+    },
     {
       "id": "759c4470-1f02-45ba-ab49-29feaecf9a4a",
       "title": "현장체험학습 코스·안전·예산 기안서 빌더",
@@ -7359,5 +7404,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 290
+  "catalogRevision": 291
 }
