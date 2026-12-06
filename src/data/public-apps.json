@@ -791,6 +791,11 @@
       "sha256": "c61700e2ce81cdcc24f07e1d71e8b5ebfcacebb71e191f4edae6acc7bef6fd4f"
     },
     {
+      "path": "/app-thumbnails/d1e65a99-c645-433a-96d2-a43ff6d3fb3e.png",
+      "size": 188773,
+      "sha256": "ba2e18eaf3ee20941a90bdc7b5311d560e1d8b3c5e482eead0b2d890df30f19e"
+    },
+    {
       "path": "/app-thumbnails/d283637c-4817-41d2-ab82-cee5f4dceb2d.png",
       "size": 309632,
       "sha256": "d83b83357bc275df3387297b19beb87a309caf48fbe2ccf61203481bbd215a3e"
@@ -922,9 +927,51 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-06T23:34:00.047Z",
-  "appCount": 184,
+  "generatedAt": "2026-12-06T23:43:37.001Z",
+  "appCount": 185,
   "apps": [
+    {
+      "id": "d1e65a99-c645-433a-96d2-a43ff6d3fb3e",
+      "title": "오개념 스캔 스튜디오",
+      "summary": "교사가 서술형 활동지를 올리면 브라우저 로컬에서 이름칸을 자동 비식별화한 뒤 손글씨·수식을 판독해 학급 오개념 유형 TOP 3와 맞춤·심화·오개념 탐정 보충학습지(.hwpx), NEIS 세특 초안을 만들어 주는 교사용 평가 분석 도구입니다.",
+      "url": "https://wbmaker2.github.io/worksheet-gap-scan/",
+      "githubUrl": "https://github.com/WBmaker2/worksheet-gap-scan",
+      "tags": [
+        "형성평가",
+        "인공지능",
+        "도구",
+        "수업",
+        "업무",
+        "시각화"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d1e65a99-c645-433a-96d2-a43ff6d3fb3e.png",
+      "subject": "수학·과학·국어·사회·전교과",
+      "grade": "초·중·고등학교 전 학년",
+      "memo": "형성평가·수행평가 직후 활동지 사진·PDF·실물화상기 스캔본을 브라우저 로컬에서 이름칸 비식별화 후 일괄 분석해 다음 차시 도입 5분 재지도(교실 TV 모드), 유형별·심화·오개념 탐정 .hwpx 활동지, NEIS 1500B 학기말 종합 세특 초안 작성까지 연계합니다.",
+      "subjects": [
+        "수학",
+        "과학",
+        "국어",
+        "사회",
+        "전교과"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "평가 기준 설정",
+        "로컬 비식별화",
+        "손글씨·오개념 분석",
+        "맞춤 보충·심화 학습지 생성",
+        "사후 재평가·성장 추적"
+      ],
+      "createdAt": "2026-12-06T23:36:43.522Z",
+      "updatedAt": "2026-12-06T23:36:43.522Z"
+    },
     {
       "id": "d51f1d3e-fb51-422d-9878-431f2398beb6",
       "title": "학교 업무 데스크",
@@ -7404,5 +7451,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 291
+  "catalogRevision": 292
 }
