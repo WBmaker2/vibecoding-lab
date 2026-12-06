@@ -366,6 +366,11 @@
       "sha256": "414f4f2791d0931d4e3dbceef6ae14c8142efe0c03cd957fae472946f3b57918"
     },
     {
+      "path": "/app-thumbnails/6dee4f0b-c97e-4b8a-a0b6-f416c540c40b.png",
+      "size": 214459,
+      "sha256": "aa2d579eb1cdba42fab74ab53f64f62be43e3d6e23f8911b6ec8246ea488f45d"
+    },
+    {
       "path": "/app-thumbnails/6ef75d1a-2145-4cfa-b1cb-e99b58622e76.png",
       "size": 277363,
       "sha256": "4eed1c8817cdcf4c627accab4d6f80387e4b3b472da75f8cb682b2951055d0cd"
@@ -399,6 +404,11 @@
       "path": "/app-thumbnails/7507c704-bd01-497e-aeb5-1578209b0d6e.png",
       "size": 168923,
       "sha256": "9b6a04e694fb9ce7ac7750f07dbc717687357b178d0847ec5388c887f2708332"
+    },
+    {
+      "path": "/app-thumbnails/759c4470-1f02-45ba-ab49-29feaecf9a4a.png",
+      "size": 159317,
+      "sha256": "eabec1dd8aecb02022de4da0eabe1244cd67d28f2c754fd4657d5b282fe95642"
     },
     {
       "path": "/app-thumbnails/75ec9fee-5c4e-4a16-96a4-ab57dcdc8a1b.png",
@@ -907,9 +917,89 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-02T03:52:44.346Z",
-  "appCount": 181,
+  "generatedAt": "2026-12-06T03:36:03.413Z",
+  "appCount": 183,
   "apps": [
+    {
+      "id": "759c4470-1f02-45ba-ab49-29feaecf9a4a",
+      "title": "현장체험학습 코스·안전·예산 기안서 빌더",
+      "summary": "장소·학년·인원만 입력하면 Google Maps와 Google Search 근거로 학교 공문 기본계획서, 안전 매뉴얼, 실시간 예산·정산표, 다국어 가정통신문을 자동 생성하고 한컴 한글(.hwpx 10종)과 안전교육(.pptx)으로 바로 내려받는 교사 업무 지원 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/school-trip-builder/",
+      "githubUrl": "https://github.com/WBmaker2/school-trip-builder",
+      "tags": [
+        "업무",
+        "담임",
+        "안전",
+        "지도",
+        "인공지능",
+        "도구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/759c4470-1f02-45ba-ab49-29feaecf9a4a.png",
+      "subject": "창의적 체험활동·안전",
+      "grade": "초·중·고등학교 전 학년",
+      "memo": "교사가 Google AI Studio 무료 API 키(브라우저 로컬 전용)로 체험학습 기안 결재부터 사전답사 보고서·차량 안전점검표·출발 전 안전교육 PPT·학생 탐구 활동지·당일 오프라인 인원점검·사후 정산서까지 한 번에 준비할 때 활용합니다.",
+      "subjects": [
+        "창의적 체험활동",
+        "안전"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "조건 입력",
+        "안전·요금 조사",
+        "계획·예산 편집",
+        "공문·자료 출력",
+        "현장 인원점검"
+      ],
+      "createdAt": "2026-12-06T03:07:45.874Z",
+      "updatedAt": "2026-12-06T03:07:45.874Z"
+    },
+    {
+      "id": "6dee4f0b-c97e-4b8a-a0b6-f416c540c40b",
+      "title": "생각 MRI 연구소 · 오답 MRI",
+      "summary": "초등 3~6학년 학생이 오답과 풀이를 들려주면 AI가 짧은 질문으로 사고 과정을 스캔하고, 오류 원인·한 조각 처방·유사문제 회복까지 안내하는 오답 진단 웹앱입니다. 교사는 학급 오류 히트맵과 과목별 파일럿 분석으로 다음 수업에서 다시 짚을 지점을 확인합니다.",
+      "url": "https://wrong-answer-mri-wbmaker2.web.app",
+      "githubUrl": "https://github.com/WBmaker2/wrong-answer-mri",
+      "tags": [
+        "과학",
+        "국어",
+        "수학",
+        "사회",
+        "형성평가",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6dee4f0b-c97e-4b8a-a0b6-f416c540c40b.png",
+      "subject": "수학·과학·국어·사회",
+      "grade": "초등 3~6학년",
+      "memo": "수업에서 학생이 오답과 풀이를 입력하면 3~4개의 질문으로 사고 과정을 스캔하고, 7겹 MRI 리포트와 한 조각 처방을 확인합니다. 교사는 학급 오류 히트맵과 과목별 AI 일치율·지연·토큰을 보고 다음 수업을 준비합니다.",
+      "subjects": [
+        "수학",
+        "과학",
+        "국어",
+        "사회"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "문제 풀이",
+        "사고 과정 설명",
+        "AI 질문",
+        "오류 원인 확인",
+        "유사문제 회복 확인"
+      ],
+      "createdAt": "2026-12-03T13:04:39.252Z",
+      "updatedAt": "2026-12-03T13:04:39.252Z"
+    },
     {
       "id": "d57fd02f-ba78-421c-8eb3-daad89bc4b01",
       "title": "실험설계 스튜디오",
@@ -7269,5 +7359,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 288
+  "catalogRevision": 290
 }
