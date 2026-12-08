@@ -431,6 +431,11 @@
       "sha256": "30e66ddb9bb6425b1280ff235bc45efe270fff5da19070a897dd3dbf86500910"
     },
     {
+      "path": "/app-thumbnails/781a3c17-762a-4880-bc80-92cb343bc119.png",
+      "size": 86754,
+      "sha256": "0e310f7bba2cde65c91c27588f88a2596cf8f856de0a3fd19f939197a19e8013"
+    },
+    {
       "path": "/app-thumbnails/78cc55a9-6d63-44e4-9eca-fb94c11e7a51.png",
       "size": 113973,
       "sha256": "8a745d7c78bd7ad9122794e8ab7ab275453b6f75be9501256b45ffac1d837bf6"
@@ -676,6 +681,11 @@
       "sha256": "900901cb33fdcb2d92d6a3a8142458ecd1a09e56c23d5400f260e3165c306df3"
     },
     {
+      "path": "/app-thumbnails/b475edff-ed50-494c-b0ca-af7dbe0e8917.png",
+      "size": 140293,
+      "sha256": "3b2f12b806cf6902d859d473314ffbbc0f47e86276f474d9e34302ccfd345ed2"
+    },
+    {
       "path": "/app-thumbnails/b52fd0e4-768b-4cc1-806c-53deef04f003.png",
       "size": 393199,
       "sha256": "6603cd66f37b4650d164e12652b9fdaf998f4c72ad7b378954c54a8155176a2e"
@@ -866,6 +876,11 @@
       "sha256": "1df2993b706570a1b96e7ab9511d07e776fb95111ce5003ceeef23466fb8f678"
     },
     {
+      "path": "/app-thumbnails/eb3eae14-415b-4f90-b20a-512d6d5cc965.png",
+      "size": 154146,
+      "sha256": "736bb67c59c578d799291aa2aee2d8d30ae6e43970cf205020932c624e99a540"
+    },
+    {
       "path": "/app-thumbnails/ec00c831-5eb4-45ec-be63-a3f7889c39c5.jpg",
       "size": 38400,
       "sha256": "a09ecb176dc3c5fb1d93219f48166796becf136adf7cf27e231d65548d71d108"
@@ -927,9 +942,151 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-06T23:43:37.001Z",
-  "appCount": 185,
+  "generatedAt": "2026-12-08T10:13:50.586Z",
+  "appCount": 189,
   "apps": [
+    {
+      "id": "6c93e7e4-8518-416a-a341-17ad86571866",
+      "title": "블록 코딩 미로",
+      "summary": "블록을 조립해 로봇 캐릭터를 움직이고 미로를 탈출하는 초등 코딩 학습 게임. 순차 실행, 반복, 조건, 디버깅을 놀이로 익힙니다.",
+      "url": "https://wbmaker2.github.io/block-coding-maze/",
+      "githubUrl": "https://github.com/WBmaker2/block-coding-maze",
+      "tags": [
+        "코딩",
+        "게임",
+        "게임형",
+        "수업",
+        "창의활동"
+      ],
+      "thumbnailMode": "placeholder",
+      "thumbnailUrl": null,
+      "subject": null,
+      "grade": null,
+      "memo": null,
+      "subjects": [],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "문제 해결",
+        "피드백",
+        "반복"
+      ],
+      "createdAt": "2026-12-08T07:43:30.926Z",
+      "updatedAt": "2026-12-08T07:43:30.926Z"
+    },
+    {
+      "id": "eb3eae14-415b-4f90-b20a-512d6d5cc965",
+      "title": "주기율표 탐구",
+      "summary": "118개 원소를 탐구하고 전자 껍질·퀴즈·반응·발견 연표로 익히는 중·고등학생용 인터랙티브 주기율표입니다.",
+      "url": "https://wbmaker2.github.io/periodic-table-explorer/",
+      "githubUrl": "https://github.com/WBmaker2/periodic-table-explorer",
+      "tags": [
+        "과학",
+        "탐구",
+        "퀴즈",
+        "인터랙티브",
+        "시각화",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/eb3eae14-415b-4f90-b20a-512d6d5cc965.png",
+      "subject": "과학·화학",
+      "grade": "중학교~고등학교",
+      "memo": "수업에서 주기율표 구조를 함께 보며 원소를 클릭해 전자 껍질을 관찰하고, 4종 퀴즈로 확인한 뒤 오답 원소를 다시 풀 수 있습니다. 교사 모드에서 빈칸 학습지를 인쇄할 수 있습니다.",
+      "subjects": [
+        "과학",
+        "화학"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "원소 탐색",
+        "전자 배치 관찰",
+        "퀴즈 연습",
+        "오답 복습",
+        "비교·정리"
+      ],
+      "createdAt": "2026-12-08T06:57:15.827Z",
+      "updatedAt": "2026-12-08T06:57:15.827Z"
+    },
+    {
+      "id": "b475edff-ed50-494c-b0ca-af7dbe0e8917",
+      "title": "사칙연산 아케이드",
+      "summary": "초등학생이 제한 시간 안에 사칙연산을 풀며 암산 속도와 정확도를 기르는 아케이드형 수학 학습 게임입니다. 레벨이 오르며 난이도가 조절되고, 틀린 문제는 오답 노트로 다시 복습할 수 있습니다.",
+      "url": "https://wbmaker2.github.io/arithmetic-arcade/",
+      "githubUrl": "https://github.com/WBmaker2/arithmetic-arcade",
+      "tags": [
+        "수학",
+        "게임",
+        "퀴즈",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/b475edff-ed50-494c-b0ca-af7dbe0e8917.png",
+      "subject": "수학",
+      "grade": "초등 1~4학년",
+      "memo": "수업 자투리 시간에 태블릿으로 5분씩 풀거나, 가정에서 부모와 점수를 비교하며 연습합니다. 연산 연습·세로셈·2인 대전, 오답 노트, 주간 리포트를 제공합니다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "1-2",
+        "3-4"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "문제 풀이",
+        "즉시 피드백",
+        "오답 복습",
+        "난이도 조절"
+      ],
+      "createdAt": "2026-12-08T06:56:00.165Z",
+      "updatedAt": "2026-12-08T06:56:00.165Z"
+    },
+    {
+      "id": "781a3c17-762a-4880-bc80-92cb343bc119",
+      "title": "한글 받아쓰기",
+      "summary": "초등 저학년과 한국어 학습자가 문장·단어를 듣고 받아쓰는 맞춤법 연습 앱입니다. 브라우저 음성으로 듣고 적으면 글자 단위로 채점하고, 오답 복습과 규칙 해설, 급수별 문장 팩을 제공합니다.",
+      "url": "https://wbmaker2.github.io/korean-dictation/",
+      "githubUrl": "https://github.com/WBmaker2/korean-dictation",
+      "tags": [
+        "국어",
+        "저학년",
+        "소리",
+        "수업",
+        "도구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/781a3c17-762a-4880-bc80-92cb343bc119.png",
+      "subject": "국어",
+      "grade": "초등 1~6학년",
+      "memo": "수업 도입·마무리 5~10분 받아쓰기 연습에 쓰기 좋습니다. 10문장 세트로 듣고 쓰고 바로 채점하며, 틀린 문장은 간격 반복으로 다시 나오고 규칙 해설 카드로 이유를 확인합니다. 문장 팩 JSON으로 학급 문장을 공유할 수 있습니다.",
+      "subjects": [
+        "국어"
+      ],
+      "gradeBands": [
+        "all",
+        "1-2",
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "듣기",
+        "받아쓰기",
+        "즉시 채점",
+        "오답 복습",
+        "규칙 해설"
+      ],
+      "createdAt": "2026-12-08T05:17:03.137Z",
+      "updatedAt": "2026-12-08T05:17:03.137Z"
+    },
     {
       "id": "d1e65a99-c645-433a-96d2-a43ff6d3fb3e",
       "title": "오개념 스캔 스튜디오",
@@ -7451,5 +7608,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 292
+  "catalogRevision": 296
 }
