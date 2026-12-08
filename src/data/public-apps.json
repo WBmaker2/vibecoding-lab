@@ -361,6 +361,11 @@
       "sha256": "a34bf2435deed9dcf0a690e2eb743725431116e9998c13343b20773f48b84e49"
     },
     {
+      "path": "/app-thumbnails/6c93e7e4-8518-416a-a341-17ad86571866.jpg",
+      "size": 85859,
+      "sha256": "ea7cb37e05f058e7e0e5f2c3143edd94e8439fea6b9bfa7f5c1689ce4df5f121"
+    },
+    {
       "path": "/app-thumbnails/6d4c9bc0-4094-4544-acb2-7d0716f56d52.png",
       "size": 119846,
       "sha256": "414f4f2791d0931d4e3dbceef6ae14c8142efe0c03cd957fae472946f3b57918"
@@ -942,7 +947,7 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-08T10:13:50.586Z",
+  "generatedAt": "2026-12-08T11:05:57.583Z",
   "appCount": 189,
   "apps": [
     {
@@ -958,13 +963,18 @@
         "수업",
         "창의활동"
       ],
-      "thumbnailMode": "placeholder",
-      "thumbnailUrl": null,
-      "subject": null,
-      "grade": null,
-      "memo": null,
-      "subjects": [],
-      "gradeBands": [],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6c93e7e4-8518-416a-a341-17ad86571866.jpg",
+      "subject": "정보",
+      "grade": "초등 3~6학년",
+      "memo": "코딩 수업 첫 시간이나 방과 후 활동에서 15~25분 동안 사용합니다. 블록을 조립해 미로를 풀면서 순차 실행, 반복, 조건, 디버깅을 익히고, 미로 에디터로 자기만의 문제를 만들 수 있습니다.",
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
       "audience": "student",
       "interactionType": "practice",
       "learningProcess": [
@@ -973,7 +983,7 @@
         "반복"
       ],
       "createdAt": "2026-12-08T07:43:30.926Z",
-      "updatedAt": "2026-12-08T07:43:30.926Z"
+      "updatedAt": "2026-12-08T10:18:50.131Z"
     },
     {
       "id": "eb3eae14-415b-4f90-b20a-512d6d5cc965",
@@ -7608,5 +7618,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 296
+  "catalogRevision": 297
 }
