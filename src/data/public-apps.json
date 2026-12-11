@@ -1,6 +1,11 @@
 {
   "assetManifest": [
     {
+      "path": "/app-thumbnails/00b42b0f-bfdd-402c-bf96-6439d197649a.png",
+      "size": 98302,
+      "sha256": "fda8b23b6c35f487bd3ce791768fcc02cbf307dde9755748b6ae24f859abbf72"
+    },
+    {
       "path": "/app-thumbnails/0118a475-a6af-4be2-849e-416bcd2e9ee8.png",
       "size": 698720,
       "sha256": "f5b8206622f4e8c5614b47cddae33fb7bcc78280be0eb95539f38e31b1ef4331"
@@ -474,6 +479,11 @@
       "path": "/app-thumbnails/7d8cff7a-3eba-4eb9-9b55-d5fd80118487.png",
       "size": 97754,
       "sha256": "91fa1fba8f24e991cf717d3a27dc07fd742875055f62fd1f41f95f70aa66441e"
+    },
+    {
+      "path": "/app-thumbnails/7fa35d35-635c-4801-90c4-5e91add91657.png",
+      "size": 76887,
+      "sha256": "99bdfb163e20f9d82084a032cf0ffc6f1829647bc3aedb1f7078646550f23d6c"
     },
     {
       "path": "/app-thumbnails/81b7d109-9d04-4497-b182-d148d40282f4.webp",
@@ -952,9 +962,87 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-10T01:47:34.293Z",
-  "appCount": 190,
+  "generatedAt": "2026-12-11T22:30:10.608Z",
+  "appCount": 192,
   "apps": [
+    {
+      "id": "00b42b0f-bfdd-402c-bf96-6439d197649a",
+      "title": "문장 탐정단",
+      "summary": "조사가 사라진 말랑 마을을 걸어 다니며 8개 사건의 단서를 읽고, 조사·어미 카드로 문장을 복원하는 초등 3~4학년용 2D RPG 추리 게임입니다.",
+      "url": "https://wbmaker2.github.io/sentence-detectives/",
+      "githubUrl": "https://github.com/WBmaker2/sentence-detectives",
+      "tags": [
+        "국어",
+        "게임",
+        "추론",
+        "탐구",
+        "관찰",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/00b42b0f-bfdd-402c-bf96-6439d197649a.png",
+      "subject": "국어",
+      "grade": "초등 3~4학년",
+      "memo": "사건 1~8을 한 판 10~14분으로 풀며 조사·어미의 역할을 익힙니다. 사건 4와 5 사이에 은/는 대조 수첩 수업이 있어 초등 국어의 문법 도입·정리 활동에 활용할 수 있습니다.",
+      "subjects": [
+        "국어"
+      ],
+      "gradeBands": [
+        "3-4"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "장면 관찰",
+        "단서 읽기",
+        "문장 조립",
+        "연출로 검증",
+        "판결·회고"
+      ],
+      "createdAt": "2026-12-11T22:19:16.971Z",
+      "updatedAt": "2026-12-11T22:19:16.971Z"
+    },
+    {
+      "id": "7fa35d35-635c-4801-90c4-5e91add91657",
+      "title": "교육 게임 허브",
+      "summary": "초등·중등 학생과 교사가 교육 게임 10종을 한곳에서 찾고 바로 실행할 수 있는 웹앱 모음 허브입니다. 과목·학년·유형 필터와 진도 표시로 수업에 맞는 게임을 고를 수 있습니다.",
+      "url": "https://wbmaker2.github.io/education-hub/",
+      "githubUrl": "https://github.com/WBmaker2/education-hub",
+      "tags": [
+        "게임",
+        "자료 탐색",
+        "도구",
+        "수업",
+        "퀴즈",
+        "창의활동"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/7fa35d35-635c-4801-90c4-5e91add91657.png",
+      "subject": "수학·국어·과학·영어",
+      "grade": "초등 3학년~중등",
+      "memo": "수업 시작 전에 허브에서 과목·학년으로 게임을 골라 바로 실행하고, 활동 후 진도 표시로 이어서 할 게임을 확인합니다.",
+      "subjects": [
+        "수학",
+        "국어",
+        "과학",
+        "영어"
+      ],
+      "gradeBands": [
+        "secondary",
+        "3-4"
+      ],
+      "audience": "mixed",
+      "interactionType": "reference",
+      "learningProcess": [
+        "게임 탐색",
+        "과정 선택",
+        "실행·관찰",
+        "결과 확인",
+        "진도 확인"
+      ],
+      "createdAt": "2026-12-10T15:02:38.983Z",
+      "updatedAt": "2026-12-10T15:02:38.983Z"
+    },
     {
       "id": "abe0e6c5-71d7-43f0-829a-bf7867096d42",
       "title": "영어 듣기 플레이어",
@@ -7659,5 +7747,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 299
+  "catalogRevision": 301
 }
