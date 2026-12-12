@@ -21,6 +21,11 @@
       "sha256": "49adaee233b8bcde6f951c15dd123cff035d156fcf701222a9e5041fd48289a8"
     },
     {
+      "path": "/app-thumbnails/056e1ee1-a5cc-4e62-a619-593e5cf2d14a.png",
+      "size": 226970,
+      "sha256": "9bb63b1594f76acc2d0dd6c84930745d71c21668151065afdaca1e23de220631"
+    },
+    {
       "path": "/app-thumbnails/0a1a350d-2f4d-4676-ba63-f33ad2147328.png",
       "size": 290961,
       "sha256": "c3f4f66b85af9c9e3515d5bbace566d1eb51288acdd96c5a129a66bdbbf92758"
@@ -109,6 +114,11 @@
       "path": "/app-thumbnails/2488af2f-537a-42ee-87ab-e41b0101877e.png",
       "size": 105522,
       "sha256": "4fe8798548af896cda022b549144e09906335d4f942d1b978c58d194eb5319aa"
+    },
+    {
+      "path": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
+      "size": 236100,
+      "sha256": "ef16276c7a1dc5c5134c2aace3a06f63517633b1627771502305d2c25e6a4ea2"
     },
     {
       "path": "/app-thumbnails/25f6d160-3efc-42c7-accd-4f62eb0f7635.png",
@@ -301,6 +311,11 @@
       "sha256": "18ac54f307dab5e86e53438a3ff0c6c8dcfc36f2398f5ec0ad5eeb70e6df216e"
     },
     {
+      "path": "/app-thumbnails/5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c.png",
+      "size": 164871,
+      "sha256": "697cf6688ec32a35f440b5c5638e836475913a995df0d5e9065195333f383bef"
+    },
+    {
       "path": "/app-thumbnails/5ef17cbc-50b3-4c64-ade4-4309f51a5fe7.png",
       "size": 281518,
       "sha256": "cfdf1497bb8d9615aed5888401199e7d6c862692180bc2b4e92c4a22a89f19c2"
@@ -389,6 +404,11 @@
       "path": "/app-thumbnails/7057e281-7cfb-44be-8e57-9a20f15dc162.png",
       "size": 107098,
       "sha256": "a8a0fea5a8b0b5d162b357a239ab62094d4cc3a0f494a5d90cce7bf831377eed"
+    },
+    {
+      "path": "/app-thumbnails/70d935ea-7dd6-474f-8553-5256870e3e0c.png",
+      "size": 245344,
+      "sha256": "9da37a3ab3f104b5e33dbdc1142fad742058c4d59f84add91a10d67b3d144fd3"
     },
     {
       "path": "/app-thumbnails/736cd0af-e7f1-44e3-9780-80770b3e8f09.png",
@@ -972,9 +992,161 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-12T13:22:33.201Z",
-  "appCount": 194,
+  "generatedAt": "2026-12-12T23:54:45.774Z",
+  "appCount": 198,
   "apps": [
+    {
+      "id": "056e1ee1-a5cc-4e62-a619-593e5cf2d14a",
+      "title": "도서 선정·독후활동 스튜디오 (BookBridge)",
+      "summary": "사서·담임교사가 희망 도서(CSV·Excel·DLS)의 중복·유해성·KDC 분류·예산을 검토하고 심의서·에듀파인·가정통신문(.hwpx/.xlsx), 다국어 독후활동지, 온책읽기 차시안과 학생 QR 퀴즈·빙고까지 제작하는 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/book-bridge/",
+      "githubUrl": "https://github.com/WBmaker2/book-bridge",
+      "tags": [
+        "국어",
+        "업무",
+        "도구",
+        "수업",
+        "인공지능",
+        "담임"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/056e1ee1-a5cc-4e62-a619-593e5cf2d14a.png",
+      "subject": "국어·교과융합",
+      "grade": "초등~고등학교·교사용",
+      "memo": "신간 도서 선정위원회 전 희망 도서 CSV·Excel·DLS 파일을 올려 중복·KDC 분류·10% 할인 예산을 집계하고 심의서(.hwpx)·에듀파인 산출기초서(.xlsx)·가정통신문(.hwpx)을 일괄 산출합니다. 선정 도서는 교과 연계 추천, QR 도서관 게시판 카드 인쇄, 다문화 이중언어 독후활동지, 온책읽기 차시안 및 태블릿용 QR 독서 퀴즈·빙고 수업에 바로 활용할 수 있습니다.",
+      "subjects": [
+        "국어",
+        "교과융합"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "희망도서 업로드·중복 제거",
+        "AI 검토·예산 집계",
+        "교과 큐레이션·카드 인쇄",
+        "HWPX 활동지 제작",
+        "학생 QR 퀴즈·빙고"
+      ],
+      "createdAt": "2026-12-12T23:45:33.439Z",
+      "updatedAt": "2026-12-12T23:45:33.439Z"
+    },
+    {
+      "id": "70d935ea-7dd6-474f-8553-5256870e3e0c",
+      "title": "학급 자리배치·역할 공정 배정기 (SeatCraft)",
+      "summary": "담임교사가 학생 실명을 외부에 전송하지 않고(Zero-PII) 시력·분리·구역·전월 짝꿍 중복 금지 등 생활지도 제약조건을 위반 0건으로 만족하는 학급 자리배치·모둠·1인 1역할을 공정하게 배정하고 한글(.hwpx)·PNG로 출력하는 학급경영 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/seat-craft/",
+      "githubUrl": "https://github.com/WBmaker2/seat-craft",
+      "tags": [
+        "자리",
+        "담임",
+        "공정",
+        "배분",
+        "업무",
+        "도구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/70d935ea-7dd6-474f-8553-5256870e3e0c.png",
+      "subject": "교무·창의적 체험활동",
+      "grade": "교사용",
+      "memo": "매월 자리 바꾸기, 협동학습 모둠 편성, 1인 1역할 배정 시 활용합니다. 로컬 브라우저에만 실명을 저장해 개인정보를 보호하며, 스마트 안전 교환·최소 이동 재조정·교실 TV 공개 및 발표자 추첨·2페이지 합본 한글(.hwpx)·AES-256 암호화 백업을 지원합니다.",
+      "subjects": [
+        "교무",
+        "창의적 체험활동"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "조건 설정",
+        "제약 검산",
+        "후보안 비교",
+        "수동 미세조정",
+        "교실 공개·출력"
+      ],
+      "createdAt": "2026-12-12T23:44:30.308Z",
+      "updatedAt": "2026-12-12T23:44:30.308Z"
+    },
+    {
+      "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
+      "title": "ExamGuard — 지필평가 출제 원안지 사전 검토관",
+      "summary": "중·고등학교 교과 출제교사와 교차 검토 교사가 지필평가·모의평가·형성평가 원안지(PDF·HWPX·이미지)의 복수정답, 정답 불일치, 배점·분류표 오류, 단서 누설, 채점기준표 결함을 인쇄 전에 점검하는 사전 검토 웹앱",
+      "url": "https://wbmaker2.github.io/exam-guard/",
+      "githubUrl": "https://github.com/WBmaker2/exam-guard",
+      "tags": [
+        "업무",
+        "도구",
+        "형성평가",
+        "인공지능",
+        "PDF",
+        "팩트체크"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
+      "subject": "전교과",
+      "grade": "중학교~고등학교",
+      "memo": "정기고사·모의평가·형성평가 출제 후 교차 검토 단계에서 원안지(PDF·HWPX)와 이원목적분류표를 올려 로컬 마스킹 후 복수정답·정답 불일치·배점 오류를 사전 점검하고, 한컴 한글 검토의견서(.hwpx)나 A4 공문 보고서로 출력해 활용합니다. API 키 없이도 3쪽 수학Ⅰ 모의 원안지 샘플 체험 모드로 전체 기능을 바로 살펴볼 수 있습니다.",
+      "subjects": [
+        "전교과"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "원안지 업로드·마스킹",
+        "구조·배점 자동 검산",
+        "문항 독립 풀이·검토",
+        "분류표·채점기준 감사",
+        "검토의견서 출력"
+      ],
+      "createdAt": "2026-12-12T23:44:28.766Z",
+      "updatedAt": "2026-12-12T23:44:28.766Z"
+    },
+    {
+      "id": "5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c",
+      "title": "인수인계 매뉴얼 압축기 (HandoverKit)",
+      "summary": "전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)의 개인정보를 자동 비식별화하고, 3월~익년 2월 월별 타임라인·에듀파인 예산 맵·주의사항이 담긴 연간 인수인계 매뉴얼(.hwpx)과 마감 캘린더(.ics)로 압축하는 교사용 업무 인수인계 코파일럿입니다.",
+      "url": "https://wbmaker2.github.io/handover-kit/",
+      "githubUrl": "https://github.com/WBmaker2/handover-kit",
+      "tags": [
+        "업무",
+        "도구",
+        "인공지능",
+        "자료 탐색",
+        "공유",
+        "PDF"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c.png",
+      "subject": "교무·행정",
+      "grade": "교사용",
+      "memo": "2~3월 인사이동·부서 변경 시 전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)를 3월~익년 2월 연간 매뉴얼(.hwpx)과 마감 캘린더(.ics), 암호화 공유 패키지(.handover.enc)로 압축합니다. 학기 중에는 이달의 D-21 임박 업무 브리핑, 근거 파일 원문 대조, 업무별 올해 기안·품의 초안(.hwpx) 생성, 전임자 파일 기반 Q&A 및 차년도 자동 갱신까지 이어서 활용할 수 있습니다. API 키 없이도 2025 과학교육부 샘플 매뉴얼로 즉시 체험 가능합니다.",
+      "subjects": [
+        "교무",
+        "행정"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "폴더 업로드·비식별화",
+        "연간 타임라인·예산 압축",
+        "인라인 편집·근거 대조",
+        "기안 초안 작성",
+        "인수인계 공유·갱신"
+      ],
+      "createdAt": "2026-12-12T23:42:33.982Z",
+      "updatedAt": "2026-12-12T23:42:33.982Z"
+    },
     {
       "id": "dd9c3b08-11ad-4844-a6e1-20d10ea846f2",
       "title": "전기가 흐르는 마을",
@@ -7832,5 +8004,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 303
+  "catalogRevision": 307
 }
