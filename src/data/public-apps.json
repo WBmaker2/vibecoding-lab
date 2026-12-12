@@ -871,9 +871,19 @@
       "sha256": "86d6a17c4cf7bf993198f49b184337251188cf9d060a5977c0276205b69d12ac"
     },
     {
+      "path": "/app-thumbnails/dd9c3b08-11ad-4844-a6e1-20d10ea846f2.png",
+      "size": 454971,
+      "sha256": "d2f352a0ae71fb3194d91dff26d4faaf9e31e164009546fb79eb088431bafaae"
+    },
+    {
       "path": "/app-thumbnails/de70eb9d-68ba-443d-ba6f-2613e6973c3d.png",
       "size": 86147,
       "sha256": "50fa4263bc12db2dde57438c2499e4598753a137e6db64ad181b904b3e81838f"
+    },
+    {
+      "path": "/app-thumbnails/e273af80-f6fb-46cd-a630-ec0cf6bc01b1.png",
+      "size": 529121,
+      "sha256": "40ca5a6d8621daabf5ea88ac04b522da1436c18d8d7a70ebdf627e488b1da667"
     },
     {
       "path": "/app-thumbnails/e3673005-3e93-42cd-9076-044480a41344.png",
@@ -962,9 +972,84 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-11T22:30:10.608Z",
-  "appCount": 192,
+  "generatedAt": "2026-12-12T13:22:33.201Z",
+  "appCount": 194,
   "apps": [
+    {
+      "id": "dd9c3b08-11ad-4844-a6e1-20d10ea846f2",
+      "title": "전기가 흐르는 마을",
+      "summary": "정전이 일어난 밤의 마을에서 어린 전기 기사가 되어 전선을 잇고 회로를 시험하며 축제의 불을 밝히는 전기 회로 퍼즐입니다.",
+      "url": "https://wbmaker2.github.io/current-town/",
+      "githubUrl": "https://github.com/WBmaker2/current-town",
+      "tags": [
+        "과학",
+        "전기회로",
+        "시뮬레이션",
+        "게임",
+        "관찰",
+        "탐구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/dd9c3b08-11ad-4844-a6e1-20d10ea846f2.png",
+      "subject": "과학",
+      "grade": "초등 5~6학년",
+      "memo": "한 블록 3~5분, 한 구역 10~15분이라 방과후 과학 동아리나 가정 학습에서 짧게 이어 하기 좋습니다. 6개 구역 18블록과 폭풍의 밤 보스로 이어지며, 2구역에서는 전구를 직렬로 더 달면 오히려 어두워지는 결과를 직접 확인하고 회로를 진단·수리합니다.",
+      "subjects": [
+        "과학"
+      ],
+      "gradeBands": [
+        "5-6"
+      ],
+      "audience": "student",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "예측",
+        "회로 구성",
+        "시험",
+        "관찰",
+        "진단",
+        "수리"
+      ],
+      "createdAt": "2026-12-12T13:11:44.863Z",
+      "updatedAt": "2026-12-12T13:11:44.863Z"
+    },
+    {
+      "id": "e273af80-f6fb-46cd-a630-ec0cf6bc01b1",
+      "title": "지도 배달부",
+      "summary": "돌아간 종이 지도를 90도씩 돌려 방위·기호·지형을 읽고, 해 지기 전에 소포를 배달하는 초등 3~4학년 지도 읽기 게임입니다.",
+      "url": "https://wbmaker2.github.io/map-courier/",
+      "githubUrl": "https://github.com/WBmaker2/map-courier",
+      "tags": [
+        "사회",
+        "지도",
+        "게임형",
+        "수업",
+        "탐구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e273af80-f6fb-46cd-a630-ec0cf6bc01b1.png",
+      "subject": "사회",
+      "grade": "초등 3~4학년",
+      "memo": "초등 사회 지도 읽기 단원에서 10~15분 동안 1~6일차 배달을 플레이합니다. 방위·기호·축척·지형을 실제 경로 선택에 적용하고, 같은 날 다시 배달하며 내 최고 경로와 비교합니다.",
+      "subjects": [
+        "사회"
+      ],
+      "gradeBands": [
+        "3-4"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "방위 확인",
+        "지도 돌리기",
+        "기호 읽기",
+        "거리·지형 비교",
+        "경로 선택",
+        "배달 결과 확인"
+      ],
+      "createdAt": "2026-12-12T13:07:51.963Z",
+      "updatedAt": "2026-12-12T13:07:51.963Z"
+    },
     {
       "id": "00b42b0f-bfdd-402c-bf96-6439d197649a",
       "title": "문장 탐정단",
@@ -7747,5 +7832,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 301
+  "catalogRevision": 303
 }
