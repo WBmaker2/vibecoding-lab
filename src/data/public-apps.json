@@ -291,6 +291,11 @@
       "sha256": "ecff08ba71fe62b443a1a8d607d68ac9605b9cdd052d12f2d4fc319cc590b6f4"
     },
     {
+      "path": "/app-thumbnails/560c0694-1329-4140-a255-7815bd603936.png",
+      "size": 159452,
+      "sha256": "b32e39dfb4d1e95bc8cf023733f267f5af617506c08bbc9d9e3478cad86816b5"
+    },
+    {
       "path": "/app-thumbnails/56f95ab1-4ad1-45b6-8eac-e5ba6cf543b8.png",
       "size": 128680,
       "sha256": "9dc0726fcaad1936fbe997db65160ef4d7fcee70c71a2c691f77d53070acc6e5"
@@ -992,9 +997,43 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-12T23:54:45.774Z",
-  "appCount": 198,
+  "generatedAt": "2026-12-13T12:36:43.025Z",
+  "appCount": 199,
   "apps": [
+    {
+      "id": "560c0694-1329-4140-a255-7815bd603936",
+      "title": "코인 러시",
+      "summary": "14개의 코인을 모아 제한 시간 안에 깃발에 도착하는 3D 타임어택 플랫포머. 5개 레벨, 별점과 레벨 해금, 최고 기록 고스트, 모바일 터치 조작을 지원합니다.",
+      "url": "https://wbmaker2.github.io/coin-rush/",
+      "githubUrl": "https://github.com/WBmaker2/coin-rush",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "실시간",
+        "관찰",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/560c0694-1329-4140-a255-7815bd603936.png",
+      "subject": "정보",
+      "grade": null,
+      "memo": null,
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "경로 계획",
+        "실행·관찰",
+        "재도전",
+        "기록 비교"
+      ],
+      "createdAt": "2026-12-13T12:27:03.366Z",
+      "updatedAt": "2026-12-13T12:27:03.366Z"
+    },
     {
       "id": "056e1ee1-a5cc-4e62-a619-593e5cf2d14a",
       "title": "도서 선정·독후활동 스튜디오 (BookBridge)",
@@ -8004,5 +8043,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 307
+  "catalogRevision": 308
 }
