@@ -166,6 +166,11 @@
       "sha256": "c851a2c80cc5728f25b4e0a21523c7976639f3e8933cdfbfc0b2680345bccb16"
     },
     {
+      "path": "/app-thumbnails/361dcfcb-d366-47fd-8e9d-b15729023804.png",
+      "size": 794690,
+      "sha256": "b00af9b1d063517d1d803e3413cedbed884aecb0f724873fb1b137bd3507b7b3"
+    },
+    {
       "path": "/app-thumbnails/373e131a-54eb-41a6-852f-aa54431b29c8.png",
       "size": 290076,
       "sha256": "6dede1aa4b1f7c50b3c3ed8c9d87967ad1656a0ede08b6430e10d21d70bc7c91"
@@ -261,6 +266,11 @@
       "sha256": "cf15ee4b65318a89efdfb39843921db6b27a3f75551423371982978c44098117"
     },
     {
+      "path": "/app-thumbnails/4dedaaef-7f50-46f2-99e9-479f3f6da96a.png",
+      "size": 115298,
+      "sha256": "9c0b0cb61b144386c7aca3df20e37be6f97f7ee6b4d5d7841c1eb322c8d32f4a"
+    },
+    {
       "path": "/app-thumbnails/4e42e95a-b5ef-4b27-9876-9004781a04e8.png",
       "size": 113512,
       "sha256": "f30e7c79ea7b4c45ad5d1b59cd8f67cb9ac141744d3e88b07294a8e683207afd"
@@ -336,9 +346,19 @@
       "sha256": "a9e1b63fee233d350fdecaaca0466ef8d4984c07e003c9b82292c2af750b57ac"
     },
     {
+      "path": "/app-thumbnails/6066d812-53a9-4c49-b5cb-352a6160c237.png",
+      "size": 320676,
+      "sha256": "660aa70994e2c068d53a629c9e6e19547e3dd325be4675ed22168da3d540abb1"
+    },
+    {
       "path": "/app-thumbnails/60a17df9-8c45-4c45-95b9-45059b9c342a.png",
       "size": 433539,
       "sha256": "a264a4afa726358a86d4eb1e19fdd40ca7ba4b60cbf9c2c4978b77d9cfb2a7b1"
+    },
+    {
+      "path": "/app-thumbnails/62220e78-1a43-4599-84fa-bbbae3933397.png",
+      "size": 208871,
+      "sha256": "31f3b96aa326a89c01a89454ee59b38610edd7c0ef63c49ad69cc1a6839755e9"
     },
     {
       "path": "/app-thumbnails/624e768f-411c-4521-90aa-fd4c8fa18be8.png",
@@ -369,6 +389,11 @@
       "path": "/app-thumbnails/680f7079-9f3a-4b90-ab32-e418cd40aab9.png",
       "size": 125205,
       "sha256": "901a13322328d7e6c87cf9ae45ba657505b23a0356fb7e2fc9bf67b1cbdfa6e8"
+    },
+    {
+      "path": "/app-thumbnails/68e0bfc7-d8d7-4469-8063-c542c02bb4de.png",
+      "size": 282600,
+      "sha256": "4685ba51b937c36f019fd7ae1da62a481277bff7c135304332665fef989cb223"
     },
     {
       "path": "/app-thumbnails/6a156b7b-8b4d-42f5-b17a-9708480597fb.png",
@@ -966,6 +991,11 @@
       "sha256": "d58a60ca8b7186ebc14f574d4a8dc90b4f373617dc14c6a8b9ed22dacd5bc54a"
     },
     {
+      "path": "/app-thumbnails/f8516e5a-3726-438a-bb39-4c3a8d2beecf.png",
+      "size": 145271,
+      "sha256": "aced26e1e492d1cf2fee48b3c33d4df461f9b63032c688a65eefc64a2642f648"
+    },
+    {
       "path": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.png",
       "size": 524450,
       "sha256": "b39a8dd41ea95bf7a3fbca5d0bc6eb0df1bab74f5e4254a4a1f3eb9d7d2c3a87"
@@ -997,9 +1027,229 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-13T12:36:43.025Z",
-  "appCount": 199,
+  "generatedAt": "2026-12-16T13:40:01.613Z",
+  "appCount": 205,
   "apps": [
+    {
+      "id": "62220e78-1a43-4599-84fa-bbbae3933397",
+      "title": "NeisAudit (NEIS 생기부 마감 감사관)",
+      "summary": "초·중·고 교사가 작성한 NEIS 학교생활기록부 초안을 브라우저 로컬(Zero-PII)에서 바이트·기재 금지어·어미·오타·문장 중복까지 즉시 감사하고, 선택적 Gemini 문맥 교정 후 NEIS XLSX/CSV 및 자체점검 결과서(.hwpx)로 내보내는 교사 업무 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/neis-audit/",
+      "githubUrl": "https://github.com/WBmaker2/neis-audit",
+      "tags": [
+        "업무",
+        "담임",
+        "도구",
+        "인공지능",
+        "데이터 품질",
+        "팩트체크"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/62220e78-1a43-4599-84fa-bbbae3933397.png",
+      "subject": "전 교과·창체·행발",
+      "grade": "초·중·고등학교",
+      "memo": "학기말 생기부 마감 전 25~150명분 세특·창체·행발 초안의 NEIS 바이트 초과, 교육부 기재요령 위반(초·중·고 영역별 규칙·초등 유연 어미 포함), 학생 간 문장 중복·영역 간 이중 기재를 오프라인(Zero-PII) 및 선택적 BYOK Gemini로 일괄 점검·교정합니다. 학급 통계·상투어 레이더, 익명 워크스페이스·명부 재결합, NEIS XLSX/CSV 및 교내 증빙용 자체점검 결과서(.hwpx) 출력을 지원합니다.",
+      "subjects": [
+        "전 교과",
+        "창체",
+        "행발"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "초안 일괄 불러오기",
+        "로컬 1차 감사",
+        "중복·금지어·어미 교정",
+        "교차점검",
+        "NEIS 업로드용 내보내기"
+      ],
+      "createdAt": "2026-12-16T13:37:34.795Z",
+      "updatedAt": "2026-12-16T13:37:34.795Z"
+    },
+    {
+      "id": "f8516e5a-3726-438a-bb39-4c3a8d2beecf",
+      "title": "코드 수리 파이프라인",
+      "summary": "깨진 코드를 고쳐 실행 결과를 검증하는 파이프라인 학습 게임",
+      "url": "https://wbmaker2.github.io/code-repair-pipeline/",
+      "githubUrl": "https://github.com/WBmaker2/code-repair-pipeline",
+      "tags": [
+        "게임",
+        "게임형",
+        "공유",
+        "과학",
+        "관찰",
+        "감상"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f8516e5a-3726-438a-bb39-4c3a8d2beecf.png",
+      "subject": "컴퓨터·알고리즘",
+      "grade": "중학 2~고등 2",
+      "memo": "깨진 코드를 고쳐 실행 결과를 검증하는 파이프라인 학습 게임이다. 문제 목록, 버그 유형 필터, 난이도 필터, 3단계 힌트, 오답노트 이력, 코드 복사/공유를 제공한다.",
+      "subjects": [
+        "컴퓨터",
+        "알고리즘"
+      ],
+      "gradeBands": [
+        "secondary",
+        "1-2"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "문제 해결",
+        "피드백",
+        "반복"
+      ],
+      "createdAt": "2026-12-15T23:04:05.777Z",
+      "updatedAt": "2026-12-15T23:04:05.777Z"
+    },
+    {
+      "id": "361dcfcb-d366-47fd-8e9d-b15729023804",
+      "title": "매치3 랩 (match3-lab)",
+      "summary": "같은 타일 3개 이상을 가로·세로로 이어 터뜨리는 매치-3 퍼즐 게임입니다. 타일을 드래그해 바꾸며, 터질 때 불꽃·점수 텍스트·화면 흔들림·잔상·효과음이 나오고 브라우저에서 바로 실행할 수 있습니다.",
+      "url": "https://wbmaker2.github.io/match3-lab/",
+      "githubUrl": "https://github.com/WBmaker2/match3-lab",
+      "tags": [
+        "게임",
+        "게임형",
+        "관찰",
+        "소리",
+        "창의활동"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/361dcfcb-d366-47fd-8e9d-b15729023804.png",
+      "subject": "정보",
+      "grade": null,
+      "memo": "fraction-gems 본 프로젝트 전 Phase 0 워밍업으로 만든 매치-3 웹 게임. 타일을 드래그해 3매치를 만들고, 4매치 이상에서 강한 흔들림·히트스톱·타일 플래시와 코인 보상음이 난다. 설치 없이 브라우저에서 실행되며 왼쪽 위 '다시 시작' 버튼으로 새 보드를 시작한다.",
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "타일 관찰",
+        "드래그 조작",
+        "3매치 확인",
+        "연출 비교"
+      ],
+      "createdAt": "2026-12-15T11:40:43.066Z",
+      "updatedAt": "2026-12-15T11:40:43.066Z"
+    },
+    {
+      "id": "68e0bfc7-d8d7-4469-8063-c542c02bb4de",
+      "title": "왕의 만찬",
+      "summary": "손님 수에 맞춰 4인분 조리법을 같은 비율로 늘려 여덟 개의 상을 차리는 비례 퍼즐. 빵·고기·포도·버섯·치즈·사과·생선·꿀을 접시에 놓고 비율과 총량을 검증한다.",
+      "url": "https://wbmaker2.github.io/royal-banquet/",
+      "githubUrl": "https://github.com/WBmaker2/royal-banquet",
+      "tags": [
+        "수학",
+        "분수",
+        "추론",
+        "게임",
+        "게임형",
+        "관찰"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/68e0bfc7-d8d7-4469-8063-c542c02bb4de.png",
+      "subject": "수학",
+      "grade": "초등 고학년~중학교",
+      "memo": "8개 상에서 기준 인분(2·3·4인분)과 손님 수의 배수를 계산해 접시를 채우고, 틀리면 어느 재료가 몇 몫 많은지 확인한다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "기준 인분 확인",
+        "배수 계산",
+        "재료 배분",
+        "비율 검증",
+        "봉사"
+      ],
+      "createdAt": "2026-12-15T10:02:35.343Z",
+      "updatedAt": "2026-12-15T10:02:35.343Z"
+    },
+    {
+      "id": "6066d812-53a9-4c49-b5cb-352a6160c237",
+      "title": "네 개의 깃발",
+      "summary": "유언장의 분수대로 12×10 영지를 네 가문의 땅으로 나누는 분수·넓이 측량 퍼즐. 집을 자기 땅 안에 두고 울타리를 그어 봉인하며 분수와 넓이를 익힌다.",
+      "url": "https://wbmaker2.github.io/claw-and-blade/",
+      "githubUrl": "https://github.com/WBmaker2/claw-and-blade",
+      "tags": [
+        "수학",
+        "분수",
+        "도형",
+        "측정",
+        "게임",
+        "관찰"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6066d812-53a9-4c49-b5cb-352a6160c237.png",
+      "subject": "수학",
+      "grade": "초등 고학년~중학교",
+      "memo": "한 차시 20~25분. 유언장의 분수대로 12×10 영지를 나누고, 측량 잉크로 넓이를 확인한 뒤 봉인 보고서로 오류를 고친다. 플레이 기록은 기기에만 저장된다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "분수 읽기",
+        "남은 땅 계산",
+        "넓이 측정",
+        "울타리 계획",
+        "봉인 검증"
+      ],
+      "createdAt": "2026-12-15T10:00:33.991Z",
+      "updatedAt": "2026-12-15T10:00:33.991Z"
+    },
+    {
+      "id": "4dedaaef-7f50-46f2-99e9-479f3f6da96a",
+      "title": "한 방울 연구소",
+      "summary": "손님의 요청에 맞는 분수 병을 골라 붓고, 넘치지도 모자라지도 않게 영약을 완성하는 초5 분수 퍼즐 RPG. 손님 5명 캠페인과 2장 전이 레벨·도전 2개를 플레이할 수 있습니다.",
+      "url": "https://wbmaker2.github.io/one-drop-lab/",
+      "githubUrl": "https://github.com/WBmaker2/one-drop-lab",
+      "tags": [
+        "수학",
+        "분수",
+        "게임",
+        "게임형",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/4dedaaef-7f50-46f2-99e9-479f3f6da96a.png",
+      "subject": "수학",
+      "grade": "초등 5학년",
+      "memo": "초5 분수 단원 마무리 10~15분 활동. 1장 손님 5명 이후 2장 전이 레벨 3개와 도전 2개로 심화. 플레이 기록(F2/설정)은 기기에만 저장되고 로그인은 없습니다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "5-6"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "목표 확인",
+        "분수 비교·통분",
+        "병 선택",
+        "붓기·관찰",
+        "실패 원인 확인",
+        "재시도"
+      ],
+      "createdAt": "2026-12-14T10:46:30.716Z",
+      "updatedAt": "2026-12-14T10:46:30.716Z"
+    },
     {
       "id": "560c0694-1329-4140-a255-7815bd603936",
       "title": "코인 러시",
@@ -8043,5 +8293,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 308
+  "catalogRevision": 314
 }
