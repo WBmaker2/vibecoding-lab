@@ -12,6 +12,10 @@ describe("UpdateHistory", () => {
       name: "Hong's Vibe Coding Lab 업데이트 내역"
     });
 
+    expect(dialog).toHaveTextContent("2026-12-17");
+    expect(dialog).toHaveTextContent(
+      "빠른 수업 모음의 이름을 학년 중심으로 정리하고, 각 모음이 해당 학년의 모든 교과 앱을 보여 주도록 연결을 수정했습니다."
+    );
     expect(dialog).toHaveTextContent("2026-12-16");
     expect(dialog).toHaveTextContent(
       "앱이 200개를 넘어서는 규모에 맞춰 필터 건수를 실시간으로 계산하고, 조건 칩을 하나씩 제거하거나 모바일 필터를 편하게 열고 닫을 수 있게 개선했습니다."

@@ -4,6 +4,12 @@ import { useEffect, useRef, useState } from "react";
 
 export const UPDATE_HISTORY = [
   {
+    date: "2026-12-17",
+    kind: "개선",
+    detail:
+      "빠른 수업 모음의 이름을 학년 중심으로 정리하고, 각 모음이 해당 학년의 모든 교과 앱을 보여 주도록 연결을 수정했습니다."
+  },
+  {
     date: "2026-12-16",
     kind: "개선",
     detail:

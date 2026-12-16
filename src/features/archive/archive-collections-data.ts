@@ -19,16 +19,14 @@ export interface ArchiveCollectionPreset {
 export const ARCHIVE_COLLECTIONS: ArchiveCollectionPreset[] = [
   {
     id: "science-upper-elementary",
-    label: "초등 5~6학년 과학",
-    description: "초등 고학년 과학 탐구·실험·시뮬레이션을 한곳에서 봅니다.",
-    subjects: ["과학"],
+    label: "초등 5~6학년",
+    description: "초등 5~6학년 수업에 맞는 교과·탐구·활동 앱을 한곳에서 봅니다.",
     gradeBands: ["5-6"]
   },
   {
     id: "math-middle-elementary",
-    label: "초등 3~4학년 수학",
-    description: "초등 중학년 수학 개념·연습·시각화 앱을 모았습니다.",
-    subjects: ["수학"],
+    label: "초등 3~4학년",
+    description: "초등 3~4학년 수업에 맞는 교과·개념·활동 앱을 모았습니다.",
     gradeBands: ["3-4"]
   },
   {
@@ -45,9 +43,8 @@ export const ARCHIVE_COLLECTIONS: ArchiveCollectionPreset[] = [
   },
   {
     id: "secondary-science",
-    label: "중·고등 과학",
-    description: "중학교와 고등학교 과학 수업에 맞춘 탐구·시뮬레이션 앱입니다.",
-    subjects: ["과학"],
+    label: "중·고등학교",
+    description: "중학교·고등학교 수업에 맞는 탐구·시뮬레이션·활동 앱을 모았습니다.",
     gradeBands: ["secondary"]
   },
   {

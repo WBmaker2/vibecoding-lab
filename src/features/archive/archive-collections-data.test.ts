@@ -26,12 +26,30 @@ function makeApp(
 }
 
 describe("archive collections data", () => {
-  it("counts apps for each curated collection using structured filters", () => {
+  it("counts apps for each curated collection using only the grade band", () => {
     const apps = [
       makeApp("science-upper", {
         subjects: ["과학"],
         gradeBands: ["5-6"],
         audience: "student"
+      }),
+      makeApp("math-upper", {
+        subjects: ["수학"],
+        gradeBands: ["5-6"],
+        audience: "student",
+        interactionType: "practice"
+      }),
+      makeApp("math-middle", {
+        subjects: ["수학"],
+        gradeBands: ["3-4"],
+        audience: "student",
+        interactionType: "practice"
+      }),
+      makeApp("secondary-general", {
+        subjects: ["국어"],
+        gradeBands: ["secondary"],
+        audience: "student",
+        interactionType: "reference"
       }),
       makeApp("teacher-tool", {
         subjects: ["공통"],
@@ -46,17 +64,26 @@ describe("archive collections data", () => {
     ];
     const counts = getCollectionCounts(apps);
 
-    expect(counts["science-upper-elementary"]).toBe(1);
+    expect(counts["science-upper-elementary"]).toBe(2);
+    expect(counts["math-middle-elementary"]).toBe(1);
+    expect(counts["secondary-science"]).toBe(1);
     expect(counts["teacher-workflow"]).toBe(1);
     expect(counts["lower-elementary"]).toBe(1);
   });
 
   it("builds a shareable home filter link for a collection", () => {
     const collection = getArchiveCollection("teacher-workflow");
+    const upperElementary = getArchiveCollection("science-upper-elementary");
 
     expect(collection).toBeDefined();
     expect(getCollectionFilterQuery(collection!)).toBe(
       "/?audience=teacher&collection=teacher-workflow"
+    );
+    expect(getCollectionFilterQuery(upperElementary!)).toBe(
+      "/?grade=5-6&collection=science-upper-elementary"
+    );
+    expect(getArchiveCollection("secondary-science")?.label).toBe(
+      "중·고등학교"
     );
   });
 });
