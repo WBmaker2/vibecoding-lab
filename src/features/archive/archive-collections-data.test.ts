@@ -85,5 +85,8 @@ describe("archive collections data", () => {
     expect(getArchiveCollection("secondary-science")?.label).toBe(
       "중·고등학교"
     );
+    expect(getArchiveCollection("lower-elementary")?.label).toBe(
+      "초등 1~2학년"
+    );
   });
 });

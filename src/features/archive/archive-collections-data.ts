@@ -49,8 +49,8 @@ export const ARCHIVE_COLLECTIONS: ArchiveCollectionPreset[] = [
   },
   {
     id: "lower-elementary",
-    label: "초등 1~2학년 수업",
-    description: "저학년 수업에 바로 활용할 수 있는 앱을 모았습니다.",
+    label: "초등 1~2학년",
+    description: "초등 1~2학년 수업에 바로 활용할 수 있는 앱을 모았습니다.",
     gradeBands: ["1-2"]
   }
 ];
