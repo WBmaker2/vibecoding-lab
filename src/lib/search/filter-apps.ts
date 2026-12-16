@@ -3,7 +3,8 @@ import {
   normalizeSubjectLabel,
   type AppAudience,
   type AppInteractionType,
-  type GradeBand
+  type GradeBand,
+  type NormalizedAppMetadata
 } from "@/lib/apps/metadata";
 
 export interface SearchableApp {
@@ -31,18 +32,33 @@ export interface AppFilters {
   interactionTypes?: readonly AppInteractionType[];
 }
 
+export interface SearchFilterOptions {
+  includeUrls?: boolean;
+}
+
 export type AppSort = "relevance" | "updated" | "title" | "created";
 
 const ELEMENTARY_GRADE_BANDS = new Set<GradeBand>(["1-2", "3-4", "5-6"]);
+
+interface SearchCacheEntry {
+  metadata: NormalizedAppMetadata;
+  haystack: string;
+  haystackWithUrls: string;
+}
+
+const searchCache = new WeakMap<SearchableApp, SearchCacheEntry>();
 
 function normalizeSearchText(value: unknown): string {
   return typeof value === "string" ? value.trim().toLocaleLowerCase("ko") : "";
 }
 
-function getSearchHaystack(app: SearchableApp): string {
+function buildHaystack(
+  app: SearchableApp,
+  metadata: NormalizedAppMetadata,
+  includeUrls: boolean
+): string {
   return [
-    app.url ?? "",
-    app.githubUrl ?? "",
+    ...(includeUrls ? [app.url ?? "", app.githubUrl ?? ""] : []),
     app.title,
     app.summary,
     ...app.tags,
@@ -51,16 +67,45 @@ function getSearchHaystack(app: SearchableApp): string {
     app.memo ?? "",
     ...(app.subjects ?? []),
     ...(app.gradeBands ?? []),
-    app.audience ?? "",
-    app.interactionType ?? "",
-    ...(app.learningProcess ?? [])
+    ...metadata.subjects,
+    ...metadata.gradeBands,
+    app.audience ?? metadata.audience,
+    app.interactionType ?? metadata.interactionType,
+    ...(app.learningProcess ?? []),
+    ...metadata.learningProcess
   ]
     .map(normalizeSearchText)
     .filter(Boolean)
     .join(" ");
 }
 
-function getQueryTokens(query: string): string[] {
+function getSearchCacheEntry(app: SearchableApp): SearchCacheEntry {
+  const cached = searchCache.get(app);
+  if (cached) return cached;
+
+  const metadata = normalizeAppMetadata(app);
+  const entry: SearchCacheEntry = {
+    metadata,
+    haystack: buildHaystack(app, metadata, false),
+    haystackWithUrls: buildHaystack(app, metadata, true)
+  };
+  searchCache.set(app, entry);
+  return entry;
+}
+
+export function getAppSearchMetadata(app: SearchableApp): NormalizedAppMetadata {
+  return getSearchCacheEntry(app).metadata;
+}
+
+function getSearchHaystack(
+  app: SearchableApp,
+  options?: SearchFilterOptions
+): string {
+  const entry = getSearchCacheEntry(app);
+  return options?.includeUrls ? entry.haystackWithUrls : entry.haystack;
+}
+
+export function getQueryTokens(query: string): string[] {
   return normalizeSearchText(query).split(/\s+/u).filter(Boolean);
 }
 
@@ -70,18 +115,19 @@ function includesAny(values: readonly string[], selected: readonly string[]) {
   return selected.some((value) => normalizedValues.includes(normalizeSearchText(value)));
 }
 
-function matchesStructuredFilters(
+export function matchesAppFilters(
   app: SearchableApp,
   filters: AppFilters | undefined
 ): boolean {
   if (!filters) return true;
 
-  const metadata = normalizeAppMetadata(app);
-  const subjects = metadata.subjects.length > 0
-    ? metadata.subjects
-    : app.subject
-      ? [normalizeSubjectLabel(app.subject)]
-      : [];
+  const metadata = getAppSearchMetadata(app);
+  const subjects =
+    metadata.subjects.length > 0
+      ? metadata.subjects
+      : app.subject
+        ? [normalizeSubjectLabel(app.subject)]
+        : [];
 
   if (!includesAny(subjects, filters.subjects ?? [])) return false;
 
@@ -113,13 +159,35 @@ function matchesStructuredFilters(
   return true;
 }
 
-export function getSearchScore(app: SearchableApp, query: string): number {
+export function matchesTextQuery(
+  app: SearchableApp,
+  query: string,
+  options?: SearchFilterOptions
+): boolean {
+  const tokens = getQueryTokens(query);
+  if (tokens.length === 0) return true;
+  const haystack = getSearchHaystack(app, options);
+  return tokens.every((token) => haystack.includes(token));
+}
+
+export function matchesActiveTags(
+  app: Pick<SearchableApp, "tags">,
+  activeTags: readonly string[]
+): boolean {
+  return activeTags.every((tag) => app.tags.includes(tag));
+}
+
+export function getSearchScore(
+  app: SearchableApp,
+  query: string,
+  options?: SearchFilterOptions
+): number {
   const tokens = getQueryTokens(query);
   if (tokens.length === 0) return 0;
 
   const title = normalizeSearchText(app.title);
   const summary = normalizeSearchText(app.summary);
-  const haystack = getSearchHaystack(app);
+  const haystack = getSearchHaystack(app, options);
   let score = 0;
 
   if (title === tokens.join(" ")) score += 1000;
@@ -138,17 +206,15 @@ export function filterApps<T extends SearchableApp>(
   apps: T[],
   query: string,
   activeTags: string[],
-  filters?: AppFilters
+  filters?: AppFilters,
+  options?: SearchFilterOptions
 ) {
-  const tokens = getQueryTokens(query);
-
-  return apps.filter((app) => {
-    const haystack = getSearchHaystack(app);
-    const queryMatch = tokens.every((token) => haystack.includes(token));
-    const tagMatch = activeTags.every((tag) => app.tags.includes(tag));
-
-    return queryMatch && tagMatch && matchesStructuredFilters(app, filters);
-  });
+  return apps.filter(
+    (app) =>
+      matchesTextQuery(app, query, options) &&
+      matchesActiveTags(app, activeTags) &&
+      matchesAppFilters(app, filters)
+  );
 }
 
 function toTimestamp(value: Date | string | undefined): number {
@@ -160,13 +226,19 @@ function toTimestamp(value: Date | string | undefined): number {
 export function sortApps<T extends SearchableApp>(
   apps: T[],
   sort: AppSort,
-  query = ""
+  query = "",
+  options?: SearchFilterOptions
 ): T[] {
   const sorted = [...apps];
+  const relevanceScores =
+    sort === "relevance"
+      ? new Map(sorted.map((app) => [app, getSearchScore(app, query, options)]))
+      : null;
 
   sorted.sort((left, right) => {
-    if (sort === "relevance") {
-      const scoreDifference = getSearchScore(right, query) - getSearchScore(left, query);
+    if (relevanceScores) {
+      const scoreDifference =
+        (relevanceScores.get(right) ?? 0) - (relevanceScores.get(left) ?? 0);
       if (scoreDifference !== 0) return scoreDifference;
     }
 

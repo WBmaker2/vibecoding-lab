@@ -1,46 +1,22 @@
 "use client";
 
-import type {
-  AppAudience,
-  AppInteractionType,
-  GradeBand
-} from "@/lib/apps/metadata";
+import {
+  ARCHIVE_COLLECTIONS,
+  type ArchiveCollectionPreset
+} from "./archive-collections-data";
 
-export interface ArchiveCollectionPreset {
-  audience?: AppAudience;
-  gradeBands?: GradeBand[];
-  id: string;
-  interactionTypes?: AppInteractionType[];
-  label: string;
-  subjects?: string[];
-}
-
-export const ARCHIVE_COLLECTIONS: ArchiveCollectionPreset[] = [
-  {
-    id: "science-upper-elementary",
-    label: "초등 5~6학년 과학",
-    subjects: ["과학"],
-    gradeBands: ["5-6"]
-  },
-  {
-    id: "teacher-workflow",
-    label: "교사 업무 도구",
-    audience: "teacher"
-  },
-  {
-    id: "active-classroom",
-    label: "활동형 수업",
-    interactionTypes: ["simulation", "collaboration", "creation"]
-  }
-];
+export { ARCHIVE_COLLECTIONS };
+export type { ArchiveCollectionPreset };
 
 interface ArchiveCollectionsProps {
   activeId?: string | null;
+  counts?: Record<string, number>;
   onSelect: (collection: ArchiveCollectionPreset) => void;
 }
 
 export function ArchiveCollections({
   activeId = null,
+  counts,
   onSelect
 }: ArchiveCollectionsProps) {
   return (
@@ -55,7 +31,12 @@ export function ArchiveCollections({
             onClick={() => onSelect(collection)}
             type="button"
           >
-            {collection.label}
+            <span>{collection.label}</span>
+            {counts && counts[collection.id] !== undefined ? (
+              <span aria-hidden="true" className="archive-collection-count">
+                {counts[collection.id]}
+              </span>
+            ) : null}
           </button>
         ))}
       </div>

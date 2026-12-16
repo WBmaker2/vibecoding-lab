@@ -2,12 +2,18 @@ import {
   APP_AUDIENCES,
   GRADE_BANDS,
   INTERACTION_TYPES,
-  normalizeAppMetadata,
   type AppAudience,
   type AppInteractionType,
   type GradeBand
 } from "@/lib/apps/metadata";
 import type { PublicAppRecord } from "@/lib/apps/types";
+import {
+  getAppSearchMetadata,
+  matchesActiveTags,
+  matchesAppFilters,
+  matchesTextQuery,
+  type AppFilters
+} from "@/lib/search/filter-apps";
 
 export const AUDIENCE_LABELS: Record<AppAudience | "all", string> = {
   all: "전체 대상",
@@ -42,11 +48,14 @@ export interface ArchiveFilterOptions {
   audiences: Array<{ value: AppAudience | "all"; count: number }>;
 }
 
-function countBy<T extends string>(values: T[]) {
-  const counts = new Map<T, number>();
-  for (const value of values) counts.set(value, (counts.get(value) ?? 0) + 1);
-  return counts;
+export interface ArchiveFilterCountContext {
+  activeTags: string[];
+  filters: AppFilters;
+  interpretedFilters?: AppFilters;
+  query: string;
 }
+
+type FilterFacet = "audience" | "subjects" | "gradeBands" | "interactionTypes";
 
 const ELEMENTARY_GRADE_BANDS = new Set<GradeBand>(["1-2", "3-4", "5-6"]);
 
@@ -57,40 +66,89 @@ function matchesGradeBand(gradeBands: GradeBand[], value: GradeBand) {
   );
 }
 
-export function getArchiveFilterOptions(
-  apps: PublicAppRecord[]
-): ArchiveFilterOptions {
-  const metadata = apps.map((app) => normalizeAppMetadata(app));
-  const subjectCounts = countBy(metadata.flatMap((item) => item.subjects));
-  const interactionCounts = countBy(
-    metadata.map((item) => item.interactionType)
-  );
-  const audienceCounts = countBy(metadata.map((item) => item.audience));
+function withoutFacet(filters: AppFilters, facet: FilterFacet): AppFilters {
+  return {
+    audience: facet === "audience" ? undefined : filters.audience,
+    gradeBands: facet === "gradeBands" ? undefined : filters.gradeBands,
+    interactionTypes:
+      facet === "interactionTypes" ? undefined : filters.interactionTypes,
+    subjects: facet === "subjects" ? undefined : filters.subjects
+  };
+}
 
-  const audienceValues: Array<AppAudience | "all"> = [
-    "all",
-    ...APP_AUDIENCES
-  ];
+function matchesCommonContext(
+  app: PublicAppRecord,
+  context: ArchiveFilterCountContext | undefined,
+  excludedFacet?: FilterFacet
+) {
+  if (!context) return true;
+  if (!matchesTextQuery(app, context.query)) return false;
+  if (!matchesActiveTags(app, context.activeTags)) return false;
+  if (!matchesAppFilters(app, context.interpretedFilters)) return false;
+  return matchesAppFilters(
+    app,
+    excludedFacet ? withoutFacet(context.filters, excludedFacet) : context.filters
+  );
+}
+
+export function getArchiveFilterOptions(
+  apps: PublicAppRecord[],
+  context?: ArchiveFilterCountContext
+): ArchiveFilterOptions {
+  const metadata = apps.map((app) => getAppSearchMetadata(app));
+  const allSubjects = [...new Set(metadata.flatMap((item) => item.subjects))].sort(
+    (left, right) => left.localeCompare(right, "ko")
+  );
+  const gradeValuesWithData = GRADE_BANDS.filter((value) =>
+    metadata.some((item) => matchesGradeBand(item.gradeBands, value))
+  );
+  const interactionValuesWithData = INTERACTION_TYPES.filter((value) =>
+    metadata.some((item) => item.interactionType === value)
+  );
+  const audienceValuesWithData = APP_AUDIENCES.filter((value) =>
+    metadata.some((item) => item.audience === value)
+  );
+
+  const audienceBase = apps.filter((app) =>
+    matchesCommonContext(app, context, "audience")
+  );
+  const subjectBase = apps.filter((app) =>
+    matchesCommonContext(app, context, "subjects")
+  );
+  const gradeBase = apps.filter((app) =>
+    matchesCommonContext(app, context, "gradeBands")
+  );
+  const interactionBase = apps.filter((app) =>
+    matchesCommonContext(app, context, "interactionTypes")
+  );
 
   return {
-    subjects: [...subjectCounts.entries()]
-      .sort(([left], [right]) => left.localeCompare(right, "ko"))
-      .map(([value, count]) => ({ value, count })),
-    gradeBands: GRADE_BANDS.filter((value) =>
-      metadata.some((item) => matchesGradeBand(item.gradeBands, value))
-    ).map((value) => ({
+    subjects: allSubjects.map((value) => ({
       value,
-      count: metadata.filter((item) => matchesGradeBand(item.gradeBands, value)).length
+      count: subjectBase.filter((app) =>
+        matchesAppFilters(app, { subjects: [value] })
+      ).length
     })),
-    interactionTypes: INTERACTION_TYPES.filter((value) =>
-      interactionCounts.has(value)
-    ).map((value) => ({ value, count: interactionCounts.get(value) ?? 0 })),
-    audiences: audienceValues.map((value) => ({
+    gradeBands: gradeValuesWithData.map((value) => ({
       value,
-      count:
-        value === "all"
-          ? apps.length
-          : audienceCounts.get(value as AppAudience) ?? 0
-    }))
+      count: gradeBase.filter((app) => {
+        const bands = getAppSearchMetadata(app).gradeBands;
+        return matchesGradeBand(bands, value);
+      }).length
+    })),
+    interactionTypes: interactionValuesWithData.map((value) => ({
+      value,
+      count: interactionBase.filter((app) =>
+        matchesAppFilters(app, { interactionTypes: [value] })
+      ).length
+    })),
+    audiences: [
+      { value: "all" as const, count: audienceBase.length },
+      ...audienceValuesWithData.map((value) => ({
+        value,
+        count: audienceBase.filter((app) => getAppSearchMetadata(app).audience === value)
+          .length
+      }))
+    ]
   };
 }

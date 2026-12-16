@@ -40,4 +40,34 @@ describe("getRelatedApps", () => {
       )
     ).toEqual(["close", "tag"]);
   });
+
+  it("uses grade band, audience, and interaction similarity when tags and subjects tie", () => {
+    const current: PublicAppRecord = {
+      ...makeApp("current", "현재 앱", ["수업"], "공통"),
+      gradeBands: ["5-6"],
+      audience: "student",
+      interactionType: "simulation",
+      learningProcess: ["예측", "실행"]
+    };
+    const similar: PublicAppRecord = {
+      ...makeApp("similar", "비슷한 앱", ["수업"], "공통"),
+      gradeBands: ["5-6"],
+      audience: "student",
+      interactionType: "simulation",
+      learningProcess: ["예측", "실행"]
+    };
+    const different: PublicAppRecord = {
+      ...makeApp("different", "다른 앱", ["수업"], "공통"),
+      gradeBands: ["1-2"],
+      audience: "teacher",
+      interactionType: "utility",
+      learningProcess: ["확인"]
+    };
+
+    expect(
+      getRelatedApps(current, [current, different, similar], 2).map(
+        (candidate) => candidate.id
+      )
+    ).toEqual(["similar", "different"]);
+  });
 });

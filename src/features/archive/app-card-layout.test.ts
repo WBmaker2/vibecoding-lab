@@ -65,12 +65,12 @@ describe("archive app card layout styles", () => {
     const mascotStyles = getCssBlock(styles, "\\.archive-hero-mascot-image");
 
     expect(heroTopStyles).toContain(
-      "--hero-mascot-width: clamp(112px, 14vw, 184px)"
+      "--hero-mascot-width: clamp(72px, 8vw, 112px)"
     );
     expect(heroTopStyles).toContain(
       "grid-template-columns: minmax(0, 1fr) var(--hero-mascot-width)"
     );
-    expect(heroTopStyles).toContain("gap: clamp(20px, 3vw, 40px)");
+    expect(heroTopStyles).toContain("gap: clamp(14px, 2vw, 24px)");
     expect(mascotStyles).toContain("width: var(--hero-mascot-width)");
     expect(mascotStyles).toContain("height: auto");
     expect(mascotStyles).toContain("object-fit: contain");

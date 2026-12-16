@@ -42,7 +42,14 @@ describe("filterApps", () => {
     expect(filterApps(apps, "management", [])).toHaveLength(1);
     expect(filterApps(apps, "3-4", [])).toHaveLength(1);
     expect(filterApps(apps, "4학년 영어", [])).toHaveLength(1);
-    expect(filterApps(apps, "class-random-seat", [])).toHaveLength(1);
+  });
+
+  it("keeps URLs out of the public search index unless requested", () => {
+    expect(filterApps(apps, "class-random-seat", [])).toHaveLength(0);
+    expect(filterApps(apps, "github", [])).toHaveLength(0);
+    expect(
+      filterApps(apps, "class-random-seat", [], undefined, { includeUrls: true })
+    ).toHaveLength(1);
   });
 
   it("requires all selected tags to match", () => {

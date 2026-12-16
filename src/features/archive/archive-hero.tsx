@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import Link from "next/link";
+import { useState, type Ref } from "react";
 import { SearchBar } from "./search-bar";
 import { TagFilterBar } from "./tag-filter-bar";
 import { UpdateHistory } from "./update-history";
@@ -14,6 +15,9 @@ interface ArchiveHeroProps {
   activeFilterCount?: number;
   activeCollectionId?: string | null;
   activeTags: string[];
+  collectionCounts?: Record<string, number>;
+  filterButtonRef?: Ref<HTMLButtonElement>;
+  isFilterPanelOpen?: boolean;
   onSelectCollection?: (collection: ArchiveCollectionPreset) => void;
   onOpenFilters?: () => void;
   onQueryChange: (value: string) => void;
@@ -27,6 +31,9 @@ export function ArchiveHero({
   activeFilterCount = 0,
   activeCollectionId = null,
   activeTags,
+  collectionCounts,
+  filterButtonRef,
+  isFilterPanelOpen = false,
   onSelectCollection,
   onOpenFilters,
   onQueryChange,
@@ -48,14 +55,16 @@ export function ArchiveHero({
     ...collapsedRepresentativeTags.slice(0, representativeSlotCount),
     ...hiddenActiveTags
   ];
-  const visibleTags = isAllTagsOpen ? allTags : collapsedTags;
 
   return (
     <section className="archive-hero">
       <div className="archive-hero-top">
         <div className="archive-hero-copy">
           <div className="archive-hero-utility">
-            <p className="eyebrow">Minimal Archive for Classroom Apps</p>
+            <p className="eyebrow">Classroom App Archive</p>
+            <Link className="hero-utility-link" href="/collections">
+              수업 모음
+            </Link>
             <UpdateHistory />
           </div>
           <h1>Hong&apos;s Vibe Coding Lab</h1>
@@ -72,7 +81,7 @@ export function ArchiveHero({
             window.location.href = "/admin/login";
           }}
           priority
-          sizes="(max-width: 720px) 128px, 184px"
+          sizes="(max-width: 720px) 96px, 112px"
           src="/images/mascots/hong-default.png"
           unoptimized
           width={1856}
@@ -89,15 +98,19 @@ export function ArchiveHero({
       {onSelectCollection ? (
         <ArchiveCollections
           activeId={activeCollectionId}
+          counts={collectionCounts}
           onSelect={onSelectCollection}
         />
       ) : null}
 
       {onOpenFilters ? (
         <button
+          aria-controls="archive-filter-panel"
+          aria-expanded={isFilterPanelOpen}
           aria-label="분류 필터 열기"
           className="archive-mobile-filter-button gi-pulse"
           onClick={onOpenFilters}
+          ref={filterButtonRef}
           type="button"
         >
           필터 {activeFilterCount > 0 ? activeFilterCount : ""}
@@ -114,11 +127,21 @@ export function ArchiveHero({
           </div>
         </div>
         <div id={tagPanelId}>
-          <TagFilterBar
-            activeTags={activeTags}
-            onToggleTag={onToggleTag}
-            tags={visibleTags}
-          />
+          {isAllTagsOpen ? (
+            <div className="archive-all-tags-panel">
+              <TagFilterBar
+                activeTags={activeTags}
+                onToggleTag={onToggleTag}
+                tags={allTags}
+              />
+            </div>
+          ) : (
+            <TagFilterBar
+              activeTags={activeTags}
+              onToggleTag={onToggleTag}
+              tags={collapsedTags}
+            />
+          )}
         </div>
         {hasAdditionalTags ? (
           <button

@@ -39,4 +39,54 @@ describe("archive filter options", () => {
       ])
     );
   });
+
+  it("recalculates facet counts against the other active conditions", () => {
+    const date = new Date("2026-04-05T00:00:00.000Z");
+    const baseApps: PublicAppRecord[] = [
+      {
+        ...makeApp("science-upper", "초등 5학년", ["5-6"]),
+        subjects: ["과학"],
+        interactionType: "simulation"
+      },
+      {
+        ...makeApp("math-upper", "초등 5학년", ["5-6"]),
+        subjects: ["수학"],
+        interactionType: "practice"
+      },
+      {
+        ...makeApp("science-lower", "초등 1학년", ["1-2"]),
+        subjects: ["과학"],
+        interactionType: "simulation"
+      }
+    ];
+    const apps = baseApps.map((app, index) => ({
+      ...app,
+      createdAt: date,
+      updatedAt: date,
+      id: `app-${index}`
+    }));
+
+    const options = getArchiveFilterOptions(apps, {
+      activeTags: [],
+      filters: { gradeBands: ["5-6"] },
+      query: ""
+    });
+
+    expect(options.subjects).toEqual([
+      { value: "과학", count: 1 },
+      { value: "수학", count: 1 }
+    ]);
+    expect(options.gradeBands).toEqual(
+      expect.arrayContaining([
+        { value: "1-2", count: 1 },
+        { value: "5-6", count: 2 }
+      ])
+    );
+    expect(options.interactionTypes).toEqual(
+      expect.arrayContaining([
+        { value: "simulation", count: 1 },
+        { value: "practice", count: 1 }
+      ])
+    );
+  });
 });

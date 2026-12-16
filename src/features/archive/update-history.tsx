@@ -4,6 +4,18 @@ import { useEffect, useRef, useState } from "react";
 
 export const UPDATE_HISTORY = [
   {
+    date: "2026-12-16",
+    kind: "개선",
+    detail:
+      "앱이 200개를 넘어서는 규모에 맞춰 필터 건수를 실시간으로 계산하고, 조건 칩을 하나씩 제거하거나 모바일 필터를 편하게 열고 닫을 수 있게 개선했습니다."
+  },
+  {
+    date: "2026-12-16",
+    kind: "개선",
+    detail:
+      "검색어의 학년·교과를 수업 조건으로 해석하고, 카드·목록 보기 전환과 빠른 페이지 이동, 수업 모음 페이지를 추가했습니다."
+  },
+  {
     date: "2026-09-24",
     kind: "개선",
     detail:

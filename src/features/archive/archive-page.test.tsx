@@ -136,4 +136,135 @@ describe("ArchivePage", () => {
 
     expect(filterPanel).toHaveAttribute("tabindex", "0");
   });
+
+  it("removes a single active filter chip without clearing others", () => {
+    render(<ArchivePage initialApps={sampleApps} />);
+
+    fireEvent.click(screen.getByRole("button", { name: "#영어" }));
+    fireEvent.click(screen.getByRole("button", { name: "#게임형" }));
+
+    expect(screen.getByLabelText("활성 필터")).toHaveTextContent("#영어");
+    expect(screen.getByLabelText("활성 필터")).toHaveTextContent("#게임형");
+
+    fireEvent.click(screen.getByRole("button", { name: "#영어 조건 제거" }));
+
+    expect(screen.queryByRole("button", { name: "#영어 조건 제거" })).not.toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "#게임형 조건 제거" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "#영어" })).toHaveAttribute(
+      "aria-pressed",
+      "false"
+    );
+  });
+
+  it("interprets grade and subject words in the search query as structured filters", () => {
+    const date = new Date("2026-04-05T00:00:00.000Z");
+    const queryApps: PublicAppRecord[] = [
+      {
+        ...sampleApps[0],
+        id: "science-upper",
+        title: "과학 탐구",
+        summary: "초등 과학 실험",
+        url: "https://example.com/science-upper",
+        tags: ["과학", "실험"],
+        subjects: ["과학"],
+        gradeBands: ["5-6"],
+        createdAt: date,
+        updatedAt: date
+      },
+      {
+        ...sampleApps[0],
+        id: "math-upper",
+        title: "수학 탐구",
+        summary: "초등 수학",
+        url: "https://example.com/math-upper",
+        tags: ["수학"],
+        subjects: ["수학"],
+        gradeBands: ["5-6"],
+        createdAt: date,
+        updatedAt: date
+      },
+      {
+        ...sampleApps[0],
+        id: "science-lower",
+        title: "저학년 과학",
+        summary: "초등 과학 놀이",
+        url: "https://example.com/science-lower",
+        tags: ["과학"],
+        subjects: ["과학"],
+        gradeBands: ["1-2"],
+        createdAt: date,
+        updatedAt: date
+      }
+    ];
+
+    render(<ArchivePage initialApps={queryApps} />);
+
+    fireEvent.change(screen.getByRole("searchbox", { name: "앱 검색" }), {
+      target: { value: "과학 5학년" }
+    });
+
+    expect(screen.getByLabelText("활성 필터")).toHaveTextContent("검색 해석 · 교과 과학");
+    expect(screen.getByLabelText("활성 필터")).toHaveTextContent("검색 해석 · 초등 5~6학년");
+    expect(screen.getByRole("region", { name: "앱 목록 1페이지" })).toHaveTextContent(
+      "과학 탐구"
+    );
+    expect(
+      screen.getByRole("region", { name: "앱 목록 1페이지" })
+    ).not.toHaveTextContent("저학년 과학");
+
+    fireEvent.click(
+      screen.getByRole("button", { name: "검색 해석 · 교과 과학 조건 제거" })
+    );
+
+    expect(screen.getByRole("searchbox", { name: "앱 검색" })).toHaveValue("5학년");
+    expect(screen.getByRole("region", { name: "앱 목록 1페이지" })).toHaveTextContent(
+      "수학 탐구"
+    );
+  });
+
+  it("opens the mobile filter panel as a modal and restores focus on close", async () => {
+    render(<ArchivePage initialApps={sampleApps} />);
+
+    const trigger = screen.getByRole("button", { name: "분류 필터 열기" });
+    fireEvent.click(trigger);
+
+    const dialog = screen.getByRole("dialog", {
+      name: "수업 조건으로 찾기"
+    });
+    expect(dialog).toHaveAttribute("aria-modal", "true");
+    const closeButton = screen.getByRole("button", { name: "필터 패널 닫기" });
+    expect(closeButton).toHaveFocus();
+    expect(document.body.style.overflow).toBe("hidden");
+
+    const backwardTab = new KeyboardEvent("keydown", {
+      bubbles: true,
+      cancelable: true,
+      key: "Tab",
+      shiftKey: true
+    });
+    fireEvent(document, backwardTab);
+    expect(backwardTab.defaultPrevented).toBe(true);
+    expect(closeButton).not.toHaveFocus();
+
+    fireEvent.keyDown(document, { key: "Escape" });
+
+    await waitFor(() => {
+      expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    });
+    expect(trigger).toHaveFocus();
+    expect(document.body.style.overflow).toBe("");
+  });
+
+  it("switches to the compact list view and stores the preference", () => {
+    window.localStorage.clear();
+    render(<ArchivePage initialApps={sampleApps} />);
+
+    fireEvent.click(screen.getByRole("button", { name: "목록 보기" }));
+
+    const list = screen.getByRole("region", { name: "앱 목록 1페이지" });
+    expect(list).toHaveClass("app-list");
+    expect(list).toHaveTextContent("Talking Vocab Quiz");
+    expect(window.localStorage.getItem("hvc-archive-view")).toBe("list");
+    window.localStorage.clear();
+  });
 });

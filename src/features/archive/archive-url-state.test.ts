@@ -25,6 +25,7 @@ describe("archive URL state", () => {
       writeArchiveUrlState({
         activeTags: [],
         audience: "all",
+        collection: null,
         gradeBands: [],
         interactionTypes: [],
         page: 1,
@@ -39,6 +40,7 @@ describe("archive URL state", () => {
       writeArchiveUrlState({
         activeTags: [],
         audience: "all",
+        collection: null,
         gradeBands: [],
         interactionTypes: [],
         page: 1,
@@ -56,6 +58,7 @@ describe("archive URL state", () => {
       writeArchiveUrlState({
         activeTags: ["실험"],
         audience: "teacher",
+        collection: null,
         gradeBands: ["5-6"],
         interactionTypes: ["simulation"],
         page: 2,
@@ -70,6 +73,30 @@ describe("archive URL state", () => {
     );
   });
 
+  it("stores a valid collection id in the URL and drops unknown ids", () => {
+    expect(
+      writeArchiveUrlState({
+        activeTags: [],
+        audience: "all",
+        collection: "teacher-workflow",
+        gradeBands: [],
+        interactionTypes: [],
+        page: 1,
+        query: "",
+        recentOnly: false,
+        savedOnly: false,
+        selectedSubjects: [],
+        sort: "created"
+      })
+    ).toBe("?collection=teacher-workflow");
+    expect(
+      readArchiveUrlState("?collection=teacher-workflow", options).collection
+    ).toBe("teacher-workflow");
+    expect(
+      readArchiveUrlState("?collection=does-not-exist", options).collection
+    ).toBeNull();
+  });
+
   it("restores only known structured values and deduplicates lists", () => {
     expect(
       readArchiveUrlState(
@@ -79,6 +106,7 @@ describe("archive URL state", () => {
     ).toEqual({
       activeTags: ["실험"],
       audience: "teacher",
+      collection: null,
       gradeBands: ["5-6"],
       interactionTypes: ["simulation"],
       page: 1,

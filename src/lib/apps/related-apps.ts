@@ -1,4 +1,5 @@
 import type { PublicAppRecord } from "./types";
+import { normalizeAppMetadata } from "./metadata";
 
 function normalizeLabel(value: string) {
   return value.trim().replace(/^#+/, "").toLocaleLowerCase("ko");
@@ -26,10 +27,23 @@ function getSimilarityScore(current: PublicAppRecord, candidate: PublicAppRecord
     ...(candidate.subjects ?? []),
     candidate.subject
   ]);
+  const currentMetadata = normalizeAppMetadata(current);
+  const candidateMetadata = normalizeAppMetadata(candidate);
 
   return (
     overlapCount(currentTags, candidateTags) * 4 +
-    overlapCount(currentSubjects, candidateSubjects) * 2
+    overlapCount(currentSubjects, candidateSubjects) * 2 +
+    overlapCount(
+      new Set(currentMetadata.gradeBands),
+      new Set(candidateMetadata.gradeBands)
+    ) *
+      2 +
+    (currentMetadata.audience === candidateMetadata.audience ? 1 : 0) +
+    (currentMetadata.interactionType === candidateMetadata.interactionType ? 1 : 0) +
+    overlapCount(
+      new Set(currentMetadata.learningProcess),
+      new Set(candidateMetadata.learningProcess)
+    )
   );
 }
 

@@ -14,7 +14,7 @@ interface AdminLibraryControlsProps {
   subject: string;
   subjects: string[];
   pendingCount: number;
-  resultCount: number;
+  totalCount: number;
 }
 export function AdminLibraryControls({
   onQueryChange,
@@ -27,7 +27,7 @@ export function AdminLibraryControls({
   subject,
   subjects,
   pendingCount,
-  resultCount
+  totalCount
 }: AdminLibraryControlsProps) {
   return (
     <div className="admin-library-controls" aria-label="등록 앱 필터">
@@ -63,9 +63,9 @@ export function AdminLibraryControls({
           onChange={(event) => onStatusChange(event.target.value as AdminListStatus)}
           value={status}
         >
-          <option value="all">전체 ({resultCount})</option>
+          <option value="all">전체 ({totalCount})</option>
           <option value="pending">공개 반영 대기 ({pendingCount})</option>
-          <option value="synced">공개 반영 완료</option>
+          <option value="synced">공개 반영 완료 ({Math.max(0, totalCount - pendingCount)})</option>
         </select>
       </label>
       <label className="admin-library-select">

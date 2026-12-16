@@ -39,6 +39,18 @@ export function useAdminBulkSelection({
     setSelectedAppIds(new Set());
   }
 
+  function selectApps(appIds: readonly string[]) {
+    setSelectedAppIds((current) => {
+      const next = new Set(current);
+      for (const appId of appIds) next.add(appId);
+      return next;
+    });
+  }
+
+  function replaceSelection(appIds: readonly string[]) {
+    setSelectedAppIds(new Set(appIds));
+  }
+
   function applyTagUpdates(updates: BulkTagUpdate[]) {
     const updateMap = new Map(updates.map((update) => [update.id, update.tags]));
     const changedUpdates = updates.filter((update) => {
@@ -94,6 +106,8 @@ export function useAdminBulkSelection({
     applyClassificationUpdates,
     applyTagUpdates,
     clearSelection,
+    replaceSelection,
+    selectApps,
     selectedAppIds,
     selectedApps,
     toggleAppSelection

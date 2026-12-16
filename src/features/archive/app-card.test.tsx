@@ -35,7 +35,7 @@ describe("AppCard", () => {
       screen.getByRole("img", { name: "Reading Timer 썸네일" })
     ).toHaveAttribute("referrerPolicy", "no-referrer");
     expect(screen.getByText("영어 · 초등")).toBeInTheDocument();
-    expect(screen.getByText("메이커 노트")).toBeInTheDocument();
+    expect(screen.queryByText("메이커 노트")).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Reading Timer 자세히 보기" })).toHaveAttribute(
       "href",
       "/apps/reading-timer-b5c444ba-0d76-4bc5-b787-3132985da0d3"

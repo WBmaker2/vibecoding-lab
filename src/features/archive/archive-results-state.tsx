@@ -1,6 +1,13 @@
+interface ArchiveAdditionalFilter {
+  id: string;
+  label: string;
+  type?: "structured" | "interpreted" | "saved" | "recent";
+}
+
 interface ArchiveResultsStateProps {
-  additionalFilters?: Array<{ id: string; label: string }>;
+  additionalFilters?: ArchiveAdditionalFilter[];
   activeTags: string[];
+  onRemoveFilter?: (filterId: string) => void;
   onReset: () => void;
   query: string;
   resultCount: number;
@@ -8,15 +15,22 @@ interface ArchiveResultsStateProps {
   totalCount?: number;
 }
 
+type ActiveFilterChip = Omit<ArchiveAdditionalFilter, "type"> & {
+  type: "structured" | "interpreted" | "saved" | "recent" | "tag" | "query";
+};
+
 function buildActiveFilters(
   query: string,
   activeTags: string[],
-  additionalFilters: Array<{ id: string; label: string }>
-) {
+  additionalFilters: ArchiveAdditionalFilter[]
+): ActiveFilterChip[] {
   const trimmedQuery = query.trim();
 
   return [
-    ...additionalFilters.map((filter) => ({ ...filter, type: "structured" as const })),
+    ...additionalFilters.map((filter) => ({
+      ...filter,
+      type: filter.type ?? ("structured" as const)
+    })),
     ...activeTags.map((tag) => ({
       id: `tag:${tag}`,
       label: `#${tag}`,
@@ -25,7 +39,7 @@ function buildActiveFilters(
     ...(trimmedQuery.length > 0
       ? [
           {
-            id: `query:${trimmedQuery}`,
+            id: "query",
             label: `검색어 "${trimmedQuery}"`,
             type: "query" as const
           }
@@ -37,6 +51,7 @@ function buildActiveFilters(
 export function ArchiveResultsState({
   additionalFilters = [],
   activeTags,
+  onRemoveFilter,
   onReset,
   query,
   resultCount,
@@ -57,7 +72,7 @@ export function ArchiveResultsState({
         </p>
         <p className="archive-results-state-detail">
           {hasFilters
-            ? "현재 적용된 필터를 한눈에 확인하고, 필요하면 한 번에 초기화할 수 있습니다."
+            ? "조건 칩을 눌러 하나씩 빼거나, 필터 초기화로 모두 지울 수 있습니다."
             : "대표 태그를 누르거나 검색어를 입력해 원하는 앱을 빠르게 좁혀보세요."}
           {sortLabel ? <span className="archive-results-sort">정렬: {sortLabel}</span> : null}
         </p>
@@ -71,16 +86,23 @@ export function ArchiveResultsState({
             role="list"
           >
             {activeFilters.map((filter) => (
-              <span
-                className={
-                  filter.type === "query"
-                    ? "archive-state-chip is-query"
-                    : "archive-state-chip"
-                }
-                key={filter.id}
-                role="listitem"
-              >
-                {filter.label}
+              <span key={filter.id} role="listitem">
+                <button
+                  aria-label={`${filter.label} 조건 제거`}
+                  className={`archive-state-chip${
+                    filter.type === "query" ? " is-query" : ""
+                  }${filter.type === "interpreted" ? " is-interpreted" : ""}`}
+                  disabled={!onRemoveFilter}
+                  onClick={() => onRemoveFilter?.(filter.id)}
+                  type="button"
+                >
+                  <span>{filter.label}</span>
+                  {onRemoveFilter ? (
+                    <span aria-hidden="true" className="archive-state-chip-remove">
+                      ×
+                    </span>
+                  ) : null}
+                </button>
               </span>
             ))}
           </div>

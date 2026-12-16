@@ -9,6 +9,7 @@ interface AppCardProps {
   isFavorite?: boolean;
   onRecordUse?: (appId: string) => void;
   onToggleFavorite?: (appId: string) => void;
+  returnHref?: string;
   returnSearch?: string;
 }
 
@@ -17,17 +18,16 @@ export function AppCard({
   isFavorite = false,
   onRecordUse,
   onToggleFavorite,
+  returnHref,
   returnSearch = ""
 }: AppCardProps) {
   const submeta = [app.subject, app.grade].filter(Boolean).join(" · ");
-  const note = app.memo ?? "";
-  const notePreview =
-    note.length > 42 ? `${note.slice(0, 42).trimEnd()}…` : note;
   const visibleTags = app.tags.slice(0, 4);
   const additionalTagCount = Math.max(0, app.tags.length - visibleTags.length);
-  const returnHref = returnSearch ? `/${returnSearch}` : "/";
-  const detailHref = returnSearch
-    ? `${createAppPath(app)}?return_to=${encodeURIComponent(returnHref)}`
+  const resolvedReturnHref =
+    returnHref ?? (returnSearch ? `/${returnSearch}` : !!returnSearch ? "/" : "");
+  const detailHref = resolvedReturnHref
+    ? `${createAppPath(app)}?return_to=${encodeURIComponent(resolvedReturnHref)}`
     : createAppPath(app);
 
   return (
@@ -76,16 +76,6 @@ export function AppCard({
 
         {submeta ? <p className="app-card-submeta">{submeta}</p> : null}
 
-        {note && (
-          <details className="app-card-note">
-            <summary>
-              <span>메이커 노트</span>
-              <span className="app-card-note-preview">{notePreview}</span>
-            </summary>
-            <p>{note}</p>
-          </details>
-        )}
-
         <div className={styles.actionRow}>
           <Link
             aria-label={`${app.title} 자세히 보기`}
@@ -102,9 +92,9 @@ export function AppCard({
             />
           ) : null}
           <a
+            {...(onRecordUse ? { onClick: () => onRecordUse(app.id) } : {})}
             className="app-card-link"
             href={app.url}
-            onClick={() => onRecordUse?.(app.id)}
             rel="noreferrer"
             target="_blank"
           >

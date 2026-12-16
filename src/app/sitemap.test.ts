@@ -1,5 +1,6 @@
 import type { PublicAppRecord } from "@/lib/apps/types";
 import { createAppPath } from "@/lib/apps/app-slug";
+import { ARCHIVE_COLLECTIONS } from "@/features/archive/archive-collections-data";
 import { createSitemap } from "./sitemap";
 
 const app: PublicAppRecord = {
@@ -15,16 +16,26 @@ const app: PublicAppRecord = {
 };
 
 describe("sitemap metadata route", () => {
-  it("contains the home page and each static app detail page", () => {
+  it("contains the home page, collection hubs, and each static app detail page", () => {
     const sitemap = createSitemap([app], "https://example.com");
 
-    expect(sitemap).toHaveLength(2);
+    expect(sitemap).toHaveLength(3 + ARCHIVE_COLLECTIONS.length);
     expect(sitemap[0]).toMatchObject({
       url: "https://example.com/",
       changeFrequency: "weekly",
       priority: 1
     });
     expect(sitemap[1]).toMatchObject({
+      url: "https://example.com/collections",
+      changeFrequency: "weekly",
+      priority: 0.7
+    });
+    expect(sitemap[2]).toMatchObject({
+      url: `https://example.com/collections/${ARCHIVE_COLLECTIONS[0].id}`,
+      changeFrequency: "weekly",
+      priority: 0.7
+    });
+    expect(sitemap.at(-1)).toMatchObject({
       url: `https://example.com${createAppPath(app)}`,
       lastModified: app.updatedAt,
       changeFrequency: "monthly",

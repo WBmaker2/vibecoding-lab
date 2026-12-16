@@ -1211,4 +1211,39 @@ describe("AdminWorkspace", () => {
 
     confirmSpy.mockRestore();
   });
+
+  it("selects every filtered app and links pending sync items to the library filter", () => {
+    render(
+      <AdminWorkspace
+        apps={apps}
+        baseline={changedBaseline}
+        createAction={noopAction}
+        deleteAction={noopAction}
+        logoutAction={noopAction}
+        removeTagAction={noopAction}
+        suggestedTags={["영어", "게임형", "업무경감"]}
+        updateAction={noopAction}
+      />
+    );
+
+    expect(screen.getByText("현재 결과 2개 · 선택 0개")).toBeInTheDocument();
+
+    fireEvent.click(
+      screen.getByRole("button", { name: "검색 결과 2개 전체 선택" })
+    );
+
+    expect(
+      screen.getByRole("heading", { name: "선택한 앱 2개" })
+    ).toBeInTheDocument();
+    expect(screen.getByText("현재 결과 2개 · 선택 2개")).toBeInTheDocument();
+
+    fireEvent.click(
+      screen.getByRole("button", { name: "공개 반영 대기 2건만 보기" })
+    );
+
+    expect(
+      screen.getByRole("combobox", { name: "등록 앱 반영 상태 필터" })
+    ).toHaveValue("pending");
+    expect(screen.getByText("현재 결과 2개 · 선택 2개")).toBeInTheDocument();
+  });
 });

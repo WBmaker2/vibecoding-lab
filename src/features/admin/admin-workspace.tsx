@@ -68,10 +68,13 @@ export function AdminWorkspace({
     null
   );
   const workbenchRef = useRef<HTMLElement>(null);
+  const libraryRef = useRef<HTMLElement>(null);
   const {
     applyTagUpdates,
     applyClassificationUpdates,
     clearSelection,
+    replaceSelection,
+    selectApps,
     selectedAppIds,
     selectedApps,
     toggleAppSelection
@@ -144,9 +147,15 @@ export function AdminWorkspace({
   }, [localApps]);
 
   const filteredLibraryApps = useMemo(() => {
-    const appsByFields = filterApps(localApps, libraryQuery, [], {
-      subjects: librarySubject === "all" ? [] : [librarySubject]
-    }).filter((app) => {
+    const appsByFields = filterApps(
+      localApps,
+      libraryQuery,
+      [],
+      {
+        subjects: librarySubject === "all" ? [] : [librarySubject]
+      },
+      { includeUrls: true }
+    ).filter((app) => {
       if (libraryStatus === "pending") return pendingAppIds.has(app.id);
       if (libraryStatus === "synced") return !pendingAppIds.has(app.id);
       return true;
@@ -420,13 +429,29 @@ export function AdminWorkspace({
             <AdminAppPreview app={selectedApp} draft={draftPreview} />
           ) : null}
         </section>
-      <section className="admin-panel admin-library-panel">
+      <section className="admin-panel admin-library-panel" ref={libraryRef}>
         <div className="admin-panel-header">
           <h2>등록된 앱 라이브러리</h2>
           <p>
             compact 카드에서 핵심 정보만 먼저 보고, 편집할 앱을 고르면 위
             워크벤치가 해당 앱 기준으로 전환됩니다.
           </p>
+          {pendingAppIds.size > 0 ? (
+            <button
+              className="admin-secondary-button admin-pending-review-button"
+              onClick={() => {
+                setLibraryStatus("pending");
+                setLibraryPage(1);
+                libraryRef.current?.scrollIntoView?.({
+                  behavior: "smooth",
+                  block: "start"
+                });
+              }}
+              type="button"
+            >
+              공개 반영 대기 {pendingAppIds.size}건만 보기
+            </button>
+          ) : null}
         </div>
 
         <AdminLibraryControls
@@ -448,12 +473,43 @@ export function AdminWorkspace({
           }}
           pendingCount={pendingAppIds.size}
           query={libraryQuery}
-          resultCount={filteredLibraryApps.length}
           sort={librarySort}
           status={libraryStatus}
           subject={librarySubject}
           subjects={librarySubjects}
+          totalCount={localApps.length}
         />
+
+        <div
+          aria-label="목록 선택 도구"
+          className="admin-library-selection-tools"
+        >
+          <span>
+            현재 결과 {filteredLibraryApps.length}개 · 선택 {selectedAppIds.size}개
+          </span>
+          <div className="admin-library-selection-actions">
+            <button
+              className="admin-secondary-button"
+              disabled={visibleLibraryApps.length === 0}
+              onClick={() =>
+                selectApps(visibleLibraryApps.map((app) => app.id))
+              }
+              type="button"
+            >
+              이 페이지 전체 선택
+            </button>
+            <button
+              className="admin-secondary-button"
+              disabled={filteredLibraryApps.length === 0}
+              onClick={() =>
+                replaceSelection(filteredLibraryApps.map((app) => app.id))
+              }
+              type="button"
+            >
+              검색 결과 {filteredLibraryApps.length}개 전체 선택
+            </button>
+          </div>
+        </div>
 
         {selectedApps.length > 0 ? (
           <AdminBulkActions
@@ -484,11 +540,8 @@ export function AdminWorkspace({
 
         <AdminLibraryPagination
           currentPage={safeLibraryPage}
-          onNext={() =>
-            setLibraryPage((current) => Math.min(libraryPageCount, current + 1))
-          }
-          onPrevious={() =>
-            setLibraryPage((current) => Math.max(1, current - 1))
+          onPageChange={(page) =>
+            setLibraryPage(Math.min(libraryPageCount, Math.max(1, page)))
           }
           totalPages={libraryPageCount}
         />

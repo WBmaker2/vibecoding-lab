@@ -1,6 +1,12 @@
 "use client";
 
-import { startTransition, useEffect, useMemo, useRef, useState } from "react";
+import {
+  startTransition,
+  useEffect,
+  useMemo,
+  useRef,
+  useState
+} from "react";
 import type {
   AppAudience,
   AppInteractionType,
@@ -9,14 +15,18 @@ import type {
 import type { PublicAppRecord } from "@/lib/apps/types";
 import {
   filterApps,
+  matchesAppFilters,
   sortApps,
+  type AppFilters,
   type AppSort
 } from "@/lib/search/filter-apps";
 import { getRepresentativeTags } from "@/lib/apps/representative-tags";
 import { AppCard } from "./app-card";
+import { AppListItem } from "./app-list-item";
 import {
+  getCollectionCounts,
   type ArchiveCollectionPreset
-} from "./archive-collections";
+} from "./archive-collections-data";
 import { ArchiveFilterPanel } from "./archive-filter-panel";
 import {
   AUDIENCE_LABELS,
@@ -25,9 +35,20 @@ import {
   INTERACTION_LABELS
 } from "./archive-filter-options";
 import { ArchiveHero } from "./archive-hero";
-import { ArchivePagination } from "./archive-pagination";
+import {
+  ArchivePageJump,
+  ArchivePagination
+} from "./archive-pagination";
 import { ArchiveResultsState } from "./archive-results-state";
+import {
+  ArchiveViewToggle,
+  type ArchiveViewMode
+} from "./archive-view-toggle";
 import { EmptyState } from "./empty-state";
+import {
+  interpretArchiveQuery,
+  removeQueryTokens
+} from "./archive-query-interpretation";
 import {
   readArchiveUrlState,
   toggleValue,
@@ -36,6 +57,7 @@ import {
 import { useArchiveLocalHistory } from "./use-archive-local-history";
 
 const PAGE_SIZE = 24;
+const VIEW_STORAGE_KEY = "hvc-archive-view";
 
 interface ArchivePageProps {
   initialApps: PublicAppRecord[];
@@ -48,8 +70,22 @@ const SORT_LABELS: Record<AppSort, string> = {
   created: "최근 등록"
 };
 
+function prefersReducedMotion() {
+  return (
+    typeof window !== "undefined" &&
+    (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ?? false)
+  );
+}
+
 export function ArchivePage({ initialApps }: ArchivePageProps) {
-  const options = useMemo(() => getArchiveFilterOptions(initialApps), [initialApps]);
+  const baseOptions = useMemo(
+    () => getArchiveFilterOptions(initialApps),
+    [initialApps]
+  );
+  const baseSubjectValues = useMemo(
+    () => baseOptions.subjects.map((option) => option.value),
+    [baseOptions]
+  );
   const [query, setQuery] = useState("");
   const [activeTags, setActiveTags] = useState<string[]>([]);
   const [selectedSubjects, setSelectedSubjects] = useState<string[]>([]);
@@ -61,10 +97,14 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
   const [showRecent, setShowRecent] = useState(false);
   const [showFavorites, setShowFavorites] = useState(false);
   const [activeCollectionId, setActiveCollectionId] = useState<string | null>(null);
+  const [viewMode, setViewMode] = useState<ArchiveViewMode>("grid");
   const [isMobileFiltersOpen, setIsMobileFiltersOpen] = useState(false);
   const [isUrlReady, setIsUrlReady] = useState(false);
   const hasInteractedRef = useRef(false);
   const appGridRef = useRef<HTMLDivElement>(null);
+  const resultsRef = useRef<HTMLElement>(null);
+  const filterTriggerRef = useRef<HTMLButtonElement>(null);
+  const wasMobileFiltersOpenRef = useRef(false);
   const shouldScrollToPageRef = useRef(false);
   const appIds = useMemo(() => initialApps.map((app) => app.id), [initialApps]);
   const {
@@ -76,22 +116,67 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     toggleFavorite
   } = useArchiveLocalHistory(appIds);
 
-  const availableTags = useMemo(
-    () =>
-      [...new Set(initialApps.flatMap((app) => app.tags))].sort((left, right) =>
-        left.localeCompare(right, "ko")
-      ),
-    [initialApps]
-  );
+  const availableTags = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const app of initialApps) {
+      for (const tag of new Set(app.tags)) {
+        counts.set(tag, (counts.get(tag) ?? 0) + 1);
+      }
+    }
+    return [...counts.entries()]
+      .sort(
+        ([leftTag, leftCount], [rightTag, rightCount]) =>
+          rightCount - leftCount || leftTag.localeCompare(rightTag, "ko")
+      )
+      .map(([tag]) => tag);
+  }, [initialApps]);
   const representativeTags = useMemo(
     () => getRepresentativeTags(initialApps),
     [initialApps]
   );
+  const collectionCounts = useMemo(
+    () => getCollectionCounts(initialApps),
+    [initialApps]
+  );
+
+  const interpretedQuery = useMemo(
+    () => interpretArchiveQuery(query, baseSubjectValues),
+    [baseSubjectValues, query]
+  );
+  const explicitFilters = useMemo<AppFilters>(
+    () => ({
+      audience,
+      gradeBands,
+      interactionTypes,
+      subjects: selectedSubjects
+    }),
+    [audience, gradeBands, interactionTypes, selectedSubjects]
+  );
+  const filterOptions = useMemo(
+    () =>
+      getArchiveFilterOptions(initialApps, {
+        activeTags,
+        filters: explicitFilters,
+        interpretedFilters: interpretedQuery.filters,
+        query: interpretedQuery.freeText
+      }),
+    [activeTags, explicitFilters, initialApps, interpretedQuery]
+  );
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const stored = window.localStorage.getItem(VIEW_STORAGE_KEY);
+      if (stored === "grid" || stored === "list") {
+        setViewMode(stored);
+      }
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
       if (hasInteractedRef.current) return;
-      const state = readArchiveUrlState(window.location.search, options);
+      const state = readArchiveUrlState(window.location.search, baseOptions);
       setQuery(state.query);
       setActiveTags(state.activeTags);
       setSelectedSubjects(state.selectedSubjects);
@@ -102,41 +187,78 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
       setPage(state.page);
       setShowRecent(state.recentOnly);
       setShowFavorites(state.savedOnly);
+      setActiveCollectionId(state.collection);
       setIsUrlReady(true);
     }, 0);
 
     return () => window.clearTimeout(timer);
-  }, [options]);
+  }, [baseOptions]);
 
-  const filteredApps = useMemo(
-    () =>
-      sortApps(
-        filterApps(initialApps, query, activeTags, {
-          audience,
-          gradeBands,
-          interactionTypes,
-          subjects: selectedSubjects
-        })
-          .filter((app) => !showFavorites || favoriteIds.includes(app.id))
-          .filter((app) => !showRecent || recentIds.includes(app.id)),
-        sort,
-        query
-      ),
-    [
-      activeTags,
-      audience,
-      favoriteIds,
-      gradeBands,
+  useEffect(() => {
+    if (!isMobileFiltersOpen) {
+      if (wasMobileFiltersOpenRef.current) {
+        wasMobileFiltersOpenRef.current = false;
+        filterTriggerRef.current?.focus();
+      }
+      return;
+    }
+
+    wasMobileFiltersOpenRef.current = true;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setIsMobileFiltersOpen(false);
+      }
+    }
+
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isMobileFiltersOpen]);
+
+  const visibleInterpretedChips = interpretedQuery.chips.filter((chip) => {
+    if (chip.field === "subject") return !selectedSubjects.includes(chip.value);
+    if (chip.field === "grade") return !gradeBands.includes(chip.value as GradeBand);
+    if (chip.field === "interaction") {
+      return !interactionTypes.includes(chip.value as AppInteractionType);
+    }
+    if (chip.field === "audience") return audience !== chip.value;
+    return true;
+  });
+
+  const filteredApps = useMemo(() => {
+    const queried = filterApps(
       initialApps,
-      interactionTypes,
-      query,
-      recentIds,
-      selectedSubjects,
-      showFavorites,
-      showRecent,
-      sort
-    ]
-  );
+      interpretedQuery.freeText,
+      activeTags,
+      explicitFilters
+    );
+    const structured = interpretedQuery.filters
+      ? queried.filter((app) => matchesAppFilters(app, interpretedQuery.filters))
+      : queried;
+
+    return sortApps(
+      structured
+        .filter((app) => !showFavorites || favoriteIds.includes(app.id))
+        .filter((app) => !showRecent || recentIds.includes(app.id)),
+      sort,
+      interpretedQuery.freeText
+    );
+  }, [
+    activeTags,
+    explicitFilters,
+    favoriteIds,
+    initialApps,
+    interpretedQuery,
+    recentIds,
+    showFavorites,
+    showRecent,
+    sort
+  ]);
 
   const totalPages = Math.max(1, Math.ceil(filteredApps.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -147,6 +269,7 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
   const returnSearch = writeArchiveUrlState({
     activeTags,
     audience,
+    collection: activeCollectionId,
     gradeBands,
     interactionTypes,
     page: safePage,
@@ -161,22 +284,55 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     selectedSubjects.length +
     gradeBands.length +
     interactionTypes.length +
+    visibleInterpretedChips.length +
     (audience === "all" ? 0 : 1);
   const activeStructuredFilters = [
-    ...selectedSubjects.map((value) => ({ id: `subject:${value}`, label: `교과 ${value}` })),
-    ...gradeBands.map((value) => ({ id: `grade:${value}`, label: GRADE_BAND_LABELS[value] })),
+    ...selectedSubjects.map((value) => ({
+      id: `subject:${value}`,
+      label: `교과 ${value}`,
+      type: "structured" as const
+    })),
+    ...gradeBands.map((value) => ({
+      id: `grade:${value}`,
+      label: GRADE_BAND_LABELS[value],
+      type: "structured" as const
+    })),
     ...(audience !== "all"
-      ? [{ id: `audience:${audience}`, label: AUDIENCE_LABELS[audience] }]
+      ? [
+          {
+            id: `audience:${audience}`,
+            label: AUDIENCE_LABELS[audience],
+            type: "structured" as const
+          }
+        ]
       : []),
     ...interactionTypes.map((value) => ({
       id: `interaction:${value}`,
-      label: INTERACTION_LABELS[value]
+      label: INTERACTION_LABELS[value],
+      type: "structured" as const
+    })),
+    ...visibleInterpretedChips.map((chip) => ({
+      id: chip.id,
+      label: chip.label,
+      type: "interpreted" as const
     })),
     ...(showFavorites
-      ? [{ id: "saved", label: `내 보관함 ${favoriteIds.length}개` }]
+      ? [
+          {
+            id: "saved",
+            label: `내 보관함 ${favoriteIds.length}개`,
+            type: "saved" as const
+          }
+        ]
       : []),
     ...(showRecent
-      ? [{ id: "recent", label: `최근 사용 ${recentIds.length}개` }]
+      ? [
+          {
+            id: "recent",
+            label: `최근 사용 ${recentIds.length}개`,
+            type: "recent" as const
+          }
+        ]
       : [])
   ];
 
@@ -185,6 +341,7 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     const nextSearch = writeArchiveUrlState({
       activeTags,
       audience,
+      collection: activeCollectionId,
       gradeBands,
       interactionTypes,
       page: safePage,
@@ -198,7 +355,22 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     if (`${window.location.pathname}${window.location.search}` !== nextUrl) {
       window.history.replaceState(null, "", nextUrl);
     }
-  }, [activeTags, audience, gradeBands, interactionTypes, isUrlReady, page, query, recentIds, safePage, selectedSubjects, showFavorites, showRecent, sort]);
+  }, [
+    activeCollectionId,
+    activeTags,
+    audience,
+    gradeBands,
+    interactionTypes,
+    isUrlReady,
+    page,
+    query,
+    recentIds,
+    safePage,
+    selectedSubjects,
+    showFavorites,
+    showRecent,
+    sort
+  ]);
 
   useEffect(() => {
     if (!shouldScrollToPageRef.current) return;
@@ -207,11 +379,9 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     const appGrid = appGridRef.current;
     if (!appGrid?.scrollIntoView) return;
 
-    const prefersReducedMotion =
-      window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ?? false;
     appGrid.focus({ preventScroll: true });
     appGrid.scrollIntoView({
-      behavior: prefersReducedMotion ? "auto" : "smooth",
+      behavior: prefersReducedMotion() ? "auto" : "smooth",
       block: "start"
     });
   }, [safePage]);
@@ -221,8 +391,33 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     setIsUrlReady(true);
   }
 
+  function scheduleResultsScroll() {
+    if (typeof window === "undefined") return;
+    window.requestAnimationFrame(() => {
+      const target = resultsRef.current;
+      if (!target?.scrollIntoView) return;
+      target.scrollIntoView({
+        behavior: prefersReducedMotion() ? "auto" : "smooth",
+        block: "start"
+      });
+    });
+  }
+
+  function afterFilterChange() {
+    setPage(1);
+    if (!isMobileFiltersOpen) {
+      scheduleResultsScroll();
+    }
+  }
+
+  function closeMobileFilters() {
+    setIsMobileFiltersOpen(false);
+    scheduleResultsScroll();
+  }
+
   function resetFilters() {
     markInteracted();
+    const shouldCloseMobile = isMobileFiltersOpen;
     startTransition(() => {
       setActiveTags([]);
       setQuery("");
@@ -237,6 +432,9 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
       setActiveCollectionId(null);
       setIsMobileFiltersOpen(false);
     });
+    if (!shouldCloseMobile) {
+      scheduleResultsScroll();
+    }
   }
 
   function updateQuery(value: string) {
@@ -250,21 +448,21 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     markInteracted();
     setActiveCollectionId(null);
     setActiveTags((current) => toggleValue(current, tag));
-    setPage(1);
+    afterFilterChange();
   }
 
   function changeAudience(value: AppAudience | "all") {
     markInteracted();
     setActiveCollectionId(null);
     setAudience(value);
-    setPage(1);
+    afterFilterChange();
   }
 
   function changeSort(value: AppSort) {
     markInteracted();
     setActiveCollectionId(null);
     setSort(value);
-    setPage(1);
+    afterFilterChange();
   }
 
   function selectCollection(collection: ArchiveCollectionPreset) {
@@ -279,7 +477,7 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     setShowRecent(false);
     setShowFavorites(false);
     setSort("created");
-    setPage(1);
+    afterFilterChange();
   }
 
   function toggleFavoritesView() {
@@ -287,7 +485,7 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     setActiveCollectionId(null);
     setShowRecent(false);
     setShowFavorites((current) => !current);
-    setPage(1);
+    afterFilterChange();
   }
 
   function toggleRecentView() {
@@ -295,7 +493,7 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     setActiveCollectionId(null);
     setShowFavorites(false);
     setShowRecent((current) => !current);
-    setPage(1);
+    afterFilterChange();
   }
 
   function clearFavoritesView() {
@@ -317,12 +515,62 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
     setPage(value);
   }
 
+  function changeViewMode(mode: ArchiveViewMode) {
+    setViewMode(mode);
+    try {
+      window.localStorage.setItem(VIEW_STORAGE_KEY, mode);
+    } catch {
+      // View preference is optional.
+    }
+  }
+
+  function removeActiveFilter(filterId: string) {
+    markInteracted();
+    setActiveCollectionId(null);
+
+    if (filterId.startsWith("tag:")) {
+      const tag = filterId.slice(4);
+      setActiveTags((current) => current.filter((value) => value !== tag));
+    } else if (filterId.startsWith("subject:")) {
+      const value = filterId.slice(8);
+      setSelectedSubjects((current) =>
+        current.filter((item) => item !== value)
+      );
+    } else if (filterId.startsWith("grade:")) {
+      const value = filterId.slice(6) as GradeBand;
+      setGradeBands((current) => current.filter((item) => item !== value));
+    } else if (filterId.startsWith("interaction:")) {
+      const value = filterId.slice(12) as AppInteractionType;
+      setInteractionTypes((current) =>
+        current.filter((item) => item !== value)
+      );
+    } else if (filterId.startsWith("audience:")) {
+      setAudience("all");
+    } else if (filterId === "query") {
+      setQuery("");
+    } else if (filterId === "saved") {
+      setShowFavorites(false);
+    } else if (filterId === "recent") {
+      setShowRecent(false);
+    } else if (filterId.startsWith("interpreted:")) {
+      const chip = interpretedQuery.chips.find((item) => item.id === filterId);
+      if (chip) {
+        setQuery((current) => removeQueryTokens(current, chip.tokens));
+      }
+    }
+
+    afterFilterChange();
+  }
+
   return (
     <main className="page-shell archive-page">
       <ArchiveHero
         activeCollectionId={activeCollectionId}
         activeFilterCount={selectedFilterCount}
         activeTags={activeTags}
+        collectionCounts={collectionCounts}
+        filterButtonRef={filterTriggerRef}
+        isFilterPanelOpen={isMobileFiltersOpen}
         onOpenFilters={() => setIsMobileFiltersOpen(true)}
         onSelectCollection={selectCollection}
         onQueryChange={updateQuery}
@@ -333,41 +581,49 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
       />
 
       <div className="archive-browse-layout">
+        {isMobileFiltersOpen ? (
+          <div
+            aria-hidden="true"
+            className="archive-filter-backdrop"
+            onClick={closeMobileFilters}
+          />
+        ) : null}
         <ArchiveFilterPanel
           audience={audience}
           gradeBands={gradeBands}
           interactionTypes={interactionTypes}
           isOpen={isMobileFiltersOpen}
           onAudienceChange={changeAudience}
-          onClose={() => setIsMobileFiltersOpen(false)}
+          onClose={closeMobileFilters}
           onGradeBandToggle={(value) => {
             markInteracted();
             setActiveCollectionId(null);
             setGradeBands((current) => toggleValue(current, value));
-            setPage(1);
+            afterFilterChange();
           }}
           onInteractionTypeToggle={(value) => {
             markInteracted();
             setActiveCollectionId(null);
             setInteractionTypes((current) => toggleValue(current, value));
-            setPage(1);
+            afterFilterChange();
           }}
           onReset={resetFilters}
           onSubjectToggle={(value) => {
             markInteracted();
             setActiveCollectionId(null);
             setSelectedSubjects((current) => toggleValue(current, value));
-            setPage(1);
+            afterFilterChange();
           }}
+          options={filterOptions}
           selectedSubjects={selectedSubjects}
-          options={options}
         />
 
-        <section className="archive-results">
+        <section className="archive-results" ref={resultsRef}>
           <div className="archive-results-toolbar">
             <ArchiveResultsState
               activeTags={activeTags}
               additionalFilters={activeStructuredFilters}
+              onRemoveFilter={removeActiveFilter}
               onReset={resetFilters}
               query={query}
               resultCount={filteredApps.length}
@@ -428,28 +684,56 @@ export function ArchivePage({ initialApps }: ArchivePageProps) {
                   <option value="created">최근 등록</option>
                 </select>
               </label>
+              <ArchiveViewToggle onChange={changeViewMode} value={viewMode} />
             </div>
           </div>
 
+          <ArchivePageJump
+            currentPage={safePage}
+            onPageChange={changePage}
+            totalPages={totalPages}
+          />
+
           {visibleApps.length > 0 ? (
-            <div
-              aria-label={`앱 목록 ${safePage}페이지`}
-              className="app-grid"
-              ref={appGridRef}
-              role="region"
-              tabIndex={-1}
-            >
-              {visibleApps.map((app) => (
-                <AppCard
-                  app={app}
-                  isFavorite={favoriteIds.includes(app.id)}
-                  key={app.id}
-                  onRecordUse={recordRecent}
-                  onToggleFavorite={toggleFavorite}
-                  returnSearch={returnSearch}
-                />
-              ))}
-            </div>
+            viewMode === "list" ? (
+              <div
+                aria-label={`앱 목록 ${safePage}페이지`}
+                className="app-list"
+                ref={appGridRef}
+                role="region"
+                tabIndex={-1}
+              >
+                {visibleApps.map((app) => (
+                  <AppListItem
+                    app={app}
+                    isFavorite={favoriteIds.includes(app.id)}
+                    key={app.id}
+                    onRecordUse={recordRecent}
+                    onToggleFavorite={toggleFavorite}
+                    returnSearch={returnSearch}
+                  />
+                ))}
+              </div>
+            ) : (
+              <div
+                aria-label={`앱 목록 ${safePage}페이지`}
+                className="app-grid"
+                ref={appGridRef}
+                role="region"
+                tabIndex={-1}
+              >
+                {visibleApps.map((app) => (
+                  <AppCard
+                    app={app}
+                    isFavorite={favoriteIds.includes(app.id)}
+                    key={app.id}
+                    onRecordUse={recordRecent}
+                    onToggleFavorite={toggleFavorite}
+                    returnSearch={returnSearch}
+                  />
+                ))}
+              </div>
+            )
           ) : (
             <EmptyState
               favoritesView={showFavorites}
