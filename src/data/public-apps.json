@@ -376,6 +376,11 @@
       "sha256": "8de3ad051e8ab77a97cdf649fcdc5a8697b437a07506662dfc8ae2b4457322b2"
     },
     {
+      "path": "/app-thumbnails/6526249c-c4e8-4539-946d-0d1dbcd2c2f2.png",
+      "size": 128709,
+      "sha256": "3fea104ffb156d4bd01707e2cda558fd5355614973ddce3921da3a2088e3284d"
+    },
+    {
       "path": "/app-thumbnails/65392b85-bffa-4ff5-b857-2fd283a82fb7.png",
       "size": 101808,
       "sha256": "9261d3e625db9618160875639173f94ed1675169c2db637ccef2b25fe87542e0"
@@ -539,6 +544,11 @@
       "path": "/app-thumbnails/81b7d109-9d04-4497-b182-d148d40282f4.webp",
       "size": 53792,
       "sha256": "73496090f67839309062bad97e3900f78ddbb56acf587c331c9ec1d5569ae7e6"
+    },
+    {
+      "path": "/app-thumbnails/828693fb-aa78-4385-9d57-3709b0cb9682.png",
+      "size": 119986,
+      "sha256": "0b168df2c967b7e21713b0ceb4844b778a43b02cb7b1e236be94db73057d56d5"
     },
     {
       "path": "/app-thumbnails/837829ee-abd3-46a7-9554-ec83055bbdf0.png",
@@ -936,6 +946,11 @@
       "sha256": "40ca5a6d8621daabf5ea88ac04b522da1436c18d8d7a70ebdf627e488b1da667"
     },
     {
+      "path": "/app-thumbnails/e28e7c29-5188-449d-904c-90f9d5ee8fae.png",
+      "size": 94639,
+      "sha256": "eeb67a167bdf48d6f413e6c619bc0f132de12c04858c39c858526fa8602c1a14"
+    },
+    {
       "path": "/app-thumbnails/e3673005-3e93-42cd-9076-044480a41344.png",
       "size": 1166021,
       "sha256": "d63977e092cac83b894da4e262a1498885d88fc66aae1cd56b796511c92460a3"
@@ -949,6 +964,11 @@
       "path": "/app-thumbnails/e41f2952-cbee-4463-9205-c3e7ce269602.png",
       "size": 194404,
       "sha256": "11bd3b0d6d2c41d56fe47fe796ccee7eef18bf5d5fd00812d4fca2d18eceb26d"
+    },
+    {
+      "path": "/app-thumbnails/e77b3655-4b21-44fc-a46a-7ff624c42bcd.jpg",
+      "size": 142393,
+      "sha256": "e816e54b33aaa84aaa346e67a38e8457bf633edaf3e763a367591a7e748ae561"
     },
     {
       "path": "/app-thumbnails/e97e67e6-d5a5-45af-ba62-be724ad339e2.png",
@@ -1027,12 +1047,49 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-16T13:40:01.613Z",
-  "appCount": 205,
+  "generatedAt": "2026-12-17T13:06:30.115Z",
+  "appCount": 209,
   "apps": [
     {
+      "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
+      "title": "지필평가 출제 원안지 사전 검토관",
+      "summary": "중·고등학교 교과 출제교사와 교차 검토 교사가 지필평가·모의평가·형성평가 원안지(PDF·HWPX·이미지)의 복수정답, 정답 불일치, 배점·분류표 오류, 단서 누설, 채점기준표 결함을 인쇄 전에 점검하는 사전 검토 웹앱",
+      "url": "https://wbmaker2.github.io/exam-guard/",
+      "githubUrl": "https://github.com/WBmaker2/exam-guard",
+      "tags": [
+        "업무",
+        "도구",
+        "형성평가",
+        "인공지능",
+        "PDF",
+        "팩트체크"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
+      "subject": "전교과",
+      "grade": "중학교~고등학교",
+      "memo": "정기고사·모의평가·형성평가 출제 후 교차 검토 단계에서 원안지(PDF·HWPX)와 이원목적분류표를 올려 로컬 마스킹 후 복수정답·정답 불일치·배점 오류를 사전 점검하고, 한컴 한글 검토의견서(.hwpx)나 A4 공문 보고서로 출력해 활용합니다. API 키 없이도 3쪽 수학Ⅰ 모의 원안지 샘플 체험 모드로 전체 기능을 바로 살펴볼 수 있습니다.",
+      "subjects": [
+        "전교과"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "원안지 업로드·마스킹",
+        "구조·배점 자동 검산",
+        "문항 독립 풀이·검토",
+        "분류표·채점기준 감사",
+        "검토의견서 출력"
+      ],
+      "createdAt": "2026-12-12T23:44:28.766Z",
+      "updatedAt": "2026-12-17T13:04:09.108Z"
+    },
+    {
       "id": "62220e78-1a43-4599-84fa-bbbae3933397",
-      "title": "NeisAudit (NEIS 생기부 마감 감사관)",
+      "title": "NEIS 생기부 마감 감사관",
       "summary": "초·중·고 교사가 작성한 NEIS 학교생활기록부 초안을 브라우저 로컬(Zero-PII)에서 바이트·기재 금지어·어미·오타·문장 중복까지 즉시 감사하고, 선택적 Gemini 문맥 교정 후 NEIS XLSX/CSV 및 자체점검 결과서(.hwpx)로 내보내는 교사 업무 웹앱입니다.",
       "url": "https://wbmaker2.github.io/neis-audit/",
       "githubUrl": "https://github.com/WBmaker2/neis-audit",
@@ -1067,7 +1124,160 @@
         "NEIS 업로드용 내보내기"
       ],
       "createdAt": "2026-12-16T13:37:34.795Z",
-      "updatedAt": "2026-12-16T13:37:34.795Z"
+      "updatedAt": "2026-12-17T13:03:45.965Z"
+    },
+    {
+      "id": "6526249c-c4e8-4539-946d-0d1dbcd2c2f2",
+      "title": "교육과정 평가·개선안 도출기",
+      "summary": "연구부장·교육과정 기획위원 등 교사가 학생·학부모·교직원 3주체 설문(.csv/.xlsx)과 부서 반성자료(.hwpx/.pdf)를 클라이언트 비식별(Zero-PII) 후 통합 분석하여 차년도 교육계획 개선 과제 보고서(.hwpx)와 교직원 대토론회 발제지를 도출하는 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/eval-bridge/",
+      "githubUrl": "https://github.com/WBmaker2/eval-bridge",
+      "tags": [
+        "업무",
+        "데이터",
+        "시각화",
+        "인공지능",
+        "도구",
+        "회의"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6526249c-c4e8-4539-946d-0d1dbcd2c2f2.png",
+      "subject": "교무·행정",
+      "grade": "전 학년(초·중·고·특수)",
+      "memo": "11~12월 연말 학교교육과정 평가 및 교직원 교육과정 대토론회 준비에 활용. Google AI Studio 무료 API 키(BYOK) 또는 로컬 데모 모드로 실행하며, 차트 이미지 포함 모던 보고서·공문서 표준형(결재란·쪽번호) .hwpx와 부서별 과제 ZIP, 프로젝트 JSON 백업을 지원함.",
+      "subjects": [
+        "교무",
+        "행정"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "데이터 업로드·비식별",
+        "3주체 정량·인식괴리 분석",
+        "주관식 여론 군집화",
+        "삼각검증·SWOT",
+        "차년도 개선안·HWPX 출력"
+      ],
+      "createdAt": "2026-12-17T12:49:49.739Z",
+      "updatedAt": "2026-12-17T13:03:24.457Z"
+    },
+    {
+      "id": "e77b3655-4b21-44fc-a46a-7ff624c42bcd",
+      "title": "법정의무교육·안전교육 51차시 집계기",
+      "summary": "교직원 법정의무교육 이수증을 로컬 마스킹(Zero-PII) 후 Gemini로 일괄 OCR·집계하고, 학생 안전교육 7대 표준안(51차시) 부족 시수 검출과 .hwpx·Excel 보고서를 생성하는 학교 행정 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/duty-clock/",
+      "githubUrl": "https://github.com/WBmaker2/duty-clock",
+      "tags": [
+        "안전",
+        "업무",
+        "도구",
+        "인공지능",
+        "데이터",
+        "시각화"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e77b3655-4b21-44fc-a46a-7ff624c42bcd.jpg",
+      "subject": "교무·행정·안전",
+      "grade": "초·중·고등학교 교사",
+      "memo": "학기말·연말 교직원 법정의무교육 취합과 학생 안전교육 51차시 점검에 활용합니다. 명부 선등록·집합연수 일괄 등록, 멀티페이지 PDF 분할·디지털 PDF 0원 로컬 추출, 드래그 마스킹, 학기 진도별 51차시 히트맵과 통합 .hwpx·수식 포함 Excel 출력을 지원합니다.",
+      "subjects": [
+        "교무",
+        "행정",
+        "안전"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "명부·이수증 업로드",
+        "로컬 마스킹",
+        "배치 OCR·검산",
+        "미이수·51차시 점검",
+        "공문 .hwpx·Excel 출력"
+      ],
+      "createdAt": "2026-12-17T12:55:14.059Z",
+      "updatedAt": "2026-12-17T13:02:58.278Z"
+    },
+    {
+      "id": "e28e7c29-5188-449d-904c-90f9d5ee8fae",
+      "title": "분수 마법 카드 배틀: 균형의 탑",
+      "summary": "초등 5~6학년이 분모가 다른 분수의 통분과 대분수를 익히며, 적의 공격 분수와 같은 방패를 카드로 만들어 완벽 방어를 노리는 덱빌딩 로그라이크입니다. 3개 층을 5~8분 한 판으로 플레이하고 힌트·분수 도감·난이도·오늘의 탑·학습 기록 내보내기를 갖췄습니다.",
+      "url": "https://wbmaker2.github.io/fractional-spire/",
+      "githubUrl": "https://github.com/WBmaker2/fractional-spire",
+      "tags": [
+        "수학",
+        "분수",
+        "게임형",
+        "게임",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e28e7c29-5188-449d-904c-90f9d5ee8fae.png",
+      "subject": "수학",
+      "grade": "초등 고학년~중학교",
+      "memo": "수업 도입 5분 뒤 1판 5~8분 개별 플레이로 통분과 대분수를 연습하고, 짝과 과잉 방어 흡수 규칙을 설명하게 합니다. 타이틀에서 난이도(수련·표준·도전)와 오늘의 탑(날짜 시드)을 고를 수 있고, 교사는 설정의 학습 기록 내보내기와 tools/balance_report.py로 학급 기록을 점검할 수 있습니다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "분수 확인",
+        "통분 조합 선택",
+        "카드 사용",
+        "판정 확인",
+        "힌트와 오답 비교",
+        "재도전"
+      ],
+      "createdAt": "2026-12-17T12:56:48.177Z",
+      "updatedAt": "2026-12-17T12:56:48.177Z"
+    },
+    {
+      "id": "828693fb-aa78-4385-9d57-3709b0cb9682",
+      "title": "분수 젬 마스터",
+      "summary": "분모가 다른 등치분수를 이어 터뜨려 등불 에너지를 모으는 초4~초6 수학용 매치-3 퍼즐입니다. 등불 6개 캠페인과 분수 도감·힌트·세이브를 갖추고 브라우저에서 바로 실행할 수 있습니다.",
+      "url": "https://wbmaker2.github.io/fraction-gems/",
+      "githubUrl": "https://github.com/WBmaker2/fraction-gems",
+      "tags": [
+        "수학",
+        "분수",
+        "게임",
+        "게임형",
+        "추론",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/828693fb-aa78-4385-9d57-3709b0cb9682.png",
+      "subject": "수학",
+      "grade": "초등 4~6학년",
+      "memo": "초4~초6 등치분수·약분 연습용. 등불 1개 2~4분, 등불 6개 캠페인 15~20분 분량이며 브라우저에서 바로 실행하고 진행은 기기에 저장됩니다.",
+      "subjects": [
+        "수학"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "등치분수 비교",
+        "스왑",
+        "등치 연결",
+        "에너지 모으기",
+        "재시도"
+      ],
+      "createdAt": "2026-12-16T22:39:12.145Z",
+      "updatedAt": "2026-12-16T22:39:12.145Z"
     },
     {
       "id": "f8516e5a-3726-438a-bb39-4c3a8d2beecf",
@@ -1360,43 +1570,6 @@
       ],
       "createdAt": "2026-12-12T23:44:30.308Z",
       "updatedAt": "2026-12-12T23:44:30.308Z"
-    },
-    {
-      "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
-      "title": "ExamGuard — 지필평가 출제 원안지 사전 검토관",
-      "summary": "중·고등학교 교과 출제교사와 교차 검토 교사가 지필평가·모의평가·형성평가 원안지(PDF·HWPX·이미지)의 복수정답, 정답 불일치, 배점·분류표 오류, 단서 누설, 채점기준표 결함을 인쇄 전에 점검하는 사전 검토 웹앱",
-      "url": "https://wbmaker2.github.io/exam-guard/",
-      "githubUrl": "https://github.com/WBmaker2/exam-guard",
-      "tags": [
-        "업무",
-        "도구",
-        "형성평가",
-        "인공지능",
-        "PDF",
-        "팩트체크"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
-      "subject": "전교과",
-      "grade": "중학교~고등학교",
-      "memo": "정기고사·모의평가·형성평가 출제 후 교차 검토 단계에서 원안지(PDF·HWPX)와 이원목적분류표를 올려 로컬 마스킹 후 복수정답·정답 불일치·배점 오류를 사전 점검하고, 한컴 한글 검토의견서(.hwpx)나 A4 공문 보고서로 출력해 활용합니다. API 키 없이도 3쪽 수학Ⅰ 모의 원안지 샘플 체험 모드로 전체 기능을 바로 살펴볼 수 있습니다.",
-      "subjects": [
-        "전교과"
-      ],
-      "gradeBands": [
-        "secondary"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "원안지 업로드·마스킹",
-        "구조·배점 자동 검산",
-        "문항 독립 풀이·검토",
-        "분류표·채점기준 감사",
-        "검토의견서 출력"
-      ],
-      "createdAt": "2026-12-12T23:44:28.766Z",
-      "updatedAt": "2026-12-12T23:44:28.766Z"
     },
     {
       "id": "5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c",
@@ -8293,5 +8466,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 314
+  "catalogRevision": 322
 }
