@@ -302,8 +302,8 @@
     },
     {
       "path": "/app-thumbnails/560c0694-1329-4140-a255-7815bd603936.png",
-      "size": 159452,
-      "sha256": "b32e39dfb4d1e95bc8cf023733f267f5af617506c08bbc9d9e3478cad86816b5"
+      "size": 466007,
+      "sha256": "f0c593b0968a24a95b5f44542734a053e463dbe4da4096d087d889c01ce03639"
     },
     {
       "path": "/app-thumbnails/56f95ab1-4ad1-45b6-8eac-e5ba6cf543b8.png",
@@ -509,6 +509,11 @@
       "path": "/app-thumbnails/79bce259-c3aa-40f7-892b-f46be5fbe3fc.png",
       "size": 236804,
       "sha256": "6f366bbcb6129c27e4f10849a5bbbf8d3ca5203d6a8a9624ae05cef400b76169"
+    },
+    {
+      "path": "/app-thumbnails/7ac91cad-b66c-4afe-a410-bbfe34a7facd.png",
+      "size": 200560,
+      "sha256": "ae4c63b5362917e3cb12999daeb709faf257d6a4af826e6efa2d87b21a7511c2"
     },
     {
       "path": "/app-thumbnails/7b478c1e-ce65-4bbf-9064-4e42720929a4.png",
@@ -781,6 +786,11 @@
       "sha256": "5e3b84df6bdd054758560357b098601c4d73a66c16bd344d4e386f0d4428e5a9"
     },
     {
+      "path": "/app-thumbnails/bb6044cc-5b48-4996-bf07-cc2bff302f72.png",
+      "size": 516549,
+      "sha256": "c4dfe517c9e97adf389b0d288a8fd8450542c5e4481892b47861ab8fab92e6ed"
+    },
+    {
       "path": "/app-thumbnails/bc655d58-dad3-4e4d-a3de-b6e95074bfda.png",
       "size": 103677,
       "sha256": "5cc0760bec595a5f63707d8251258074fefeccd64bbf4ac10905e0da9b7cd52b"
@@ -826,6 +836,11 @@
       "sha256": "048249ab9326e538aacaa6e06eef30d2d242690808f4baa99fa5a1c29f0bb4b4"
     },
     {
+      "path": "/app-thumbnails/c7764e4e-ef7f-4165-8af7-16eccf6a0d24.png",
+      "size": 521967,
+      "sha256": "4f16af2c7dac949040ac91da84b0e03af0658b0e48ba11f5737008bbcb5f2c60"
+    },
+    {
       "path": "/app-thumbnails/c79e9e0d-6387-415b-95af-b80d5020542f.png",
       "size": 357702,
       "sha256": "167a1a0bf08b17873270788ec9619030030d13115925ceb8a714e23aa5ff35f5"
@@ -839,6 +854,11 @@
       "path": "/app-thumbnails/c84042dc-2d55-4438-9cf0-9b0006ef758e.png",
       "size": 278884,
       "sha256": "6f5c76136941a88d33b237e02ed5e27f3d5a1474f62b30f024f9cacc37a8ea01"
+    },
+    {
+      "path": "/app-thumbnails/c8f723f0-7639-471b-8534-c2340029c24c.png",
+      "size": 602057,
+      "sha256": "c87bb063ba8cdcbefa9e92836dedf0e3c926d73763d554d48a7d22294a44422b"
     },
     {
       "path": "/app-thumbnails/c8fd8d01-a622-4b4d-9e20-20a530c02b47.png",
@@ -956,6 +976,11 @@
       "sha256": "d63977e092cac83b894da4e262a1498885d88fc66aae1cd56b796511c92460a3"
     },
     {
+      "path": "/app-thumbnails/e3988a50-14bb-4f9a-9910-4e1ad6ca6953.png",
+      "size": 689839,
+      "sha256": "599b8b6510fc7d4ff0665bec32bc633dd8568a9af45644b8632de9e593112a73"
+    },
+    {
       "path": "/app-thumbnails/e417c1ae-442e-4225-a7d3-c126f655183a.png",
       "size": 121305,
       "sha256": "45fd7e0ad0f6cdf7ddfb1a5548072bcfdf8ac796a7c1ac2ed120548c22091f7c"
@@ -1011,6 +1036,11 @@
       "sha256": "d58a60ca8b7186ebc14f574d4a8dc90b4f373617dc14c6a8b9ed22dacd5bc54a"
     },
     {
+      "path": "/app-thumbnails/f56e948e-71fd-4d6e-840a-ce20a2248695.png",
+      "size": 120546,
+      "sha256": "20a1cc08ce074d70669f52b23e559e7e480831b99e5993476c5e2b0ada1510a0"
+    },
+    {
       "path": "/app-thumbnails/f8516e5a-3726-438a-bb39-4c3a8d2beecf.png",
       "size": 145271,
       "sha256": "aced26e1e492d1cf2fee48b3c33d4df461f9b63032c688a65eefc64a2642f648"
@@ -1047,9 +1077,263 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-17T13:06:30.115Z",
-  "appCount": 209,
+  "generatedAt": "2026-12-19T01:45:57.190Z",
+  "appCount": 215,
   "apps": [
+    {
+      "id": "c7764e4e-ef7f-4165-8af7-16eccf6a0d24",
+      "title": "달빛 풍물단",
+      "summary": "학생이 꽹과리·징·장구·북 네 악기로 국악 장단을 두드리며 익히는 4레인 리듬 게임. 5곡의 난이도별 15개 채보, 구간·속도·한 손 연습 모드, 2인 협동과 커스텀 채보 만들기를 지원한다.",
+      "url": "https://wbmaker2.github.io/dalbit-pungmul/",
+      "githubUrl": "https://github.com/WBmaker2/dalbit-pungmul",
+      "tags": [
+        "게임",
+        "음악",
+        "리듬",
+        "수업",
+        "협동",
+        "창의활동"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/c7764e4e-ef7f-4165-8af7-16eccf6a0d24.png",
+      "subject": "음악",
+      "grade": "초등 고학년~고등학교",
+      "memo": "음악 수업 도입 5분에 '장단 배우기'로 네 장단을 듣고, 연습 모드(구간·속도·한 손·메트로놈)로 어려운 마디를 반복한 뒤 1.0x 공연·2인 협동·커스텀 채보 창작으로 정리하는 40~45분 흐름에 활용한다. 설정의 기록 CSV 내보내기로 학생별 수행평가 증빙을 수집할 수 있다.",
+      "subjects": [
+        "음악"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "장단 듣기·감상",
+        "구간·속도 설정",
+        "반복 연습",
+        "판정 피드백 확인",
+        "난이도 도전",
+        "리듬 패턴 창작·공유"
+      ],
+      "createdAt": "2026-12-19T01:41:01.190Z",
+      "updatedAt": "2026-12-19T01:41:01.190Z"
+    },
+    {
+      "id": "c8f723f0-7639-471b-8534-c2340029c24c",
+      "title": "도깨비 떡방아",
+      "summary": "같은 떡 두 개가 닿으면 한 단계 위 떡으로 합쳐지는 물리 합체 퍼즐 게임. 떨어뜨릴 위치를 조절해 새알심부터 전설의 백설기까지 11단계 떡을 빚으며, 콤보와 도깨비 방망이로 절구가 가득 차기 전에 점수를 올린다.",
+      "url": "https://wbmaker2.github.io/tteok-bang-a/",
+      "githubUrl": "https://github.com/WBmaker2/tteok-bang-a",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "관찰",
+        "추론",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/c8f723f0-7639-471b-8534-c2340029c24c.png",
+      "subject": "정보",
+      "grade": "전 학년(초·중·고)",
+      "memo": "브라우저에서 바로 실행하는 물리 합체 퍼즐 게임. 같은 떡 두 개를 합쳐 더 큰 떡을 만들며 떨어뜨릴 위치와 순서를 조절하고, 콤보·도깨비 방망이·최고 기록에 도전한다. 수업 도입·마무리나 쉬는 시간, 자투리 시간에 짧게 한 판씩 즐기기 좋습니다.",
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "관찰",
+        "예측",
+        "위치 조절",
+        "합체 전략",
+        "재도전"
+      ],
+      "createdAt": "2026-12-18T13:36:23.064Z",
+      "updatedAt": "2026-12-18T13:36:23.064Z"
+    },
+    {
+      "id": "bb6044cc-5b48-4996-bf07-cc2bff302f72",
+      "title": "낱말 블록 팡팡",
+      "summary": "이웃한 한글 음절 블록을 이어 낱말을 만들면 팡 터지는 어휘 퍼즐 게임. 60초 동안 2~4음절 낱말을 찾아 점수를 올리고, 오늘의 주제 낱말은 황금 보너스를 받는다.",
+      "url": "https://wbmaker2.github.io/word-blocks/",
+      "githubUrl": "https://github.com/WBmaker2/word-blocks",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "국어",
+        "관찰",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/bb6044cc-5b48-4996-bf07-cc2bff302f72.png",
+      "subject": "국어",
+      "grade": "초등 3~6학년",
+      "memo": "이웃한 한글 음절 블록을 이어 2~4음절 낱말을 만들면 블록이 터지는 어휘 퍼즐. 8가지 주제(자연·동물·음식·학교·사람·장소·사물·마음)와 770여 개 낱말 사전으로 어휘력과 철자 감각을 기르며, 60초 도전·콤보·힌트·찾은 낱말 수첩을 제공한다. 국어 시간 도입·마무리나 자투리 시간에 짧게 활용할 수 있고, 모바일 터치와 키보드 조작을 지원한다.",
+      "subjects": [
+        "국어"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "글자판 관찰",
+        "이웃 글자 잇기",
+        "낱말 완성·확인",
+        "재도전·기록 비교"
+      ],
+      "createdAt": "2026-12-18T12:34:58.775Z",
+      "updatedAt": "2026-12-18T12:34:58.775Z"
+    },
+    {
+      "id": "f56e948e-71fd-4d6e-840a-ce20a2248695",
+      "title": "신호등 마술사",
+      "summary": "네 갈래에서 밀려오는 차들을 부딪히지 않게 초록불을 바꿔 모두 통과시키는 신호등 액션 퍼즐 게임. 한 번에 한 방향만 초록불을 켜고, 교차로가 빈 뒤에 신호를 바꿔야 안전하게 통과시킬 수 있다.",
+      "url": "https://wbmaker2.github.io/traffic-wizard/",
+      "githubUrl": "https://github.com/WBmaker2/traffic-wizard",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "실시간",
+        "관찰",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f56e948e-71fd-4d6e-840a-ce20a2248695.png",
+      "subject": "정보",
+      "grade": null,
+      "memo": "네 갈래 차들을 부딪히지 않게 초록불을 바꿔 통과시키는 신호등 액션 퍼즐. 교차로가 빈 뒤에 신호를 바꾸는 판단력과 순서·우선순위 감각을 기르며, 좌·우회전 차량, 버스·트럭, 구급차 우선 통과 등 12개 레벨로 구성된다. 수업 도입·마무리나 자투리 시간에 짧게 활용할 수 있고, 최고 별점 저장·일시정지·소리 설정·모바일 터치를 지원한다.",
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "차량 흐름 관찰",
+        "초록불 방향 선택",
+        "통과·충돌 확인",
+        "재도전·기록 비교"
+      ],
+      "createdAt": "2026-12-18T11:55:59.822Z",
+      "updatedAt": "2026-12-18T11:55:59.822Z"
+    },
+    {
+      "id": "7ac91cad-b66c-4afe-a410-bbfe34a7facd",
+      "title": "과학 수사대: 사라진 용액",
+      "summary": "초5~중1 학생이 밤의 과학실에서 사라진 루비 지시약을 찾아내는 과학 추리 어드벤처. 시험 3회 제한 안에서 가루와 초록 액체의 정체를 밝히고, 증거 조합과 모순 제시로 범인·숨긴 곳·증거 3장을 지목한다.",
+      "url": "https://wbmaker2.github.io/lab-detectives/",
+      "githubUrl": "https://github.com/WBmaker2/lab-detectives",
+      "tags": [
+        "과학",
+        "관찰",
+        "추론",
+        "시뮬레이션",
+        "게임",
+        "탐구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/7ac91cad-b66c-4afe-a410-bbfe34a7facd.png",
+      "subject": "과학",
+      "grade": "초등 5학년~중학교 1학년",
+      "memo": "사건 1개가 6~8분(전체 3개 사건 20분 안팎)이라 과학 수업 도입·정리나 쉬는 시간에 짧게 한 판씩 풀기 좋습니다. 시험 3회 제한 안에서 물질의 성질을 근거로 시험을 고르고, 증거 조합·모순 제시·지목을 거치며 관찰과 논리적 추론을 연습합니다. 실제 약품 없이 화면 속 가상 실험으로 진행합니다.",
+      "subjects": [
+        "과학"
+      ],
+      "gradeBands": [
+        "secondary",
+        "5-6",
+        "1-2"
+      ],
+      "audience": "student",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "관찰",
+        "시험 선택",
+        "결과 해석",
+        "증거 조합",
+        "모순 찾기",
+        "지목"
+      ],
+      "createdAt": "2026-12-18T11:26:09.181Z",
+      "updatedAt": "2026-12-18T11:26:09.181Z"
+    },
+    {
+      "id": "560c0694-1329-4140-a255-7815bd603936",
+      "title": "코인 러시",
+      "summary": "14개의 코인을 모아 제한 시간 안에 깃발에 도착하는 3D 타임어택 플랫포머. 5개 레벨, 별점과 레벨 해금, 최고 기록 고스트, 모바일 터치 조작을 지원합니다.",
+      "url": "https://wbmaker2.github.io/coin-rush/",
+      "githubUrl": "https://github.com/WBmaker2/coin-rush",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "실시간",
+        "관찰",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/560c0694-1329-4140-a255-7815bd603936.png",
+      "subject": "정보",
+      "grade": null,
+      "memo": null,
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "경로 계획",
+        "실행·관찰",
+        "재도전",
+        "기록 비교"
+      ],
+      "createdAt": "2026-12-13T12:27:03.366Z",
+      "updatedAt": "2026-12-18T11:25:14.536Z"
+    },
+    {
+      "id": "e3988a50-14bb-4f9a-9910-4e1ad6ca6953",
+      "title": "심해 등불",
+      "summary": "등불이 꺼지기 전에 빛나는 플랑크톤을 모아 더 깊은 심해로 내려가는 한 손가락 심해 탐험 게임. 화면을 누르고 있으면 상승하고 떼면 가라앉으며, 해파리와 심해어를 피해 최고 수심에 도전한다.",
+      "url": "https://wbmaker2.github.io/deep-lantern/",
+      "githubUrl": "https://github.com/WBmaker2/deep-lantern",
+      "tags": [
+        "게임",
+        "게임형",
+        "인터랙티브",
+        "관찰",
+        "소리",
+        "수업"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e3988a50-14bb-4f9a-9910-4e1ad6ca6953.png",
+      "subject": "정보",
+      "grade": null,
+      "memo": "브라우저에서 바로 실행하는 한 손가락 심해 탐험 게임. 등불 게이지를 보며 상승·하강 타이밍을 조절하고, 플랑크톤을 모아 등불을 유지하면서 해파리·심해어를 피해 최고 수심에 도전한다. 수업 도입·마무리나 자투리 시간에 짧게 활용할 수 있으며, 최고 기록 저장·일시정지·소리 설정·모바일 터치 조작을 지원한다.",
+      "subjects": [
+        "정보"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "practice",
+      "learningProcess": [
+        "등불·수심 확인",
+        "상승·하강 조작",
+        "플랑크톤 수집·장애물 회피",
+        "재도전·기록 비교"
+      ],
+      "createdAt": "2026-12-18T11:04:08.980Z",
+      "updatedAt": "2026-12-18T11:04:08.980Z"
+    },
     {
       "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
       "title": "지필평가 출제 원안지 사전 검토관",
@@ -1459,40 +1743,6 @@
       ],
       "createdAt": "2026-12-14T10:46:30.716Z",
       "updatedAt": "2026-12-14T10:46:30.716Z"
-    },
-    {
-      "id": "560c0694-1329-4140-a255-7815bd603936",
-      "title": "코인 러시",
-      "summary": "14개의 코인을 모아 제한 시간 안에 깃발에 도착하는 3D 타임어택 플랫포머. 5개 레벨, 별점과 레벨 해금, 최고 기록 고스트, 모바일 터치 조작을 지원합니다.",
-      "url": "https://wbmaker2.github.io/coin-rush/",
-      "githubUrl": "https://github.com/WBmaker2/coin-rush",
-      "tags": [
-        "게임",
-        "게임형",
-        "인터랙티브",
-        "실시간",
-        "관찰",
-        "수업"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/560c0694-1329-4140-a255-7815bd603936.png",
-      "subject": "정보",
-      "grade": null,
-      "memo": null,
-      "subjects": [
-        "정보"
-      ],
-      "gradeBands": [],
-      "audience": "student",
-      "interactionType": "practice",
-      "learningProcess": [
-        "경로 계획",
-        "실행·관찰",
-        "재도전",
-        "기록 비교"
-      ],
-      "createdAt": "2026-12-13T12:27:03.366Z",
-      "updatedAt": "2026-12-13T12:27:03.366Z"
     },
     {
       "id": "056e1ee1-a5cc-4e62-a619-593e5cf2d14a",
@@ -8466,5 +8716,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 322
+  "catalogRevision": 329
 }
