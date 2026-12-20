@@ -612,8 +612,8 @@
     },
     {
       "path": "/app-thumbnails/8c4e2507-1b33-4a43-9dc0-c10bcdff6703.png",
-      "size": 321746,
-      "sha256": "850d000fbd89d5167d718bf82a8db86296fcef761938b34ee282dc8230e20f35"
+      "size": 99909,
+      "sha256": "742551be225881d14318dfeaf15b53fedb76d9915f08ab36d4f3c11da8a94224"
     },
     {
       "path": "/app-thumbnails/8ce3212a-1d5a-4987-8a51-bc6ecdb96324.png",
@@ -937,8 +937,8 @@
     },
     {
       "path": "/app-thumbnails/d51f1d3e-fb51-422d-9878-431f2398beb6.png",
-      "size": 196214,
-      "sha256": "cd6c444b8619ef58804387d1d0266aab31049584788d35007cade8e0e866c582"
+      "size": 198729,
+      "sha256": "4c480ef381d4a07458abd367e0450cf97ceac6724a91dbf93b5ea49c7847c4f6"
     },
     {
       "path": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
@@ -1011,6 +1011,11 @@
       "sha256": "11bd3b0d6d2c41d56fe47fe796ccee7eef18bf5d5fd00812d4fca2d18eceb26d"
     },
     {
+      "path": "/app-thumbnails/e603ef79-34d2-4c22-8fe5-60b0b4041d23.png",
+      "size": 252816,
+      "sha256": "d500c19313b2a93972a0ef34fc31744ef64e4bf78e8bc621d197f33c6ffc88e5"
+    },
+    {
       "path": "/app-thumbnails/e77b3655-4b21-44fc-a46a-7ff624c42bcd.jpg",
       "size": 142393,
       "sha256": "e816e54b33aaa84aaa346e67a38e8457bf633edaf3e763a367591a7e748ae561"
@@ -1066,9 +1071,9 @@
       "sha256": "aced26e1e492d1cf2fee48b3c33d4df461f9b63032c688a65eefc64a2642f648"
     },
     {
-      "path": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.png",
-      "size": 524450,
-      "sha256": "b39a8dd41ea95bf7a3fbca5d0bc6eb0df1bab74f5e4254a4a1f3eb9d7d2c3a87"
+      "path": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.jpg",
+      "size": 136514,
+      "sha256": "9f41f82efa291c48f187e6ec36ee5f34358b83883bb6ec8607b844d34e8e1463"
     },
     {
       "path": "/app-thumbnails/fbdbaf4e-1c6d-4644-8de7-cde51f5e9c9d.png",
@@ -1097,9 +1102,732 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-20T12:24:40.577Z",
-  "appCount": 219,
+  "generatedAt": "2026-12-20T14:43:16.374Z",
+  "appCount": 220,
   "apps": [
+    {
+      "id": "8c4e2507-1b33-4a43-9dc0-c10bcdff6703",
+      "title": "팩트체크 수사대",
+      "summary": "초등 4~6학년 학생이 가상의 신문 기사와 자료에서 오류를 찾아 자료의 문장을 그대로 인용해 판정하는 미디어 리터러시 수사 게임입니다. 교사는 Gemini API 키를 연결해 AI 사건 초안과 품질 검사를 활용하고 학급을 운영합니다.",
+      "url": "https://teaching-lab-factcheck.web.app/",
+      "githubUrl": "https://github.com/WBmaker2/fact-check-detective",
+      "tags": [
+        "국어",
+        "게임형",
+        "미디어리터러시",
+        "팩트체크",
+        "토론",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/8c4e2507-1b33-4a43-9dc0-c10bcdff6703.png",
+      "subject": "국어·정보",
+      "grade": "초등 4~6학년",
+      "memo": "초등 4~6학년 40분 수업에서 가상 사건 1개를 풀고, 교사가 사건을 검토·공개한 뒤 학생 결과와 오류 유형 약점을 확인합니다. 교사는 본인 Gemini API 키를 연결해 AI 사건 초안과 품질 검사를 활용하고, 학생은 학급 코드와 별명으로 참여합니다.",
+      "subjects": [
+        "국어",
+        "정보"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "기사 읽기",
+        "의심 문장 표시",
+        "자료 대조",
+        "근거 인용",
+        "판정",
+        "보고서 확인"
+      ],
+      "createdAt": "2026-11-30T22:36:38.711Z",
+      "updatedAt": "2026-12-20T14:39:25.726Z"
+    },
+    {
+      "id": "a3c29113-af81-4d1f-a16b-81974aff0e7b",
+      "title": "교육 영상 스튜디오(Explainer Studio)",
+      "summary": "교사·학생이 수업 주제나 한글(.hwpx)·PPTX·교과서 노트를 입력하면 코드 기반(Canvas·Three.js) 개념 설명 영상과 A4 학습지(PDF·HWPX)를 제작·발표할 수 있는 AI 교육 영상 스튜디오입니다.",
+      "url": "https://wbmaker2.github.io/explainer-video/",
+      "githubUrl": "https://github.com/WBmaker2/explainer-video",
+      "tags": [
+        "인공지능",
+        "시각화",
+        "수업",
+        "퀴즈",
+        "형성평가",
+        "전자칠판",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/a3c29113-af81-4d1f-a16b-81974aff0e7b.png",
+      "subject": "전교과·과학·수학·정보",
+      "grade": "초등 고학년~대학·성인",
+      "memo": "교실 발표 모드에서 실시간 판서(펜·형광펜·레이저)와 퀴즈 자동 일시정지로 학생과 토의하며 수업하고, A4 학습지(PDF·HWPX)·자습용 HTML·MP4 수업 패키지를 함께 배포할 수 있습니다.",
+      "subjects": [
+        "전교과",
+        "과학",
+        "수학",
+        "정보"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "mixed",
+      "interactionType": "creation",
+      "learningProcess": [
+        "개념 탐색",
+        "시각화·구조화",
+        "오개념 비교",
+        "형성평가 퀴즈",
+        "학습지 정리"
+      ],
+      "createdAt": "2026-12-20T11:59:59.810Z",
+      "updatedAt": "2026-12-20T14:24:14.428Z"
+    },
+    {
+      "id": "807162b2-2c44-476a-9ab6-17ca94ec40cd",
+      "title": "3단계 맞춤형 학습지 변환기(EasyRead)",
+      "summary": "통합학급·기초학력·느린학습자를 위해 교과서 지문·PDF·사진·HWPX를 핵심 용어는 유지하며 3단계 활동지로 변환하는 교사용 도구입니다. 낙인 방지 HWPX 3종과 루브릭·IEP 팁을 제공합니다.",
+      "url": "https://wbmaker2.github.io/easy-read/",
+      "githubUrl": "https://github.com/WBmaker2/easy-read",
+      "tags": [
+        "도구",
+        "수업",
+        "국어",
+        "인공지능",
+        "PDF",
+        "시각화",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/807162b2-2c44-476a-9ab6-17ca94ec40cd.png",
+      "subject": "국어",
+      "grade": "초등 전학년~고등학교",
+      "memo": "수업 전 PDF·사진(최대 5장)·HWPX를 넣어 3단계 활동지를 만듭니다. 학생용 3종은 제목·이름표를 통일하고 미세 기호만 표시하며, 학교 양식 HWPX 패칭·1장 맞춤·다국어 어휘 카드 분리 출력과 브라우저 TTS 따라 읽기를 지원합니다.",
+      "subjects": [
+        "국어"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "진단",
+        "단문화",
+        "어휘 비계",
+        "비교 편집",
+        "출력"
+      ],
+      "createdAt": "2026-12-20T10:01:55.350Z",
+      "updatedAt": "2026-12-20T14:24:12.195Z"
+    },
+    {
+      "id": "bf88600d-aeb5-460c-944b-b01a58dc18e2",
+      "title": "학년말 진급 반 편성 균형 배정기 (ClassBalance)",
+      "summary": "Zero-PII 브라우저 로컬 익명화로 동명이인·쌍둥이·갈등 학생을 분리하고 성비·학력·생활지도·리더를 균등 배정해 나이스 CSV·통합 XLSX·결재용 HWPX 보고서로 출력하는 학년말 반 편성 시뮬레이터입니다.",
+      "url": "https://wbmaker2.github.io/class-balance/",
+      "githubUrl": "https://github.com/WBmaker2/class-balance",
+      "tags": [
+        "담임",
+        "업무",
+        "공정",
+        "배분",
+        "시뮬레이션",
+        "도구",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/bf88600d-aeb5-460c-944b-b01a58dc18e2.png",
+      "subject": "교무",
+      "grade": "교사용",
+      "memo": "매년 2월 학년말 반 편성 협의회에서 API 키 없이 오프라인 단독 모드로 활용할 수 있으며, Gemini AI 모드는 익명 ID(S001~S300)와 추상 가중치·정수 제약만 전송합니다. 반별 다중 엑셀 병합, 반 고정/배제·확정 반 잠금, Top-5 스왑 추천, 2D 교차 편중 진단, 담임 블라인드 공정 추첨, 가운데 마스킹 신학기 공고표 및 결재용 .hwpx·통합 .xlsx 출력을 지원합니다.",
+      "subjects": [
+        "교무"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "기초자료 취합·익명화",
+        "원칙·가중치 설정",
+        "다목적 최적화 비교",
+        "협의회 드래그 미세조정",
+        "담임 추첨·보고서 출력"
+      ],
+      "createdAt": "2026-12-20T09:59:51.885Z",
+      "updatedAt": "2026-12-20T14:24:10.170Z"
+    },
+    {
+      "id": "e77b3655-4b21-44fc-a46a-7ff624c42bcd",
+      "title": "법정의무교육·안전교육 51차시 집계기",
+      "summary": "교직원 법정의무교육 이수증을 로컬 마스킹(Zero-PII) 후 Gemini로 일괄 OCR·집계하고, 학생 안전교육 7대 표준안(51차시) 부족 시수 검출과 .hwpx·Excel 보고서를 생성하는 학교 행정 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/duty-clock/",
+      "githubUrl": "https://github.com/WBmaker2/duty-clock",
+      "tags": [
+        "안전",
+        "업무",
+        "도구",
+        "인공지능",
+        "데이터",
+        "시각화",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e77b3655-4b21-44fc-a46a-7ff624c42bcd.jpg",
+      "subject": "교무·행정·안전",
+      "grade": "초·중·고등학교 교사",
+      "memo": "학기말·연말 교직원 법정의무교육 취합과 학생 안전교육 51차시 점검에 활용합니다. 명부 선등록·집합연수 일괄 등록, 멀티페이지 PDF 분할·디지털 PDF 0원 로컬 추출, 드래그 마스킹, 학기 진도별 51차시 히트맵과 통합 .hwpx·수식 포함 Excel 출력을 지원합니다.",
+      "subjects": [
+        "교무",
+        "행정",
+        "안전"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "명부·이수증 업로드",
+        "로컬 마스킹",
+        "배치 OCR·검산",
+        "미이수·51차시 점검",
+        "공문 .hwpx·Excel 출력"
+      ],
+      "createdAt": "2026-12-17T12:55:14.059Z",
+      "updatedAt": "2026-12-20T14:24:07.780Z"
+    },
+    {
+      "id": "6526249c-c4e8-4539-946d-0d1dbcd2c2f2",
+      "title": "교육과정 평가·개선안 도출기",
+      "summary": "연구부장·교육과정 기획위원 등 교사가 학생·학부모·교직원 3주체 설문(.csv/.xlsx)과 부서 반성자료(.hwpx/.pdf)를 클라이언트 비식별(Zero-PII) 후 통합 분석하여 차년도 교육계획 개선 과제 보고서(.hwpx)와 교직원 대토론회 발제지를 도출하는 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/eval-bridge/",
+      "githubUrl": "https://github.com/WBmaker2/eval-bridge",
+      "tags": [
+        "업무",
+        "데이터",
+        "시각화",
+        "인공지능",
+        "도구",
+        "회의",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6526249c-c4e8-4539-946d-0d1dbcd2c2f2.png",
+      "subject": "교무·행정",
+      "grade": "전 학년(초·중·고·특수)",
+      "memo": "11~12월 연말 학교교육과정 평가 및 교직원 교육과정 대토론회 준비에 활용. Google AI Studio 무료 API 키(BYOK) 또는 로컬 데모 모드로 실행하며, 차트 이미지 포함 모던 보고서·공문서 표준형(결재란·쪽번호) .hwpx와 부서별 과제 ZIP, 프로젝트 JSON 백업을 지원함.",
+      "subjects": [
+        "교무",
+        "행정"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "데이터 업로드·비식별",
+        "3주체 정량·인식괴리 분석",
+        "주관식 여론 군집화",
+        "삼각검증·SWOT",
+        "차년도 개선안·HWPX 출력"
+      ],
+      "createdAt": "2026-12-17T12:49:49.739Z",
+      "updatedAt": "2026-12-20T14:24:05.944Z"
+    },
+    {
+      "id": "62220e78-1a43-4599-84fa-bbbae3933397",
+      "title": "NEIS 생기부 마감 감사관",
+      "summary": "초·중·고 교사가 작성한 NEIS 학교생활기록부 초안을 브라우저 로컬(Zero-PII)에서 바이트·기재 금지어·어미·오타·문장 중복까지 즉시 감사하고, 선택적 Gemini 문맥 교정 후 NEIS XLSX/CSV 및 자체점검 결과서(.hwpx)로 내보내는 교사 업무 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/neis-audit/",
+      "githubUrl": "https://github.com/WBmaker2/neis-audit",
+      "tags": [
+        "업무",
+        "담임",
+        "도구",
+        "인공지능",
+        "데이터 품질",
+        "팩트체크",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/62220e78-1a43-4599-84fa-bbbae3933397.png",
+      "subject": "전 교과·창체·행발",
+      "grade": "초·중·고등학교",
+      "memo": "학기말 생기부 마감 전 25~150명분 세특·창체·행발 초안의 NEIS 바이트 초과, 교육부 기재요령 위반(초·중·고 영역별 규칙·초등 유연 어미 포함), 학생 간 문장 중복·영역 간 이중 기재를 오프라인(Zero-PII) 및 선택적 BYOK Gemini로 일괄 점검·교정합니다. 학급 통계·상투어 레이더, 익명 워크스페이스·명부 재결합, NEIS XLSX/CSV 및 교내 증빙용 자체점검 결과서(.hwpx) 출력을 지원합니다.",
+      "subjects": [
+        "전 교과",
+        "창체",
+        "행발"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "초안 일괄 불러오기",
+        "로컬 1차 감사",
+        "중복·금지어·어미 교정",
+        "교차점검",
+        "NEIS 업로드용 내보내기"
+      ],
+      "createdAt": "2026-12-16T13:37:34.795Z",
+      "updatedAt": "2026-12-20T14:24:03.825Z"
+    },
+    {
+      "id": "056e1ee1-a5cc-4e62-a619-593e5cf2d14a",
+      "title": "도서 선정·독후활동 스튜디오 (BookBridge)",
+      "summary": "사서·담임교사가 희망 도서(CSV·Excel·DLS)의 중복·유해성·KDC 분류·예산을 검토하고 심의서·에듀파인·가정통신문(.hwpx/.xlsx), 다국어 독후활동지, 온책읽기 차시안과 학생 QR 퀴즈·빙고까지 제작하는 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/book-bridge/",
+      "githubUrl": "https://github.com/WBmaker2/book-bridge",
+      "tags": [
+        "국어",
+        "업무",
+        "도구",
+        "수업",
+        "인공지능",
+        "담임",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/056e1ee1-a5cc-4e62-a619-593e5cf2d14a.png",
+      "subject": "국어·교과융합",
+      "grade": "초등~고등학교·교사용",
+      "memo": "신간 도서 선정위원회 전 희망 도서 CSV·Excel·DLS 파일을 올려 중복·KDC 분류·10% 할인 예산을 집계하고 심의서(.hwpx)·에듀파인 산출기초서(.xlsx)·가정통신문(.hwpx)을 일괄 산출합니다. 선정 도서는 교과 연계 추천, QR 도서관 게시판 카드 인쇄, 다문화 이중언어 독후활동지, 온책읽기 차시안 및 태블릿용 QR 독서 퀴즈·빙고 수업에 바로 활용할 수 있습니다.",
+      "subjects": [
+        "국어",
+        "교과융합"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "희망도서 업로드·중복 제거",
+        "AI 검토·예산 집계",
+        "교과 큐레이션·카드 인쇄",
+        "HWPX 활동지 제작",
+        "학생 QR 퀴즈·빙고"
+      ],
+      "createdAt": "2026-12-12T23:45:33.439Z",
+      "updatedAt": "2026-12-20T14:24:01.690Z"
+    },
+    {
+      "id": "70d935ea-7dd6-474f-8553-5256870e3e0c",
+      "title": "학급 자리배치·역할 공정 배정기 (SeatCraft)",
+      "summary": "담임교사가 학생 실명을 외부에 전송하지 않고(Zero-PII) 시력·분리·구역·전월 짝꿍 중복 금지 등 생활지도 제약조건을 위반 0건으로 만족하는 학급 자리배치·모둠·1인 1역할을 공정하게 배정하고 한글(.hwpx)·PNG로 출력하는 학급경영 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/seat-craft/",
+      "githubUrl": "https://github.com/WBmaker2/seat-craft",
+      "tags": [
+        "자리",
+        "담임",
+        "공정",
+        "배분",
+        "업무",
+        "도구",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/70d935ea-7dd6-474f-8553-5256870e3e0c.png",
+      "subject": "교무·창의적 체험활동",
+      "grade": "교사용",
+      "memo": "매월 자리 바꾸기, 협동학습 모둠 편성, 1인 1역할 배정 시 활용합니다. 로컬 브라우저에만 실명을 저장해 개인정보를 보호하며, 스마트 안전 교환·최소 이동 재조정·교실 TV 공개 및 발표자 추첨·2페이지 합본 한글(.hwpx)·AES-256 암호화 백업을 지원합니다.",
+      "subjects": [
+        "교무",
+        "창의적 체험활동"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "조건 설정",
+        "제약 검산",
+        "후보안 비교",
+        "수동 미세조정",
+        "교실 공개·출력"
+      ],
+      "createdAt": "2026-12-12T23:44:30.308Z",
+      "updatedAt": "2026-12-20T14:23:59.708Z"
+    },
+    {
+      "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
+      "title": "지필평가 출제 원안지 사전 검토관",
+      "summary": "중·고등학교 교과 출제교사와 교차 검토 교사가 지필평가·모의평가·형성평가 원안지(PDF·HWPX·이미지)의 복수정답, 정답 불일치, 배점·분류표 오류, 단서 누설, 채점기준표 결함을 인쇄 전에 점검하는 사전 검토 웹앱",
+      "url": "https://wbmaker2.github.io/exam-guard/",
+      "githubUrl": "https://github.com/WBmaker2/exam-guard",
+      "tags": [
+        "업무",
+        "도구",
+        "형성평가",
+        "인공지능",
+        "PDF",
+        "팩트체크",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
+      "subject": "전교과",
+      "grade": "중학교~고등학교",
+      "memo": "정기고사·모의평가·형성평가 출제 후 교차 검토 단계에서 원안지(PDF·HWPX)와 이원목적분류표를 올려 로컬 마스킹 후 복수정답·정답 불일치·배점 오류를 사전 점검하고, 한컴 한글 검토의견서(.hwpx)나 A4 공문 보고서로 출력해 활용합니다. API 키 없이도 3쪽 수학Ⅰ 모의 원안지 샘플 체험 모드로 전체 기능을 바로 살펴볼 수 있습니다.",
+      "subjects": [
+        "전교과"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "원안지 업로드·마스킹",
+        "구조·배점 자동 검산",
+        "문항 독립 풀이·검토",
+        "분류표·채점기준 감사",
+        "검토의견서 출력"
+      ],
+      "createdAt": "2026-12-12T23:44:28.766Z",
+      "updatedAt": "2026-12-20T14:23:57.685Z"
+    },
+    {
+      "id": "5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c",
+      "title": "인수인계 매뉴얼 압축기 (HandoverKit)",
+      "summary": "전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)의 개인정보를 자동 비식별화하고, 3월~익년 2월 월별 타임라인·에듀파인 예산 맵·주의사항이 담긴 연간 인수인계 매뉴얼(.hwpx)과 마감 캘린더(.ics)로 압축하는 교사용 업무 인수인계 코파일럿입니다.",
+      "url": "https://wbmaker2.github.io/handover-kit/",
+      "githubUrl": "https://github.com/WBmaker2/handover-kit",
+      "tags": [
+        "업무",
+        "도구",
+        "인공지능",
+        "자료 탐색",
+        "공유",
+        "PDF",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c.png",
+      "subject": "교무·행정",
+      "grade": "교사용",
+      "memo": "2~3월 인사이동·부서 변경 시 전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)를 3월~익년 2월 연간 매뉴얼(.hwpx)과 마감 캘린더(.ics), 암호화 공유 패키지(.handover.enc)로 압축합니다. 학기 중에는 이달의 D-21 임박 업무 브리핑, 근거 파일 원문 대조, 업무별 올해 기안·품의 초안(.hwpx) 생성, 전임자 파일 기반 Q&A 및 차년도 자동 갱신까지 이어서 활용할 수 있습니다. API 키 없이도 2025 과학교육부 샘플 매뉴얼로 즉시 체험 가능합니다.",
+      "subjects": [
+        "교무",
+        "행정"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "폴더 업로드·비식별화",
+        "연간 타임라인·예산 압축",
+        "인라인 편집·근거 대조",
+        "기안 초안 작성",
+        "인수인계 공유·갱신"
+      ],
+      "createdAt": "2026-12-12T23:42:33.982Z",
+      "updatedAt": "2026-12-20T14:23:55.501Z"
+    },
+    {
+      "id": "d1e65a99-c645-433a-96d2-a43ff6d3fb3e",
+      "title": "오개념 스캔 스튜디오",
+      "summary": "교사가 서술형 활동지를 올리면 브라우저 로컬에서 이름칸을 자동 비식별화한 뒤 손글씨·수식을 판독해 학급 오개념 유형 TOP 3와 맞춤·심화·오개념 탐정 보충학습지(.hwpx), NEIS 세특 초안을 만들어 주는 교사용 평가 분석 도구입니다.",
+      "url": "https://wbmaker2.github.io/worksheet-gap-scan/",
+      "githubUrl": "https://github.com/WBmaker2/worksheet-gap-scan",
+      "tags": [
+        "형성평가",
+        "인공지능",
+        "도구",
+        "수업",
+        "업무",
+        "시각화",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d1e65a99-c645-433a-96d2-a43ff6d3fb3e.png",
+      "subject": "수학·과학·국어·사회·전교과",
+      "grade": "초·중·고등학교 전 학년",
+      "memo": "형성평가·수행평가 직후 활동지 사진·PDF·실물화상기 스캔본을 브라우저 로컬에서 이름칸 비식별화 후 일괄 분석해 다음 차시 도입 5분 재지도(교실 TV 모드), 유형별·심화·오개념 탐정 .hwpx 활동지, NEIS 1500B 학기말 종합 세특 초안 작성까지 연계합니다.",
+      "subjects": [
+        "수학",
+        "과학",
+        "국어",
+        "사회",
+        "전교과"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "평가 기준 설정",
+        "로컬 비식별화",
+        "손글씨·오개념 분석",
+        "맞춤 보충·심화 학습지 생성",
+        "사후 재평가·성장 추적"
+      ],
+      "createdAt": "2026-12-06T23:36:43.522Z",
+      "updatedAt": "2026-12-20T14:23:53.475Z"
+    },
+    {
+      "id": "d51f1d3e-fb51-422d-9878-431f2398beb6",
+      "title": "학교 업무 데스크",
+      "summary": "교사의 문서실·규정 레이더·마감 레이더를 한곳에 모은 학교 업무용 웹앱입니다. 로그인 없이 내 Gemini API key를 연결해 Gemini 3.5 Flash Lite로 AI 초안·규정 답변·공지 추출을 처리합니다.",
+      "url": "https://school-work-desk-app.web.app",
+      "githubUrl": "https://github.com/WBmaker2/school-work-desk",
+      "tags": [
+        "업무",
+        "도구",
+        "자료 탐색",
+        "인공지능",
+        "수업",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d51f1d3e-fb51-422d-9878-431f2398beb6.png",
+      "subject": "교무·행정·정보",
+      "grade": "초·중·고등학교 교사",
+      "memo": "로그인 없이 바로 사용하는 학교 업무용 웹앱입니다. 교사가 문서실에서 공문서 초안을 만들고 규정 레이더로 근거를 확인한 뒤 HWPX로 내보내며, 마감 레이더로 공지 마감을 관리합니다. 설정이나 제미나이 API key 입력 팝업에서 자기 Gemini API key를 연결하면 Gemini 3.5 Flash Lite로 초안·규정 답변·공지 추출·브리핑을 처리하고, 키가 없으면 로컬 규칙 엔진으로 동작합니다.",
+      "subjects": [
+        "교무",
+        "행정",
+        "정보"
+      ],
+      "gradeBands": [
+        "teacher",
+        "secondary"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "Gemini API key 연결(선택)",
+        "문서 종류 선택",
+        "메모 입력",
+        "AI 초안 확인",
+        "규정 근거 확인",
+        "서식 점검",
+        "HWPX 내보내기"
+      ],
+      "createdAt": "2026-12-06T08:51:19.347Z",
+      "updatedAt": "2026-12-20T14:23:51.411Z"
+    },
+    {
+      "id": "759c4470-1f02-45ba-ab49-29feaecf9a4a",
+      "title": "현장체험학습 코스·안전·예산 기안서 빌더",
+      "summary": "장소·학년·인원만 입력하면 Google Maps와 Google Search 근거로 학교 공문 기본계획서, 안전 매뉴얼, 실시간 예산·정산표, 다국어 가정통신문을 자동 생성하고 한컴 한글(.hwpx 10종)과 안전교육(.pptx)으로 바로 내려받는 교사 업무 지원 웹앱입니다.",
+      "url": "https://wbmaker2.github.io/school-trip-builder/",
+      "githubUrl": "https://github.com/WBmaker2/school-trip-builder",
+      "tags": [
+        "업무",
+        "담임",
+        "안전",
+        "지도",
+        "인공지능",
+        "도구",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/759c4470-1f02-45ba-ab49-29feaecf9a4a.png",
+      "subject": "창의적 체험활동·안전",
+      "grade": "초·중·고등학교 전 학년",
+      "memo": "교사가 Google AI Studio 무료 API 키(브라우저 로컬 전용)로 체험학습 기안 결재부터 사전답사 보고서·차량 안전점검표·출발 전 안전교육 PPT·학생 탐구 활동지·당일 오프라인 인원점검·사후 정산서까지 한 번에 준비할 때 활용합니다.",
+      "subjects": [
+        "창의적 체험활동",
+        "안전"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "조건 입력",
+        "안전·요금 조사",
+        "계획·예산 편집",
+        "공문·자료 출력",
+        "현장 인원점검"
+      ],
+      "createdAt": "2026-12-06T03:07:45.874Z",
+      "updatedAt": "2026-12-20T14:23:49.461Z"
+    },
+    {
+      "id": "6dee4f0b-c97e-4b8a-a0b6-f416c540c40b",
+      "title": "생각 MRI 연구소 · 오답 MRI",
+      "summary": "초등 3~6학년 학생이 오답과 풀이를 들려주면 AI가 질문으로 사고 과정을 스캔해 오류 원인·처방·유사문제 회복까지 안내하는 웹앱입니다. 교사는 Gemini API 키를 연결해 학급 오류 히트맵과 파일럿 분석을 봅니다.",
+      "url": "https://wrong-answer-mri-wbmaker2.web.app",
+      "githubUrl": "https://github.com/WBmaker2/wrong-answer-mri",
+      "tags": [
+        "과학",
+        "국어",
+        "수학",
+        "사회",
+        "형성평가",
+        "수업",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/6dee4f0b-c97e-4b8a-a0b6-f416c540c40b.png",
+      "subject": "수학·과학·국어·사회",
+      "grade": "초등 3~6학년",
+      "memo": "수업에서 학생이 오답과 풀이를 입력하면 3~4개 질문으로 사고 과정을 스캔해 7겹 MRI 리포트와 한 조각 처방을 확인합니다. 교사는 로그인 팝업에서 Gemini API 키를 연결·확인하고 학급 오류 히트맵을 봅니다.",
+      "subjects": [
+        "수학",
+        "과학",
+        "국어",
+        "사회"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "문제 풀이",
+        "사고 과정 설명",
+        "AI 질문",
+        "오류 원인 확인",
+        "유사문제 회복 확인"
+      ],
+      "createdAt": "2026-12-03T13:04:39.252Z",
+      "updatedAt": "2026-12-20T14:23:47.506Z"
+    },
+    {
+      "id": "d57fd02f-ba78-421c-8eb3-daad89bc4b01",
+      "title": "실험설계 스튜디오",
+      "summary": "초등 5~6학년 과학 수업에서 학생이 질문·가설·변인·절차·데이터·안전을 직접 설계하고, 교사가 연결한 Gemini API 키로 동작하는 AI 멘토와 결정론적 시뮬레이션으로 분석·보고서까지 완성하는 웹앱입니다. 실제 실험은 교사가 검토·승인한 뒤에만 측정값을 입력합니다.",
+      "url": "https://experiment-design-studio.web.app",
+      "githubUrl": "https://github.com/WBmaker2/experiment-design-studio",
+      "tags": [
+        "과학",
+        "실험",
+        "변인통제",
+        "시뮬레이션",
+        "데이터",
+        "인공지능",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
+      "subject": "과학",
+      "grade": "초등 5~6학년",
+      "memo": "40분 과학 수업에서 6단계 설계 노트를 채우고, 검토·시뮬레이션·분석·보고서까지 진행합니다. 교사는 Gemini API 키를 연결해 학급 AI 멘토를 켜고, 실제 실험을 승인한 뒤 학생이 측정값을 입력합니다. 설정에서 사용 학급 변경·연결 해제와 파일럿 지표·CSV 확인이 가능합니다.",
+      "subjects": [
+        "과학"
+      ],
+      "gradeBands": [
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "질문 만들기",
+        "가설 세우기",
+        "변인 통제",
+        "절차 설계",
+        "데이터 계획",
+        "시뮬레이션 실행",
+        "분석·보고서",
+        "교사 승인"
+      ],
+      "createdAt": "2026-12-01T22:40:31.502Z",
+      "updatedAt": "2026-12-20T14:23:45.574Z"
+    },
+    {
+      "id": "f933a3e5-1496-4b43-903d-ed24c5091058",
+      "title": "티칭 랩",
+      "summary": "학생이 AI 친구 하니에게 개념을 설명하면 하니가 쪽지시험 3문항으로 이해도를 확인하는 초등 3~6학년 수업 앱입니다. 교사는 자기 Gemini API 키를 입력해 시작하고, 학급 코드와 성취기준으로 수업을 준비합니다.",
+      "url": "https://teaching-lab-wbmaker2.web.app/",
+      "githubUrl": "https://github.com/WBmaker2/teaching-lab",
+      "tags": [
+        "인공지능",
+        "형성평가",
+        "퀴즈",
+        "수업",
+        "대화연습",
+        "API"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.jpg",
+      "subject": "국어·수학·사회·과학·영어",
+      "grade": "초등 3~6학년",
+      "memo": "40분 수업에서 5분 하니 소개·오개념 확인, 10분 교사 시범 설명, 15분 모둠별 설명과 하니 질문, 5분 쪽지시험, 5분 결과 확인으로 활용합니다. 교사는 로그인 팝업에서 제미나이 API 키를 입력·확인하고, 성취기준 시나리오와 학급 코드를 만듭니다.",
+      "subjects": [
+        "국어",
+        "수학",
+        "사회",
+        "과학",
+        "영어"
+      ],
+      "gradeBands": [
+        "3-4",
+        "5-6"
+      ],
+      "audience": "mixed",
+      "interactionType": "practice",
+      "learningProcess": [
+        "키 연결 확인",
+        "개념 설명",
+        "질문 응답",
+        "쪽지시험",
+        "결과 확인"
+      ],
+      "createdAt": "2026-11-30T12:28:40.472Z",
+      "updatedAt": "2026-12-20T14:23:07.602Z"
+    },
+    {
+      "id": "e603ef79-34d2-4c22-8fe5-60b0b4041d23",
+      "title": "줄 위의 광대 — 하늘 줄타기",
+      "summary": "학생이 한 자루 부채로 몸의 균형을 잡으며 축제의 줄을 끝까지 걷는 물리 밸런스 아케이드입니다. 기울이기·부채질·돌풍을 다루는 7개 무대(별 21개)와 연습 줄·나만의 바람길·주간 챌린지·한 줄 두 광대(협동) 모드를 갖췄습니다.",
+      "url": "https://wbmaker2.github.io/sky-tightrope/",
+      "githubUrl": "https://github.com/WBmaker2/sky-tightrope",
+      "tags": [
+        "게임",
+        "게임형",
+        "과학",
+        "체육",
+        "협동",
+        "시뮬레이션"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/e603ef79-34d2-4c22-8fe5-60b0b4041d23.png",
+      "subject": "과학·체육·교과융합",
+      "grade": "초등 고학년~중학생",
+      "memo": "체험 튜토리얼(4단계)과 연습 줄로 기울이기·부채질을 익힌 뒤 축제 공연 7개 무대(별 21개)에 도전합니다. 40분 수업안·평가 루브릭·모둠 미션 카드·오프라인 학급 리더보드(기록 CSV 집계)를 docs/TEACHING.md에 담았고, 주간 챌린지·한 줄 두 광대(협동)·이어달리기·광대의 도전으로 겨룰 수 있습니다. 서버·로그인 없이 브라우저에서 동작하며 오프라인(PWA)도 지원합니다.",
+      "subjects": [
+        "과학",
+        "체육",
+        "교과융합"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "관찰",
+        "조작",
+        "조건 비교",
+        "기록 해석",
+        "협동"
+      ],
+      "createdAt": "2026-12-20T14:08:32.509Z",
+      "updatedAt": "2026-12-20T14:08:32.509Z"
+    },
     {
       "id": "9262ccb9-92ef-4d67-bd58-c0e51c42807c",
       "title": "큐브 프런티어",
@@ -1131,121 +1859,6 @@
       ],
       "createdAt": "2026-12-20T12:21:24.642Z",
       "updatedAt": "2026-12-20T12:21:24.642Z"
-    },
-    {
-      "id": "807162b2-2c44-476a-9ab6-17ca94ec40cd",
-      "title": "3단계 맞춤형 학습지 변환기(EasyRead)",
-      "summary": "통합학급·기초학력·느린학습자를 위해 교과서 지문·PDF·사진·HWPX를 핵심 용어는 유지하며 3단계 활동지로 변환하는 교사용 도구입니다. 낙인 방지 HWPX 3종과 루브릭·IEP 팁을 제공합니다.",
-      "url": "https://wbmaker2.github.io/easy-read/",
-      "githubUrl": "https://github.com/WBmaker2/easy-read",
-      "tags": [
-        "도구",
-        "수업",
-        "국어",
-        "인공지능",
-        "PDF",
-        "시각화"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/807162b2-2c44-476a-9ab6-17ca94ec40cd.png",
-      "subject": "국어",
-      "grade": "초등 전학년~고등학교",
-      "memo": "수업 전 PDF·사진(최대 5장)·HWPX를 넣어 3단계 활동지를 만듭니다. 학생용 3종은 제목·이름표를 통일하고 미세 기호만 표시하며, 학교 양식 HWPX 패칭·1장 맞춤·다국어 어휘 카드 분리 출력과 브라우저 TTS 따라 읽기를 지원합니다.",
-      "subjects": [
-        "국어"
-      ],
-      "gradeBands": [
-        "secondary",
-        "all"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "진단",
-        "단문화",
-        "어휘 비계",
-        "비교 편집",
-        "출력"
-      ],
-      "createdAt": "2026-12-20T10:01:55.350Z",
-      "updatedAt": "2026-12-20T12:10:20.912Z"
-    },
-    {
-      "id": "a3c29113-af81-4d1f-a16b-81974aff0e7b",
-      "title": "교육 영상 스튜디오(Explainer Studio)",
-      "summary": "교사·학생이 수업 주제나 한글(.hwpx)·PPTX·교과서 노트를 입력하면 코드 기반(Canvas·Three.js) 개념 설명 영상과 A4 학습지(PDF·HWPX)를 제작·발표할 수 있는 AI 교육 영상 스튜디오입니다.",
-      "url": "https://wbmaker2.github.io/explainer-video/",
-      "githubUrl": "https://github.com/WBmaker2/explainer-video",
-      "tags": [
-        "인공지능",
-        "시각화",
-        "수업",
-        "퀴즈",
-        "형성평가",
-        "전자칠판"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/a3c29113-af81-4d1f-a16b-81974aff0e7b.png",
-      "subject": "전교과·과학·수학·정보",
-      "grade": "초등 고학년~대학·성인",
-      "memo": "교실 발표 모드에서 실시간 판서(펜·형광펜·레이저)와 퀴즈 자동 일시정지로 학생과 토의하며 수업하고, A4 학습지(PDF·HWPX)·자습용 HTML·MP4 수업 패키지를 함께 배포할 수 있습니다.",
-      "subjects": [
-        "전교과",
-        "과학",
-        "수학",
-        "정보"
-      ],
-      "gradeBands": [
-        "all"
-      ],
-      "audience": "mixed",
-      "interactionType": "creation",
-      "learningProcess": [
-        "개념 탐색",
-        "시각화·구조화",
-        "오개념 비교",
-        "형성평가 퀴즈",
-        "학습지 정리"
-      ],
-      "createdAt": "2026-12-20T11:59:59.810Z",
-      "updatedAt": "2026-12-20T12:09:48.947Z"
-    },
-    {
-      "id": "bf88600d-aeb5-460c-944b-b01a58dc18e2",
-      "title": "학년말 진급 반 편성 균형 배정기 (ClassBalance)",
-      "summary": "Zero-PII 브라우저 로컬 익명화로 동명이인·쌍둥이·갈등 학생을 분리하고 성비·학력·생활지도·리더를 균등 배정해 나이스 CSV·통합 XLSX·결재용 HWPX 보고서로 출력하는 학년말 반 편성 시뮬레이터입니다.",
-      "url": "https://wbmaker2.github.io/class-balance/",
-      "githubUrl": "https://github.com/WBmaker2/class-balance",
-      "tags": [
-        "담임",
-        "업무",
-        "공정",
-        "배분",
-        "시뮬레이션",
-        "도구"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/bf88600d-aeb5-460c-944b-b01a58dc18e2.png",
-      "subject": "교무",
-      "grade": "교사용",
-      "memo": "매년 2월 학년말 반 편성 협의회에서 API 키 없이 오프라인 단독 모드로 활용할 수 있으며, Gemini AI 모드는 익명 ID(S001~S300)와 추상 가중치·정수 제약만 전송합니다. 반별 다중 엑셀 병합, 반 고정/배제·확정 반 잠금, Top-5 스왑 추천, 2D 교차 편중 진단, 담임 블라인드 공정 추첨, 가운데 마스킹 신학기 공고표 및 결재용 .hwpx·통합 .xlsx 출력을 지원합니다.",
-      "subjects": [
-        "교무"
-      ],
-      "gradeBands": [
-        "teacher"
-      ],
-      "audience": "teacher",
-      "interactionType": "management",
-      "learningProcess": [
-        "기초자료 취합·익명화",
-        "원칙·가중치 설정",
-        "다목적 최적화 비교",
-        "협의회 드래그 미세조정",
-        "담임 추첨·보고서 출력"
-      ],
-      "createdAt": "2026-12-20T09:59:51.885Z",
-      "updatedAt": "2026-12-20T09:59:51.885Z"
     },
     {
       "id": "c7764e4e-ef7f-4165-8af7-16eccf6a0d24",
@@ -1502,160 +2115,6 @@
       "updatedAt": "2026-12-18T11:04:08.980Z"
     },
     {
-      "id": "249b4ac3-a8c5-4cdb-b61e-54974ceb181b",
-      "title": "지필평가 출제 원안지 사전 검토관",
-      "summary": "중·고등학교 교과 출제교사와 교차 검토 교사가 지필평가·모의평가·형성평가 원안지(PDF·HWPX·이미지)의 복수정답, 정답 불일치, 배점·분류표 오류, 단서 누설, 채점기준표 결함을 인쇄 전에 점검하는 사전 검토 웹앱",
-      "url": "https://wbmaker2.github.io/exam-guard/",
-      "githubUrl": "https://github.com/WBmaker2/exam-guard",
-      "tags": [
-        "업무",
-        "도구",
-        "형성평가",
-        "인공지능",
-        "PDF",
-        "팩트체크"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/249b4ac3-a8c5-4cdb-b61e-54974ceb181b.png",
-      "subject": "전교과",
-      "grade": "중학교~고등학교",
-      "memo": "정기고사·모의평가·형성평가 출제 후 교차 검토 단계에서 원안지(PDF·HWPX)와 이원목적분류표를 올려 로컬 마스킹 후 복수정답·정답 불일치·배점 오류를 사전 점검하고, 한컴 한글 검토의견서(.hwpx)나 A4 공문 보고서로 출력해 활용합니다. API 키 없이도 3쪽 수학Ⅰ 모의 원안지 샘플 체험 모드로 전체 기능을 바로 살펴볼 수 있습니다.",
-      "subjects": [
-        "전교과"
-      ],
-      "gradeBands": [
-        "secondary"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "원안지 업로드·마스킹",
-        "구조·배점 자동 검산",
-        "문항 독립 풀이·검토",
-        "분류표·채점기준 감사",
-        "검토의견서 출력"
-      ],
-      "createdAt": "2026-12-12T23:44:28.766Z",
-      "updatedAt": "2026-12-17T13:04:09.108Z"
-    },
-    {
-      "id": "62220e78-1a43-4599-84fa-bbbae3933397",
-      "title": "NEIS 생기부 마감 감사관",
-      "summary": "초·중·고 교사가 작성한 NEIS 학교생활기록부 초안을 브라우저 로컬(Zero-PII)에서 바이트·기재 금지어·어미·오타·문장 중복까지 즉시 감사하고, 선택적 Gemini 문맥 교정 후 NEIS XLSX/CSV 및 자체점검 결과서(.hwpx)로 내보내는 교사 업무 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/neis-audit/",
-      "githubUrl": "https://github.com/WBmaker2/neis-audit",
-      "tags": [
-        "업무",
-        "담임",
-        "도구",
-        "인공지능",
-        "데이터 품질",
-        "팩트체크"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/62220e78-1a43-4599-84fa-bbbae3933397.png",
-      "subject": "전 교과·창체·행발",
-      "grade": "초·중·고등학교",
-      "memo": "학기말 생기부 마감 전 25~150명분 세특·창체·행발 초안의 NEIS 바이트 초과, 교육부 기재요령 위반(초·중·고 영역별 규칙·초등 유연 어미 포함), 학생 간 문장 중복·영역 간 이중 기재를 오프라인(Zero-PII) 및 선택적 BYOK Gemini로 일괄 점검·교정합니다. 학급 통계·상투어 레이더, 익명 워크스페이스·명부 재결합, NEIS XLSX/CSV 및 교내 증빙용 자체점검 결과서(.hwpx) 출력을 지원합니다.",
-      "subjects": [
-        "전 교과",
-        "창체",
-        "행발"
-      ],
-      "gradeBands": [
-        "secondary"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "초안 일괄 불러오기",
-        "로컬 1차 감사",
-        "중복·금지어·어미 교정",
-        "교차점검",
-        "NEIS 업로드용 내보내기"
-      ],
-      "createdAt": "2026-12-16T13:37:34.795Z",
-      "updatedAt": "2026-12-17T13:03:45.965Z"
-    },
-    {
-      "id": "6526249c-c4e8-4539-946d-0d1dbcd2c2f2",
-      "title": "교육과정 평가·개선안 도출기",
-      "summary": "연구부장·교육과정 기획위원 등 교사가 학생·학부모·교직원 3주체 설문(.csv/.xlsx)과 부서 반성자료(.hwpx/.pdf)를 클라이언트 비식별(Zero-PII) 후 통합 분석하여 차년도 교육계획 개선 과제 보고서(.hwpx)와 교직원 대토론회 발제지를 도출하는 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/eval-bridge/",
-      "githubUrl": "https://github.com/WBmaker2/eval-bridge",
-      "tags": [
-        "업무",
-        "데이터",
-        "시각화",
-        "인공지능",
-        "도구",
-        "회의"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/6526249c-c4e8-4539-946d-0d1dbcd2c2f2.png",
-      "subject": "교무·행정",
-      "grade": "전 학년(초·중·고·특수)",
-      "memo": "11~12월 연말 학교교육과정 평가 및 교직원 교육과정 대토론회 준비에 활용. Google AI Studio 무료 API 키(BYOK) 또는 로컬 데모 모드로 실행하며, 차트 이미지 포함 모던 보고서·공문서 표준형(결재란·쪽번호) .hwpx와 부서별 과제 ZIP, 프로젝트 JSON 백업을 지원함.",
-      "subjects": [
-        "교무",
-        "행정"
-      ],
-      "gradeBands": [
-        "all"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "데이터 업로드·비식별",
-        "3주체 정량·인식괴리 분석",
-        "주관식 여론 군집화",
-        "삼각검증·SWOT",
-        "차년도 개선안·HWPX 출력"
-      ],
-      "createdAt": "2026-12-17T12:49:49.739Z",
-      "updatedAt": "2026-12-17T13:03:24.457Z"
-    },
-    {
-      "id": "e77b3655-4b21-44fc-a46a-7ff624c42bcd",
-      "title": "법정의무교육·안전교육 51차시 집계기",
-      "summary": "교직원 법정의무교육 이수증을 로컬 마스킹(Zero-PII) 후 Gemini로 일괄 OCR·집계하고, 학생 안전교육 7대 표준안(51차시) 부족 시수 검출과 .hwpx·Excel 보고서를 생성하는 학교 행정 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/duty-clock/",
-      "githubUrl": "https://github.com/WBmaker2/duty-clock",
-      "tags": [
-        "안전",
-        "업무",
-        "도구",
-        "인공지능",
-        "데이터",
-        "시각화"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/e77b3655-4b21-44fc-a46a-7ff624c42bcd.jpg",
-      "subject": "교무·행정·안전",
-      "grade": "초·중·고등학교 교사",
-      "memo": "학기말·연말 교직원 법정의무교육 취합과 학생 안전교육 51차시 점검에 활용합니다. 명부 선등록·집합연수 일괄 등록, 멀티페이지 PDF 분할·디지털 PDF 0원 로컬 추출, 드래그 마스킹, 학기 진도별 51차시 히트맵과 통합 .hwpx·수식 포함 Excel 출력을 지원합니다.",
-      "subjects": [
-        "교무",
-        "행정",
-        "안전"
-      ],
-      "gradeBands": [
-        "teacher",
-        "secondary"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "명부·이수증 업로드",
-        "로컬 마스킹",
-        "배치 OCR·검산",
-        "미이수·51차시 점검",
-        "공문 .hwpx·Excel 출력"
-      ],
-      "createdAt": "2026-12-17T12:55:14.059Z",
-      "updatedAt": "2026-12-17T13:02:58.278Z"
-    },
-    {
       "id": "e28e7c29-5188-449d-904c-90f9d5ee8fae",
       "title": "분수 마법 카드 배틀: 균형의 탑",
       "summary": "초등 5~6학년이 분모가 다른 분수의 통분과 대분수를 익히며, 적의 공격 분수와 같은 방패를 카드로 만들어 완벽 방어를 노리는 덱빌딩 로그라이크입니다. 3개 층을 5~8분 한 판으로 플레이하고 힌트·분수 도감·난이도·오늘의 탑·학습 기록 내보내기를 갖췄습니다.",
@@ -1910,121 +2369,6 @@
       ],
       "createdAt": "2026-12-14T10:46:30.716Z",
       "updatedAt": "2026-12-14T10:46:30.716Z"
-    },
-    {
-      "id": "056e1ee1-a5cc-4e62-a619-593e5cf2d14a",
-      "title": "도서 선정·독후활동 스튜디오 (BookBridge)",
-      "summary": "사서·담임교사가 희망 도서(CSV·Excel·DLS)의 중복·유해성·KDC 분류·예산을 검토하고 심의서·에듀파인·가정통신문(.hwpx/.xlsx), 다국어 독후활동지, 온책읽기 차시안과 학생 QR 퀴즈·빙고까지 제작하는 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/book-bridge/",
-      "githubUrl": "https://github.com/WBmaker2/book-bridge",
-      "tags": [
-        "국어",
-        "업무",
-        "도구",
-        "수업",
-        "인공지능",
-        "담임"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/056e1ee1-a5cc-4e62-a619-593e5cf2d14a.png",
-      "subject": "국어·교과융합",
-      "grade": "초등~고등학교·교사용",
-      "memo": "신간 도서 선정위원회 전 희망 도서 CSV·Excel·DLS 파일을 올려 중복·KDC 분류·10% 할인 예산을 집계하고 심의서(.hwpx)·에듀파인 산출기초서(.xlsx)·가정통신문(.hwpx)을 일괄 산출합니다. 선정 도서는 교과 연계 추천, QR 도서관 게시판 카드 인쇄, 다문화 이중언어 독후활동지, 온책읽기 차시안 및 태블릿용 QR 독서 퀴즈·빙고 수업에 바로 활용할 수 있습니다.",
-      "subjects": [
-        "국어",
-        "교과융합"
-      ],
-      "gradeBands": [
-        "teacher",
-        "secondary"
-      ],
-      "audience": "mixed",
-      "interactionType": "utility",
-      "learningProcess": [
-        "희망도서 업로드·중복 제거",
-        "AI 검토·예산 집계",
-        "교과 큐레이션·카드 인쇄",
-        "HWPX 활동지 제작",
-        "학생 QR 퀴즈·빙고"
-      ],
-      "createdAt": "2026-12-12T23:45:33.439Z",
-      "updatedAt": "2026-12-12T23:45:33.439Z"
-    },
-    {
-      "id": "70d935ea-7dd6-474f-8553-5256870e3e0c",
-      "title": "학급 자리배치·역할 공정 배정기 (SeatCraft)",
-      "summary": "담임교사가 학생 실명을 외부에 전송하지 않고(Zero-PII) 시력·분리·구역·전월 짝꿍 중복 금지 등 생활지도 제약조건을 위반 0건으로 만족하는 학급 자리배치·모둠·1인 1역할을 공정하게 배정하고 한글(.hwpx)·PNG로 출력하는 학급경영 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/seat-craft/",
-      "githubUrl": "https://github.com/WBmaker2/seat-craft",
-      "tags": [
-        "자리",
-        "담임",
-        "공정",
-        "배분",
-        "업무",
-        "도구"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/70d935ea-7dd6-474f-8553-5256870e3e0c.png",
-      "subject": "교무·창의적 체험활동",
-      "grade": "교사용",
-      "memo": "매월 자리 바꾸기, 협동학습 모둠 편성, 1인 1역할 배정 시 활용합니다. 로컬 브라우저에만 실명을 저장해 개인정보를 보호하며, 스마트 안전 교환·최소 이동 재조정·교실 TV 공개 및 발표자 추첨·2페이지 합본 한글(.hwpx)·AES-256 암호화 백업을 지원합니다.",
-      "subjects": [
-        "교무",
-        "창의적 체험활동"
-      ],
-      "gradeBands": [
-        "teacher"
-      ],
-      "audience": "teacher",
-      "interactionType": "management",
-      "learningProcess": [
-        "조건 설정",
-        "제약 검산",
-        "후보안 비교",
-        "수동 미세조정",
-        "교실 공개·출력"
-      ],
-      "createdAt": "2026-12-12T23:44:30.308Z",
-      "updatedAt": "2026-12-12T23:44:30.308Z"
-    },
-    {
-      "id": "5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c",
-      "title": "인수인계 매뉴얼 압축기 (HandoverKit)",
-      "summary": "전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)의 개인정보를 자동 비식별화하고, 3월~익년 2월 월별 타임라인·에듀파인 예산 맵·주의사항이 담긴 연간 인수인계 매뉴얼(.hwpx)과 마감 캘린더(.ics)로 압축하는 교사용 업무 인수인계 코파일럿입니다.",
-      "url": "https://wbmaker2.github.io/handover-kit/",
-      "githubUrl": "https://github.com/WBmaker2/handover-kit",
-      "tags": [
-        "업무",
-        "도구",
-        "인공지능",
-        "자료 탐색",
-        "공유",
-        "PDF"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/5d47fb0b-fcfc-43cf-afe0-e23f8e057c6c.png",
-      "subject": "교무·행정",
-      "grade": "교사용",
-      "memo": "2~3월 인사이동·부서 변경 시 전임자 업무 폴더(HWP·HWPX·PDF·XLSX·DOCX)를 3월~익년 2월 연간 매뉴얼(.hwpx)과 마감 캘린더(.ics), 암호화 공유 패키지(.handover.enc)로 압축합니다. 학기 중에는 이달의 D-21 임박 업무 브리핑, 근거 파일 원문 대조, 업무별 올해 기안·품의 초안(.hwpx) 생성, 전임자 파일 기반 Q&A 및 차년도 자동 갱신까지 이어서 활용할 수 있습니다. API 키 없이도 2025 과학교육부 샘플 매뉴얼로 즉시 체험 가능합니다.",
-      "subjects": [
-        "교무",
-        "행정"
-      ],
-      "gradeBands": [
-        "teacher"
-      ],
-      "audience": "teacher",
-      "interactionType": "management",
-      "learningProcess": [
-        "폴더 업로드·비식별화",
-        "연간 타임라인·예산 압축",
-        "인라인 편집·근거 대조",
-        "기안 초안 작성",
-        "인수인계 공유·갱신"
-      ],
-      "createdAt": "2026-12-12T23:42:33.982Z",
-      "updatedAt": "2026-12-12T23:42:33.982Z"
     },
     {
       "id": "dd9c3b08-11ad-4844-a6e1-20d10ea846f2",
@@ -2361,289 +2705,6 @@
       ],
       "createdAt": "2026-12-08T05:17:03.137Z",
       "updatedAt": "2026-12-08T05:17:03.137Z"
-    },
-    {
-      "id": "d1e65a99-c645-433a-96d2-a43ff6d3fb3e",
-      "title": "오개념 스캔 스튜디오",
-      "summary": "교사가 서술형 활동지를 올리면 브라우저 로컬에서 이름칸을 자동 비식별화한 뒤 손글씨·수식을 판독해 학급 오개념 유형 TOP 3와 맞춤·심화·오개념 탐정 보충학습지(.hwpx), NEIS 세특 초안을 만들어 주는 교사용 평가 분석 도구입니다.",
-      "url": "https://wbmaker2.github.io/worksheet-gap-scan/",
-      "githubUrl": "https://github.com/WBmaker2/worksheet-gap-scan",
-      "tags": [
-        "형성평가",
-        "인공지능",
-        "도구",
-        "수업",
-        "업무",
-        "시각화"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/d1e65a99-c645-433a-96d2-a43ff6d3fb3e.png",
-      "subject": "수학·과학·국어·사회·전교과",
-      "grade": "초·중·고등학교 전 학년",
-      "memo": "형성평가·수행평가 직후 활동지 사진·PDF·실물화상기 스캔본을 브라우저 로컬에서 이름칸 비식별화 후 일괄 분석해 다음 차시 도입 5분 재지도(교실 TV 모드), 유형별·심화·오개념 탐정 .hwpx 활동지, NEIS 1500B 학기말 종합 세특 초안 작성까지 연계합니다.",
-      "subjects": [
-        "수학",
-        "과학",
-        "국어",
-        "사회",
-        "전교과"
-      ],
-      "gradeBands": [
-        "secondary",
-        "all"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "평가 기준 설정",
-        "로컬 비식별화",
-        "손글씨·오개념 분석",
-        "맞춤 보충·심화 학습지 생성",
-        "사후 재평가·성장 추적"
-      ],
-      "createdAt": "2026-12-06T23:36:43.522Z",
-      "updatedAt": "2026-12-06T23:36:43.522Z"
-    },
-    {
-      "id": "d51f1d3e-fb51-422d-9878-431f2398beb6",
-      "title": "학교 업무 데스크",
-      "summary": "교사의 문서실·규정 레이더·마감 레이더를 한곳에 모아 공문서 초안, 규정 근거 확인, 공지 마감 관리를 돕는 학교 업무용 웹앱입니다.",
-      "url": "https://school-work-desk-app.web.app",
-      "githubUrl": "https://github.com/WBmaker2/school-work-desk",
-      "tags": [
-        "업무",
-        "도구",
-        "자료 탐색",
-        "인공지능",
-        "수업"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/d51f1d3e-fb51-422d-9878-431f2398beb6.png",
-      "subject": "교무·행정·정보",
-      "grade": "초·중·고등학교 교사",
-      "memo": "교사가 공문서 초안을 만들고 규정 근거를 확인한 뒤 HWPX로 내보내는 업무 흐름을 한 화면에서 다룹니다. 규정 레이더와 마감 레이더로 근거 확인과 공지 마감 관리까지 이어집니다.",
-      "subjects": [
-        "교무",
-        "행정",
-        "정보"
-      ],
-      "gradeBands": [
-        "teacher",
-        "secondary"
-      ],
-      "audience": "teacher",
-      "interactionType": "management",
-      "learningProcess": [
-        "문서 종류 선택",
-        "메모 입력",
-        "AI 초안 확인",
-        "규정 근거 확인",
-        "서식 점검",
-        "HWPX 내보내기"
-      ],
-      "createdAt": "2026-12-06T08:51:19.347Z",
-      "updatedAt": "2026-12-06T08:51:19.347Z"
-    },
-    {
-      "id": "759c4470-1f02-45ba-ab49-29feaecf9a4a",
-      "title": "현장체험학습 코스·안전·예산 기안서 빌더",
-      "summary": "장소·학년·인원만 입력하면 Google Maps와 Google Search 근거로 학교 공문 기본계획서, 안전 매뉴얼, 실시간 예산·정산표, 다국어 가정통신문을 자동 생성하고 한컴 한글(.hwpx 10종)과 안전교육(.pptx)으로 바로 내려받는 교사 업무 지원 웹앱입니다.",
-      "url": "https://wbmaker2.github.io/school-trip-builder/",
-      "githubUrl": "https://github.com/WBmaker2/school-trip-builder",
-      "tags": [
-        "업무",
-        "담임",
-        "안전",
-        "지도",
-        "인공지능",
-        "도구"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/759c4470-1f02-45ba-ab49-29feaecf9a4a.png",
-      "subject": "창의적 체험활동·안전",
-      "grade": "초·중·고등학교 전 학년",
-      "memo": "교사가 Google AI Studio 무료 API 키(브라우저 로컬 전용)로 체험학습 기안 결재부터 사전답사 보고서·차량 안전점검표·출발 전 안전교육 PPT·학생 탐구 활동지·당일 오프라인 인원점검·사후 정산서까지 한 번에 준비할 때 활용합니다.",
-      "subjects": [
-        "창의적 체험활동",
-        "안전"
-      ],
-      "gradeBands": [
-        "secondary",
-        "all"
-      ],
-      "audience": "teacher",
-      "interactionType": "utility",
-      "learningProcess": [
-        "조건 입력",
-        "안전·요금 조사",
-        "계획·예산 편집",
-        "공문·자료 출력",
-        "현장 인원점검"
-      ],
-      "createdAt": "2026-12-06T03:07:45.874Z",
-      "updatedAt": "2026-12-06T03:07:45.874Z"
-    },
-    {
-      "id": "6dee4f0b-c97e-4b8a-a0b6-f416c540c40b",
-      "title": "생각 MRI 연구소 · 오답 MRI",
-      "summary": "초등 3~6학년 학생이 오답과 풀이를 들려주면 AI가 짧은 질문으로 사고 과정을 스캔하고, 오류 원인·한 조각 처방·유사문제 회복까지 안내하는 오답 진단 웹앱입니다. 교사는 학급 오류 히트맵과 과목별 파일럿 분석으로 다음 수업에서 다시 짚을 지점을 확인합니다.",
-      "url": "https://wrong-answer-mri-wbmaker2.web.app",
-      "githubUrl": "https://github.com/WBmaker2/wrong-answer-mri",
-      "tags": [
-        "과학",
-        "국어",
-        "수학",
-        "사회",
-        "형성평가",
-        "수업"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/6dee4f0b-c97e-4b8a-a0b6-f416c540c40b.png",
-      "subject": "수학·과학·국어·사회",
-      "grade": "초등 3~6학년",
-      "memo": "수업에서 학생이 오답과 풀이를 입력하면 3~4개의 질문으로 사고 과정을 스캔하고, 7겹 MRI 리포트와 한 조각 처방을 확인합니다. 교사는 학급 오류 히트맵과 과목별 AI 일치율·지연·토큰을 보고 다음 수업을 준비합니다.",
-      "subjects": [
-        "수학",
-        "과학",
-        "국어",
-        "사회"
-      ],
-      "gradeBands": [
-        "3-4",
-        "5-6"
-      ],
-      "audience": "mixed",
-      "interactionType": "practice",
-      "learningProcess": [
-        "문제 풀이",
-        "사고 과정 설명",
-        "AI 질문",
-        "오류 원인 확인",
-        "유사문제 회복 확인"
-      ],
-      "createdAt": "2026-12-03T13:04:39.252Z",
-      "updatedAt": "2026-12-03T13:04:39.252Z"
-    },
-    {
-      "id": "d57fd02f-ba78-421c-8eb3-daad89bc4b01",
-      "title": "실험설계 스튜디오",
-      "summary": "초등 5~6학년 과학 수업에서 학생이 질문·가설·변인·절차·데이터·안전을 직접 설계하고, AI 멘토의 질문과 결정론적 시뮬레이션으로 분석·보고서까지 완성하는 웹앱입니다. 실제 실험은 교사가 검토·승인한 뒤에만 측정값을 입력합니다.",
-      "url": "https://experiment-design-studio.web.app",
-      "githubUrl": "https://github.com/WBmaker2/experiment-design-studio",
-      "tags": [
-        "과학",
-        "실험",
-        "변인통제",
-        "시뮬레이션",
-        "데이터",
-        "인공지능"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/d57fd02f-ba78-421c-8eb3-daad89bc4b01.png",
-      "subject": "과학",
-      "grade": "초등 5~6학년",
-      "memo": "40분 과학 수업에서 6단계 설계 노트를 채우고, 검토·시뮬레이션·분석·보고서까지 진행합니다. 실제 실험은 교사가 승인한 뒤 측정값을 입력하고, 교사는 파일럿 지표와 CSV로 학급 현황을 확인합니다.",
-      "subjects": [
-        "과학"
-      ],
-      "gradeBands": [
-        "5-6"
-      ],
-      "audience": "mixed",
-      "interactionType": "simulation",
-      "learningProcess": [
-        "질문 만들기",
-        "가설 세우기",
-        "변인 통제",
-        "절차 설계",
-        "데이터 계획",
-        "시뮬레이션 실행",
-        "분석·보고서",
-        "교사 승인"
-      ],
-      "createdAt": "2026-12-01T22:40:31.502Z",
-      "updatedAt": "2026-12-01T22:40:31.502Z"
-    },
-    {
-      "id": "8c4e2507-1b33-4a43-9dc0-c10bcdff6703",
-      "title": "팩트체크 수사대",
-      "summary": "초등 4~6학년 학생이 가상의 신문 기사와 자료를 읽고, 기사에 심어진 오류를 찾아 자료의 문장을 그대로 인용해 판정하는 미디어 리터러시 웹앱입니다.",
-      "url": "https://teaching-lab-factcheck.web.app/",
-      "githubUrl": "https://github.com/WBmaker2/fact-check-detective",
-      "tags": [
-        "국어",
-        "게임형",
-        "미디어리터러시",
-        "팩트체크",
-        "토론"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/8c4e2507-1b33-4a43-9dc0-c10bcdff6703.png",
-      "subject": "국어·정보",
-      "grade": "초등 4~6학년",
-      "memo": "초등 4~6학년 40분 수업에서 가상 사건 1개를 풀고, 교사가 사건을 검토·공개한 뒤 학생 결과와 오류 유형 약점을 확인하는 흐름으로 활용합니다.",
-      "subjects": [
-        "국어",
-        "정보"
-      ],
-      "gradeBands": [
-        "3-4",
-        "5-6"
-      ],
-      "audience": "mixed",
-      "interactionType": "practice",
-      "learningProcess": [
-        "기사 읽기",
-        "의심 문장 표시",
-        "자료 대조",
-        "근거 인용",
-        "판정",
-        "보고서 확인"
-      ],
-      "createdAt": "2026-11-30T22:36:38.711Z",
-      "updatedAt": "2026-11-30T22:36:38.711Z"
-    },
-    {
-      "id": "f933a3e5-1496-4b43-903d-ed24c5091058",
-      "title": "티칭 랩",
-      "summary": "학생이 AI 친구 하니에게 개념을 설명하면 하니가 쪽지시험 3문항으로 이해도를 확인하는 초등 3~6학년 수업 앱입니다. 교사는 학급 코드와 2022 개정 성취기준으로 수업을 준비하고, 라이브 보드와 세션 리포트로 학생의 이해도를 살핍니다.",
-      "url": "https://teaching-lab-wbmaker2.web.app/",
-      "githubUrl": "https://github.com/WBmaker2/teaching-lab",
-      "tags": [
-        "인공지능",
-        "형성평가",
-        "퀴즈",
-        "수업",
-        "대화연습"
-      ],
-      "thumbnailMode": "upload",
-      "thumbnailUrl": "/app-thumbnails/f933a3e5-1496-4b43-903d-ed24c5091058.png",
-      "subject": "국어·수학·사회·과학·영어",
-      "grade": "초등 3~6학년",
-      "memo": "40분 수업에서 5분 하니 소개·오개념 확인, 10분 교사 시범 설명, 15분 모둠별 설명과 하니 질문, 5분 쪽지시험, 5분 결과 확인으로 활용합니다. 교사는 2022 개정 성취기준으로 시나리오를 만들고 학급 코드를 발급하며, 라이브 보드·세션 리포트·증거 팩으로 학생 이해도 변화를 확인합니다.",
-      "subjects": [
-        "국어",
-        "수학",
-        "사회",
-        "과학",
-        "영어"
-      ],
-      "gradeBands": [
-        "3-4",
-        "5-6"
-      ],
-      "audience": "mixed",
-      "interactionType": "practice",
-      "learningProcess": [
-        "오개념 확인",
-        "개념 설명",
-        "질문 응답",
-        "쪽지시험",
-        "결과 확인",
-        "재도전"
-      ],
-      "createdAt": "2026-11-30T12:28:40.472Z",
-      "updatedAt": "2026-11-30T12:28:40.472Z"
     },
     {
       "id": "53bf6e90-72c2-4838-9fbb-8c98288b09cc",
@@ -8883,5 +8944,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 335
+  "catalogRevision": 365
 }
