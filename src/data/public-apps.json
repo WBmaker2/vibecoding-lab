@@ -546,6 +546,11 @@
       "sha256": "99bdfb163e20f9d82084a032cf0ffc6f1829647bc3aedb1f7078646550f23d6c"
     },
     {
+      "path": "/app-thumbnails/807162b2-2c44-476a-9ab6-17ca94ec40cd.png",
+      "size": 266017,
+      "sha256": "449aec179874aa4fe29da7c6812adfe7c1cb512b625711416b6d110dfd91f7c2"
+    },
+    {
       "path": "/app-thumbnails/81b7d109-9d04-4497-b182-d148d40282f4.webp",
       "size": 53792,
       "sha256": "73496090f67839309062bad97e3900f78ddbb56acf587c331c9ec1d5569ae7e6"
@@ -636,6 +641,11 @@
       "sha256": "53772ed470d9ac8982a688d60f0cf3f8f73c23d985a26ecf300e473e17874a38"
     },
     {
+      "path": "/app-thumbnails/9262ccb9-92ef-4d67-bd58-c0e51c42807c.png",
+      "size": 320370,
+      "sha256": "bce92d16d35742cc77489b146cc4f41d380416da3632ba8dd58e767cca8941e5"
+    },
+    {
       "path": "/app-thumbnails/96932b6e-d720-4fdb-80ff-1db37f5b0e6f.png",
       "size": 110588,
       "sha256": "79ff4af4dbf73d4dbc284f7974f50f22de9582a73ab8243141bb3dac759fc182"
@@ -704,6 +714,11 @@
       "path": "/app-thumbnails/a37d3171-2110-44c0-ab86-eebcf6ba1198.png",
       "size": 220346,
       "sha256": "c05da426dee02e5f924352922544001a47b70a831103f189601bad942fa670ec"
+    },
+    {
+      "path": "/app-thumbnails/a3c29113-af81-4d1f-a16b-81974aff0e7b.png",
+      "size": 764759,
+      "sha256": "573a95fd05d0495650ddeb08720a10d93ec6e94ea2a8444236f674cb72195dd0"
     },
     {
       "path": "/app-thumbnails/a453fce0-6a74-4cb2-99aa-0a7d847114da.png",
@@ -804,6 +819,11 @@
       "path": "/app-thumbnails/bebd1fd7-5b54-4923-a476-fae00288d4e2.png",
       "size": 393199,
       "sha256": "b549d43deec400c9833494ed5213aa9fb20f3cfd856fa1c3b3551ad751d64dc5"
+    },
+    {
+      "path": "/app-thumbnails/bf88600d-aeb5-460c-944b-b01a58dc18e2.png",
+      "size": 170705,
+      "sha256": "221809828e411118308f4f4662ffe006f18144403936b4be72ec7e6425f7595d"
     },
     {
       "path": "/app-thumbnails/c0fe301b-95d9-4cf0-92f0-c3e528ba921d.png",
@@ -1077,9 +1097,156 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-19T01:45:57.190Z",
-  "appCount": 215,
+  "generatedAt": "2026-12-20T12:24:40.577Z",
+  "appCount": 219,
   "apps": [
+    {
+      "id": "9262ccb9-92ef-4d67-bd58-c0e51c42807c",
+      "title": "큐브 프런티어",
+      "summary": "학생이 블록으로 짓고, 캐고, 함께 살아남는 브라우저용 복셀 샌드박스 게임입니다. 설치 없이 혼자 하거나 친구와 같은 월드에서 함께 플레이할 수 있습니다.",
+      "url": "https://wbmaker2.github.io/cube-frontier/",
+      "githubUrl": "https://github.com/WBmaker2/cube-frontier",
+      "tags": [
+        "게임",
+        "창의활동",
+        "협동",
+        "실시간",
+        "메타버스"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/9262ccb9-92ef-4d67-bd58-c0e51c42807c.png",
+      "subject": null,
+      "grade": null,
+      "memo": "설치 없이 브라우저(크롬북 기준)에서 URL로 바로 접속해 '혼자 하기' 또는 '친구와 함께 하기'로 플레이합니다. 새 월드를 만들 때 생존(재료를 모아 만들기) 또는 창작(블록 무한·비행) 방식과 땅 모양을 고를 수 있습니다.",
+      "subjects": [],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "creation",
+      "learningProcess": [
+        "월드 만들기",
+        "탐험",
+        "재료 모으기",
+        "제작·건축",
+        "친구와 협동"
+      ],
+      "createdAt": "2026-12-20T12:21:24.642Z",
+      "updatedAt": "2026-12-20T12:21:24.642Z"
+    },
+    {
+      "id": "807162b2-2c44-476a-9ab6-17ca94ec40cd",
+      "title": "3단계 맞춤형 학습지 변환기(EasyRead)",
+      "summary": "통합학급·기초학력·느린학습자를 위해 교과서 지문·PDF·사진·HWPX를 핵심 용어는 유지하며 3단계 활동지로 변환하는 교사용 도구입니다. 낙인 방지 HWPX 3종과 루브릭·IEP 팁을 제공합니다.",
+      "url": "https://wbmaker2.github.io/easy-read/",
+      "githubUrl": "https://github.com/WBmaker2/easy-read",
+      "tags": [
+        "도구",
+        "수업",
+        "국어",
+        "인공지능",
+        "PDF",
+        "시각화"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/807162b2-2c44-476a-9ab6-17ca94ec40cd.png",
+      "subject": "국어",
+      "grade": "초등 전학년~고등학교",
+      "memo": "수업 전 PDF·사진(최대 5장)·HWPX를 넣어 3단계 활동지를 만듭니다. 학생용 3종은 제목·이름표를 통일하고 미세 기호만 표시하며, 학교 양식 HWPX 패칭·1장 맞춤·다국어 어휘 카드 분리 출력과 브라우저 TTS 따라 읽기를 지원합니다.",
+      "subjects": [
+        "국어"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "teacher",
+      "interactionType": "utility",
+      "learningProcess": [
+        "진단",
+        "단문화",
+        "어휘 비계",
+        "비교 편집",
+        "출력"
+      ],
+      "createdAt": "2026-12-20T10:01:55.350Z",
+      "updatedAt": "2026-12-20T12:10:20.912Z"
+    },
+    {
+      "id": "a3c29113-af81-4d1f-a16b-81974aff0e7b",
+      "title": "교육 영상 스튜디오(Explainer Studio)",
+      "summary": "교사·학생이 수업 주제나 한글(.hwpx)·PPTX·교과서 노트를 입력하면 코드 기반(Canvas·Three.js) 개념 설명 영상과 A4 학습지(PDF·HWPX)를 제작·발표할 수 있는 AI 교육 영상 스튜디오입니다.",
+      "url": "https://wbmaker2.github.io/explainer-video/",
+      "githubUrl": "https://github.com/WBmaker2/explainer-video",
+      "tags": [
+        "인공지능",
+        "시각화",
+        "수업",
+        "퀴즈",
+        "형성평가",
+        "전자칠판"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/a3c29113-af81-4d1f-a16b-81974aff0e7b.png",
+      "subject": "전교과·과학·수학·정보",
+      "grade": "초등 고학년~대학·성인",
+      "memo": "교실 발표 모드에서 실시간 판서(펜·형광펜·레이저)와 퀴즈 자동 일시정지로 학생과 토의하며 수업하고, A4 학습지(PDF·HWPX)·자습용 HTML·MP4 수업 패키지를 함께 배포할 수 있습니다.",
+      "subjects": [
+        "전교과",
+        "과학",
+        "수학",
+        "정보"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "mixed",
+      "interactionType": "creation",
+      "learningProcess": [
+        "개념 탐색",
+        "시각화·구조화",
+        "오개념 비교",
+        "형성평가 퀴즈",
+        "학습지 정리"
+      ],
+      "createdAt": "2026-12-20T11:59:59.810Z",
+      "updatedAt": "2026-12-20T12:09:48.947Z"
+    },
+    {
+      "id": "bf88600d-aeb5-460c-944b-b01a58dc18e2",
+      "title": "학년말 진급 반 편성 균형 배정기 (ClassBalance)",
+      "summary": "Zero-PII 브라우저 로컬 익명화로 동명이인·쌍둥이·갈등 학생을 분리하고 성비·학력·생활지도·리더를 균등 배정해 나이스 CSV·통합 XLSX·결재용 HWPX 보고서로 출력하는 학년말 반 편성 시뮬레이터입니다.",
+      "url": "https://wbmaker2.github.io/class-balance/",
+      "githubUrl": "https://github.com/WBmaker2/class-balance",
+      "tags": [
+        "담임",
+        "업무",
+        "공정",
+        "배분",
+        "시뮬레이션",
+        "도구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/bf88600d-aeb5-460c-944b-b01a58dc18e2.png",
+      "subject": "교무",
+      "grade": "교사용",
+      "memo": "매년 2월 학년말 반 편성 협의회에서 API 키 없이 오프라인 단독 모드로 활용할 수 있으며, Gemini AI 모드는 익명 ID(S001~S300)와 추상 가중치·정수 제약만 전송합니다. 반별 다중 엑셀 병합, 반 고정/배제·확정 반 잠금, Top-5 스왑 추천, 2D 교차 편중 진단, 담임 블라인드 공정 추첨, 가운데 마스킹 신학기 공고표 및 결재용 .hwpx·통합 .xlsx 출력을 지원합니다.",
+      "subjects": [
+        "교무"
+      ],
+      "gradeBands": [
+        "teacher"
+      ],
+      "audience": "teacher",
+      "interactionType": "management",
+      "learningProcess": [
+        "기초자료 취합·익명화",
+        "원칙·가중치 설정",
+        "다목적 최적화 비교",
+        "협의회 드래그 미세조정",
+        "담임 추첨·보고서 출력"
+      ],
+      "createdAt": "2026-12-20T09:59:51.885Z",
+      "updatedAt": "2026-12-20T09:59:51.885Z"
+    },
     {
       "id": "c7764e4e-ef7f-4165-8af7-16eccf6a0d24",
       "title": "달빛 풍물단",
@@ -8716,5 +8883,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 329
+  "catalogRevision": 335
 }
