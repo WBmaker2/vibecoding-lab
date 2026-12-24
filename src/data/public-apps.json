@@ -46,6 +46,11 @@
       "sha256": "6ed215228bd89fe801a309b8e78f9ce1df0d8e6826dedea1bc8c8b2e1f3e38c4"
     },
     {
+      "path": "/app-thumbnails/0cb3ebbe-51c5-4950-af3e-70c1d33e03ce.png",
+      "size": 89017,
+      "sha256": "654ac6905fd49ada7974d1930ff4279c0b3ed3a81f38fe236d53190da43b1491"
+    },
+    {
       "path": "/app-thumbnails/0f7733d5-e97c-4d65-a707-3d229c295b48.jpg",
       "size": 51101,
       "sha256": "fe7ff16f27662863b18f07802da325a53f1cb32733bae2f8f683b5635940581d"
@@ -54,6 +59,11 @@
       "path": "/app-thumbnails/10829a2a-f96b-48ee-bca7-bd28c9748f27.png",
       "size": 351673,
       "sha256": "925dcc227725a012dc8033381479f61c7b00d50d144b2493436455be932eb910"
+    },
+    {
+      "path": "/app-thumbnails/10ecd75b-9731-4cad-8532-bc727e3b8838.png",
+      "size": 151013,
+      "sha256": "e377b7bfdb7ba0fe49aa1016094795c1aea5887b488a69edaf059646d3a6c923"
     },
     {
       "path": "/app-thumbnails/11c24d05-89c5-44d5-9ab2-3aff835d0f7e.png",
@@ -404,6 +414,11 @@
       "path": "/app-thumbnails/6738aefd-9410-4b80-8d95-2549be89e3d4.png",
       "size": 192853,
       "sha256": "e52ed797a04fca846d14e8c74fd5d16b539d1d98d987cc5c426f1a9a68047b0d"
+    },
+    {
+      "path": "/app-thumbnails/677ffe2a-55a7-4c0c-858d-ff93604cd3c8.png",
+      "size": 248127,
+      "sha256": "230c6b06ecfb432bd4453b37d315fc52986f7636a65cec0565666c97bd10953d"
     },
     {
       "path": "/app-thumbnails/680f7079-9f3a-4b90-ab32-e418cd40aab9.png",
@@ -1097,8 +1112,8 @@
     },
     {
       "path": "/app-thumbnails/f8301431-db86-4399-8edc-08a5004733c2.png",
-      "size": 824259,
-      "sha256": "507f4adccbc764973fa05e8a30b305eb04e8ce366408b488196e8bdb4e1a1010"
+      "size": 588604,
+      "sha256": "7573aea83551ef665490159a7719648a1f0ecb668ec34bfefc1b61b7f9d293e7"
     },
     {
       "path": "/app-thumbnails/f8516e5a-3726-438a-bb39-4c3a8d2beecf.png",
@@ -1142,13 +1157,13 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-24T05:19:12.921Z",
-  "appCount": 228,
+  "generatedAt": "2026-12-24T11:16:13.787Z",
+  "appCount": 231,
   "apps": [
     {
       "id": "f8301431-db86-4399-8edc-08a5004733c2",
-      "title": "맨하탄 라이드",
-      "summary": "실제 지도와 건물 데이터로 만든 3D 맨하탄 섬과 다섯 개의 다리를 자전거로 달리며 랜드마크 26곳의 해설을 만나는 브라우저 게임입니다.",
+      "title": "뉴욕 맨하탄 라이드",
+      "summary": "실제 지도와 건물 데이터로 만든 3D 맨하탄 섬과 다섯 개의 다리를 자전거로 달리며 랜드마크 40곳의 해설을 만나는 브라우저 게임입니다.",
       "url": "https://wbmaker2.github.io/manhattan-ride/",
       "githubUrl": "https://github.com/WBmaker2/manhattan-ride",
       "tags": [
@@ -1176,7 +1191,123 @@
         "해설 읽기"
       ],
       "createdAt": "2026-12-24T04:51:49.057Z",
-      "updatedAt": "2026-12-24T05:17:10.358Z"
+      "updatedAt": "2026-12-24T11:14:39.481Z"
+    },
+    {
+      "id": "0cb3ebbe-51c5-4950-af3e-70c1d33e03ce",
+      "title": "말하는 교실 타이머",
+      "summary": "교사가 발표·모둠·지필·쉬는 시간·정리를 프리셋으로 시작하면 남은 시간을 한국어 음성·종료 차임·큰 숫자·자막으로 알려주는 교실용 타이머입니다. 수업 리듬, 문구·알림 편집, 시험 모드·화면 잠금, 오프라인까지 서버 없이 브라우저에서 동작합니다.",
+      "url": "https://wbmaker2.github.io/talking-timer/",
+      "githubUrl": "https://github.com/WBmaker2/talking-timer",
+      "tags": [
+        "도구",
+        "수업",
+        "생활도구",
+        "리듬",
+        "소리",
+        "전자칠판"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/0cb3ebbe-51c5-4950-af3e-70c1d33e03ce.png",
+      "subject": "전 과목·창의적 체험활동",
+      "grade": "초·중·고등학교 전 학년",
+      "memo": "발표·모둠 활동·지필 평가·쉬는 시간·수업 정리 등 수업 전 과정의 시간 안내에 사용합니다. 프리셋 하나로 시작해 한국어 음성·종료 차임·큰 숫자·자막으로 남은 시간을 알리고, ‘모둠 → 발표 → 정리’ 같은 수업 리듬을 자동으로 이어 진행하며, 시험 모드와 화면 잠금으로 소리와 조작을 잠글 수 있습니다.",
+      "subjects": [
+        "전 과목",
+        "창의적 체험활동"
+      ],
+      "gradeBands": [
+        "secondary",
+        "all"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "시간 예측",
+        "타이머 실행",
+        "남은 시간 확인",
+        "일시정지·연장",
+        "마무리 확인"
+      ],
+      "createdAt": "2026-12-24T10:55:54.033Z",
+      "updatedAt": "2026-12-24T10:55:54.033Z"
+    },
+    {
+      "id": "10ecd75b-9731-4cad-8532-bc727e3b8838",
+      "title": "내신 나침반",
+      "summary": "고등학생과 진로·진학 상담 교사가 과목별 석차등급·단위수로 현재와 목표 성적 시나리오를 비교하고, 공개 기준값과의 차이를 도전·적정·안정 밴드로 탐색하는 진로·진학 시뮬레이터입니다. 합격을 예측하지 않으며, 성적은 서버 없이 기기에만 저장합니다.",
+      "url": "https://wbmaker2.github.io/gpa-compass/",
+      "githubUrl": "https://github.com/WBmaker2/gpa-compass",
+      "tags": [
+        "시뮬레이션",
+        "상담",
+        "자료 탐색",
+        "수업",
+        "데이터",
+        "시각화"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/10ecd75b-9731-4cad-8532-bc727e3b8838.png",
+      "subject": "진로·진학",
+      "grade": "고등학교",
+      "memo": "고등학교 진로·진학 수업에서 학생 개인 성적 없이 가상 샘플 프로필 3종으로 20분(또는 40분 2차시) 동안 목표 등급을 바꿔 밴드 변화를 탐색하고 상담 질문을 만드는 데 씁니다. 상담 전에는 관심 프로그램과 질문을 A4 상담 참고 메모로 인쇄해 담임·진로 교사와의 상담 준비물로 활용합니다. 모든 기록은 서버 없이 기기에만 저장됩니다.",
+      "subjects": [
+        "진로",
+        "진학"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "성적 입력",
+        "목표 설정",
+        "시나리오 비교",
+        "밴드 해석",
+        "상담 질문 만들기",
+        "메모 인쇄"
+      ],
+      "createdAt": "2026-12-24T10:50:30.754Z",
+      "updatedAt": "2026-12-24T10:50:30.754Z"
+    },
+    {
+      "id": "677ffe2a-55a7-4c0c-858d-ff93604cd3c8",
+      "title": "공부 캐릭터 카드",
+      "summary": "초·중·고 학생과 학급활동 교사가 9문항으로 공부 시간대·계획 방식·공부 환경 세 축의 '공부 캐릭터 카드'를 만들고, 우리 반 유형 분포를 함께 보며 공부 환경을 이야기하는 앱입니다.",
+      "url": "https://wbmaker2.github.io/study-character-card/",
+      "githubUrl": "https://github.com/WBmaker2/study-character-card",
+      "tags": [
+        "수업",
+        "토론",
+        "환경",
+        "리듬",
+        "공유"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/677ffe2a-55a7-4c0c-858d-ff93604cd3c8.png",
+      "subject": "창의적 체험활동·진로·전 과목",
+      "grade": "초등 고학년~고등학교",
+      "memo": "학기 초 자기소개, 진로·자기주도학습·창체 수업에서 9문항 테스트(약 2분) 뒤 결과 카드를 꾸며 서로 소개하고, 학급 분포로 공부 환경을 토론한 뒤 이번 주 환경 실험을 정해 3일 뒤 실험 노트로 돌아봅니다. 수업 가이드·칠판 모드·인쇄 자료도 제공합니다.",
+      "subjects": [
+        "창의적 체험활동",
+        "진로",
+        "전 과목"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "테스트 답하기",
+        "카드 꾸미기",
+        "결과 나누기",
+        "학급 분포 보기",
+        "환경 실험 정하기"
+      ],
+      "createdAt": "2026-12-24T10:43:40.212Z",
+      "updatedAt": "2026-12-24T10:43:40.212Z"
     },
     {
       "id": "f16ae794-0493-47e1-a884-209ad1b048dd",
@@ -9295,5 +9426,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 391
+  "catalogRevision": 396
 }
