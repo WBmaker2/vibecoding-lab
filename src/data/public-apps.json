@@ -1096,6 +1096,11 @@
       "sha256": "20a1cc08ce074d70669f52b23e559e7e480831b99e5993476c5e2b0ada1510a0"
     },
     {
+      "path": "/app-thumbnails/f8301431-db86-4399-8edc-08a5004733c2.png",
+      "size": 824259,
+      "sha256": "507f4adccbc764973fa05e8a30b305eb04e8ce366408b488196e8bdb4e1a1010"
+    },
+    {
       "path": "/app-thumbnails/f8516e5a-3726-438a-bb39-4c3a8d2beecf.png",
       "size": 145271,
       "sha256": "aced26e1e492d1cf2fee48b3c33d4df461f9b63032c688a65eefc64a2642f648"
@@ -1137,9 +1142,42 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-24T03:49:51.464Z",
-  "appCount": 227,
+  "generatedAt": "2026-12-24T05:19:12.921Z",
+  "appCount": 228,
   "apps": [
+    {
+      "id": "f8301431-db86-4399-8edc-08a5004733c2",
+      "title": "맨하탄 라이드",
+      "summary": "실제 지도와 건물 데이터로 만든 3D 맨하탄 섬과 다섯 개의 다리를 자전거로 달리며 랜드마크 26곳의 해설을 만나는 브라우저 게임입니다.",
+      "url": "https://wbmaker2.github.io/manhattan-ride/",
+      "githubUrl": "https://github.com/WBmaker2/manhattan-ride",
+      "tags": [
+        "게임",
+        "지도",
+        "사회",
+        "시뮬레이션",
+        "탐구"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f8301431-db86-4399-8edc-08a5004733c2.png",
+      "subject": "사회",
+      "grade": null,
+      "memo": null,
+      "subjects": [
+        "사회"
+      ],
+      "gradeBands": [],
+      "audience": "student",
+      "interactionType": "simulation",
+      "learningProcess": [
+        "출발지 선택",
+        "주행",
+        "랜드마크 방문",
+        "해설 읽기"
+      ],
+      "createdAt": "2026-12-24T04:51:49.057Z",
+      "updatedAt": "2026-12-24T05:17:10.358Z"
+    },
     {
       "id": "f16ae794-0493-47e1-a884-209ad1b048dd",
       "title": "3D 우리 반 자습실",
@@ -9257,5 +9295,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 389
+  "catalogRevision": 391
 }
