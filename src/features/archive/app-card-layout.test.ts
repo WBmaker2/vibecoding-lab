@@ -59,6 +59,22 @@ describe("archive app card layout styles", () => {
     expect(mobileTagChipStyles).toContain("white-space: nowrap");
   });
 
+  it("lays out app cards up to four per row responsively on wide screens", () => {
+    const styles = readGlobalStyles();
+    const gridStyles = getCssBlock(styles, "\\.app-grid");
+    const wideGridStyles =
+      styles.match(
+        /@media \(min-width: 1440px\) \{\n  \.app-grid \{([\s\S]*?)\n  \}/
+      )?.[1] ?? "";
+
+    expect(gridStyles).toContain(
+      "grid-template-columns: repeat(auto-fit, minmax(210px, 1fr))"
+    );
+    expect(wideGridStyles).toContain(
+      "grid-template-columns: repeat(4, minmax(0, 1fr))"
+    );
+  });
+
   it("scales the full-body hero mascot without cropping it", () => {
     const styles = readGlobalStyles();
     const heroTopStyles = getCssBlock(styles, "\\.archive-hero-top");
