@@ -196,6 +196,11 @@
       "sha256": "b2952f037d412d2a45faee05e7af4265db88cd9fb8d96cb57d69a89787bf1dea"
     },
     {
+      "path": "/app-thumbnails/3c1bdd1b-a54c-4a23-95e6-33c780e82dce.jpg",
+      "size": 140636,
+      "sha256": "e7d16b2c07ba155ba1027cf1c4559ebe63111c90d9ba6844714ee2daa086689a"
+    },
+    {
       "path": "/app-thumbnails/3cb419a8-6c37-4e15-9d0d-6b0634be0bc4.png",
       "size": 375215,
       "sha256": "55f4f1d346f350b87fb537b42e1b1f3945374d74866a82e1451dd011bc1e2a45"
@@ -1066,6 +1071,11 @@
       "sha256": "fb2d0442bac044b6d7e0d7e399a4afb4951bcf58c721dfecd19fc6b43ab006c7"
     },
     {
+      "path": "/app-thumbnails/f16ae794-0493-47e1-a884-209ad1b048dd.png",
+      "size": 362708,
+      "sha256": "c34c482e4ce25438ea87b82fb482a536c6ab3157d940ed7ff7213aae7ae5a385"
+    },
+    {
       "path": "/app-thumbnails/f1fc0953-7d49-42c5-a0cc-68b0a564e765.png",
       "size": 364770,
       "sha256": "fb70848c980c6b36d8fdf7e4f9df48df487dbea1c19312b619c3e54a2a5064a8"
@@ -1106,6 +1116,11 @@
       "sha256": "53983616354d4c52d5eec891ea4e1c540053ad7f44114310a10183be96532815"
     },
     {
+      "path": "/app-thumbnails/fd872ce0-642b-4be7-b4e6-b574c8920aab.png",
+      "size": 57879,
+      "sha256": "7c29cd4537433d712ce196bcb9cac68fa7ad2f445e42426d81920456f2b48a78"
+    },
+    {
       "path": "/app-thumbnails/fe87c3d5-f872-415c-9f62-5f613418ec13.png",
       "size": 343938,
       "sha256": "14743265c40db6a949d3032f53bfdac23cb21174c91acb87b3ed1de80c0c365f"
@@ -1122,9 +1137,125 @@
     }
   ],
   "version": 1,
-  "generatedAt": "2026-12-22T13:08:13.971Z",
-  "appCount": 224,
+  "generatedAt": "2026-12-24T03:49:51.464Z",
+  "appCount": 227,
   "apps": [
+    {
+      "id": "f16ae794-0493-47e1-a884-209ad1b048dd",
+      "title": "3D 우리 반 자습실",
+      "summary": "교사와 학생이 3D 교실에 아바타로 앉아 타이머로 공부하고, 함께 있는 연습 친구·실시간 방 참여자와 집중 시간을 조용히 쌓는 자습실입니다. 관리자가 등록한 Google 계정의 교사는 자습실 전체를 이용하고, 학생은 선생님이 공유한 방 링크로 참여합니다.",
+      "url": "https://wbmaker2.github.io/study-room-3d/",
+      "githubUrl": "https://github.com/WBmaker2/study-room-3d",
+      "tags": [
+        "실시간",
+        "수업",
+        "도구",
+        "메타버스",
+        "인터랙티브"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/f16ae794-0493-47e1-a884-209ad1b048dd.png",
+      "subject": "전 과목",
+      "grade": "전학년",
+      "memo": "교사가 방을 만들어 6자리 코드·QR 링크를 공유하면 학생은 방 링크로 들어와 자리를 잡고 25·50분 타이머로 집중합니다. 교사는 교사 화면에서 참여 인원과 오늘 함께한 집중 시간을 보고 방을 잠그거나 닫으며, 자유 채팅·개인별 순위 없이 운영합니다.",
+      "subjects": [
+        "전 과목"
+      ],
+      "gradeBands": [
+        "all"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "목표 설정",
+        "집중·휴식",
+        "기록·성장 확인",
+        "함께 공부"
+      ],
+      "createdAt": "2026-12-24T01:49:41.438Z",
+      "updatedAt": "2026-12-24T03:47:07.715Z"
+    },
+    {
+      "id": "fd872ce0-642b-4be7-b4e6-b574c8920aab",
+      "title": "교실 재판소",
+      "summary": "교사와 학생이 생활 속 딜레마 사건 카드 36개로 판정을 고르고, 학급 분포와 양쪽 논거를 보며 토론하는 교실 토론 웹 앱입니다. 손들기·릴레이·혼자 모드와 QR 실시간 익명 투표, 2차 재판정·토론 타이머·활동지 인쇄를 지원합니다.",
+      "url": "https://wbmaker2.github.io/classroom-court/",
+      "githubUrl": "https://github.com/WBmaker2/classroom-court",
+      "tags": [
+        "토론",
+        "도덕",
+        "사회",
+        "의사소통",
+        "수업",
+        "디지털윤리"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/fd872ce0-642b-4be7-b4e6-b574c8920aab.png",
+      "subject": "도덕·국어·사회·과학·창체",
+      "grade": "초등 고학년~고등학교",
+      "memo": "도덕·국어·사회·창체 수업 도입이나 토론 활동에서 사건 카드를 골라 사용합니다. 손들기·릴레이·혼자 모드나 QR 익명 투표로 판정을 모으고, 학급 분포·양쪽 논거·토론 질문·진행 타이머·활동지로 토론을 이어 갑니다.",
+      "subjects": [
+        "도덕",
+        "국어",
+        "사회",
+        "과학",
+        "창체"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "utility",
+      "learningProcess": [
+        "사건 읽기",
+        "판정 선택",
+        "분포 확인",
+        "논거 읽기",
+        "재판정",
+        "토론·성찰"
+      ],
+      "createdAt": "2026-12-24T00:10:14.658Z",
+      "updatedAt": "2026-12-24T00:10:14.658Z"
+    },
+    {
+      "id": "3c1bdd1b-a54c-4a23-95e6-33c780e82dce",
+      "title": "미래의 나에게 — 타임캡슐 편지",
+      "summary": "미래의 날짜를 정해 편지와 사진·음성을 봉인하고, 그날이 되면 비밀번호·복구 코드·보관자 키로 열어 보는 로컬 타임캡슐 편지 앱입니다. 편지와 첨부는 브라우저에서 암호화해 .fletter로 보관하며 서버로 보내지 않고, 교사는 파일 개수와 열람일만 점검합니다.",
+      "url": "https://wbmaker2.github.io/future-letter/",
+      "githubUrl": "https://github.com/WBmaker2/future-letter",
+      "tags": [
+        "국어",
+        "창의활동",
+        "마음",
+        "도구",
+        "수업",
+        "안전"
+      ],
+      "thumbnailMode": "upload",
+      "thumbnailUrl": "/app-thumbnails/3c1bdd1b-a54c-4a23-95e6-33c780e82dce.jpg",
+      "subject": "국어·창의적 체험활동·진로",
+      "grade": "초등 고학년~고등학교",
+      "memo": "창체·국어·진로 시간 40분에 질문 묶음으로 편지를 쓰고, 열람일·비밀번호·복구 코드를 정해 봉인합니다. .fletter 파일과 인증서·캘린더 파일을 보관하고, 교사는 파일 점검기로 개수와 열람일만 확인합니다.",
+      "subjects": [
+        "국어",
+        "창의적 체험활동",
+        "진로"
+      ],
+      "gradeBands": [
+        "secondary"
+      ],
+      "audience": "mixed",
+      "interactionType": "creation",
+      "learningProcess": [
+        "질문 고르기",
+        "자기 성찰 글쓰기",
+        "봉인·암호화",
+        "파일 보관·백업",
+        "열람·성찰"
+      ],
+      "createdAt": "2026-12-23T23:05:45.878Z",
+      "updatedAt": "2026-12-23T23:05:45.878Z"
+    },
     {
       "id": "9937f720-be66-4380-b5a4-e4b24cbb0840",
       "title": "3114 라벨프린트",
@@ -9126,5 +9257,5 @@
       "updatedAt": "2026-05-08T12:40:54.204Z"
     }
   ],
-  "catalogRevision": 385
+  "catalogRevision": 389
 }
