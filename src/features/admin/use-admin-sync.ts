@@ -258,6 +258,8 @@ export function useAdminSync({
   useEffect(() => {
     const storedMarker = readStoredDispatchMarker();
     if (storedMarker) {
+      // sessionStorage is only readable after hydration.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       trackDispatchMarker(storedMarker, false);
       setSyncStatus({ kind: "info", message: "동기화 요청을 확인하는 중입니다." });
       void loadLatestRun(false, storedMarker);

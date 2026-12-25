@@ -95,6 +95,8 @@ export function AdminWorkspace({
   } = useAdminSync({ apps: localApps, assetIntegrity, baseline });
 
   useEffect(() => {
+    // Local edits are optimistic; a new server list replaces them.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLocalApps(apps);
   }, [apps]);
 

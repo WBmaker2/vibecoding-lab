@@ -20,7 +20,7 @@ test("admin can log in and create an app", async ({ page }) => {
     .first()
     .press("Enter");
   await page.getByRole("button", { name: "#영어 추가" }).first().click();
-  await page.getByRole("button", { name: "앱 등록" }).click();
+  await page.getByRole("button", { name: "앱 등록", exact: true }).click();
 
   await expect(page.getByText("Reading Timer")).toBeVisible();
 

@@ -414,8 +414,8 @@ describe("fetchSafeHtml", () => {
     const address = await new Promise<{ address: string; family: number }>(
       (resolve, reject) => {
         requestOptions.lookup?.("example.com", {}, (error, value, family) => {
-          if (error) {
-            reject(error);
+          if (error || typeof value !== "string" || family === undefined) {
+            reject(error ?? new Error("Expected a single lookup result."));
             return;
           }
 
