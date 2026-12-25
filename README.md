@@ -45,7 +45,7 @@ GOOGLE_SITE_VERIFICATION=
 NAVER_SITE_VERIFICATION=
 ```
 
-`SESSION_SECRET`는 32자 이상이어야 합니다. 31자 이하는 관리자 세션을 만들거나 검증하지 못합니다.
+`SESSION_SECRET`는 32자 이상이어야 합니다. 31자 이하는 관리자 세션을 만들거나 검증하지 못합니다. 관리자 로그인은 8시간 뒤 만료되며, `ADMIN_PASSWORD_HASH`나 `SESSION_SECRET`을 바꾸면 이전에 발급된 로그인은 모두 무효가 됩니다.
 
 현재 구현은 로컬 개발 편의를 위해 메모리 저장 fallback이 포함되어 있습니다. 운영 환경에서는 `BLOB_READ_WRITE_TOKEN`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET`과 함께 `TURSO_DATABASE_URL`/`TURSO_AUTH_TOKEN` 또는 기존 `POSTGRES_URL`을 설정해야 합니다. Turso 두 값이 모두 설정되면 Turso가 Postgres보다 우선합니다.
 
